@@ -1,0 +1,295 @@
+#PVF_File
+
+[name]
+{8=`<3::name_106040031>`}	
+[basic explain]
+{8=`<3::basic_explain_106040031>`}	
+[grade]
+84	
+[rarity]
+3	
+[usable job]
+`[mage]`
+`[at mage]`
+`[creator mage]`
+
+[/usable job]
+
+[attach type]
+`[trade delete]`
+
+[minimum level]
+80	
+[magical attack]
+55	
+[attack speed]
+60	
+[cast speed]
+30	
+[move speed]
+30	
+[MP MAX]
+200	
+[price]
+151200	
+[repair price]
+127008	
+[value]
+120960	
+[equipment physical attack]
+804	754	
+[equipment magical attack]
+884	829	
+[separate attack]
+481	327	
+[icon]
+`item/new_equipment/01_weapon/mage/broom/broom.img`
+77	
+[field image]
+`Item/field_weapon.img`
+10	
+[equipment type]
+`[weapon]`
+24	
+[animation job]
+`[mage]`
+
+[variation]
+27	0	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[creator mage]`
+
+[variation]
+27	0	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[at mage]`
+
+[variation]
+27	0	
+[layer variation]
+2150	`at_brooma`
+
+[equipment ani script]
+`equipment/character/atmage.lay`
+
+[layer variation]
+200	`at_broomd`
+
+[equipment ani script]
+`equipment/character/atmage.lay`
+
+[sub type]
+4	
+[move wav]
+`BROOM_TOUCH`
+
+[durability]
+35	
+[weight]
+2500	
+[item group name]
+`broom`
+
+[cool time]
+10000	
+[required skill]
+91	
+[anti evil]
+608	
+[if]
+
+[event use skill]
+`mage`
+103	
+[/event use skill]
+
+[/if]
+
+[then]
+
+[probability]
+50	
+[target]
+`myself`
+-1	
+[skill levelup]
+`[mage]`
+103	4	
+[/skill levelup]
+
+[/then]
+
+[if]
+
+[event use skill]
+`mage`
+104	
+[/event use skill]
+
+[/if]
+
+[then]
+
+[probability]
+50	
+[target]
+`myself`
+-1	
+[skill levelup]
+`[mage]`
+104	4	
+[/skill levelup]
+
+[/then]
+
+[if]
+
+[event use skill]
+`mage`
+105	
+[/event use skill]
+
+[/if]
+
+[then]
+
+[probability]
+50	
+[target]
+`myself`
+-1	
+[skill levelup]
+`[mage]`
+105	4	
+[/skill levelup]
+
+[/then]
+
+[if]
+
+[event use skill]
+`mage`
+106	
+[/event use skill]
+
+[/if]
+
+[then]
+
+[probability]
+50	
+[target]
+`myself`
+-1	
+[skill levelup]
+`[mage]`
+106	4	
+[/skill levelup]
+
+[/then]
+
+[if]
+
+[use skill]
+`creator mage`
+252	
+[/use skill]
+
+[cooltime]
+30000	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[duration]
+20000	
+[stat]
+`move speed`
+`+`
+80	
+[/then]
+
+[if]
+
+[use skill]
+`creator mage`
+253	
+[/use skill]
+
+[cooltime]
+30000	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[duration]
+20000	
+[stat]
+`equipment physical defense`
+`+`
+1200	
+[/then]
+
+[skill data up]
+`[creator mage]`
+250	`[all]`
+`[level]`
+0	`%`
+10	`[creator mage]`
+251	`[all]`
+`[level]`
+0	`%`
+10	`[creator mage]`
+254	`[all]`
+`[level]`
+0	`%`
+10	
+[/skill data up]
+
+[impossible contents]
+`amplify upgrade`
+`disjoint`
+`gift`
+`upgrade`
+`separate upgrade`
+`charac cargo`
+
+[/impossible contents]
+
+[Rental Service]
+1	
+[equipment grade]
+`superlative`
+
+[title expiry date]
+1	

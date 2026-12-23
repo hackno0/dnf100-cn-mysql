@@ -1,0 +1,47 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490020787>`}	
+[explain]
+{8=`<13::chn_explain_490020787>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490020787>`}	
+[grade]
+1	
+[rarity]
+1	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/material.img`
+452	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[expiration date]
+`2021-04-22 06:00:00`
+
+[action type]
+`[amplify protect equipment]`
+
+[/action type]
+
+[item category]
+`event`
+
+[/item category]
+

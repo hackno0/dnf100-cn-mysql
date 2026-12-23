@@ -1,0 +1,75 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022059>`}	
+[explain]
+{8=`<13::chn_explain_490022059>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022059>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+10000	
+[icon]
+`Item/stackable/consumption_cn.img`
+1889	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[random disguise]`
+0	
+[move wav]
+`FOOD_TOUCH`
+
+[string data]
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+`monster`
+
+[/string data]
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[int data]
+407003404	300	407003405	300	407003406	300	407003407	300	407003408	300	407003409	300	407003410	300	407003411	300	407003412	300	407003413	300	407003414	300	407003415	300	407003416	300	407003417	300	407003418	300	407003419	300	407003420	300	
+[/int data]
+
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+
+[need material]
+490022037	25	
+[/need material]
+

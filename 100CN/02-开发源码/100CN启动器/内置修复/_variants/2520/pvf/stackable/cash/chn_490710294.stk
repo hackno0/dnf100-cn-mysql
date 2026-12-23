@@ -1,0 +1,62 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710294>`}	
+[explain]
+{8=`<13::chn_explain_490710294>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710294>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+1111	
+[icon mark]
+`Item/IconMark_cn.img`
+181	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[booster category num]
+0	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+90073	1	90083	1	90103	1	90093	1	90053	1	90063	1	90023	1	90043	1	90033	1	90113	1	90003	1	90013	1	90123	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_9>`}	
+[/booster category name]
+
+[hide booster info]
+1	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

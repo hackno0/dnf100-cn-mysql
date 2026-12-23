@@ -1,0 +1,68 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022041>`}	
+[explain]
+{8=`<13::chn_explain_490022041>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022041>`}	
+[grade]
+1	
+[rarity]
+6	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/MonsterCard_icon_cn.img`
+322	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[material expert job]`
+1	
+[move wav]
+`PAPER_TOUCH`
+
+[string data]
+`Interface/monstercard/cn/Monstercard_image_cn.img`
+
+[/string data]
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[trade limit]
+0	`[account]`
+
+[sub type]
+1	
+[int data]
+152	
+[/int data]
+
+[item category]
+`monster card`
+`cannot bind`
+
+[/item category]
+
+[enchant table]
+
+[enchant index]
+0	
+[fame table]
+`enchant`
+1	
+[/enchant index]
+
+[/enchant table]
+

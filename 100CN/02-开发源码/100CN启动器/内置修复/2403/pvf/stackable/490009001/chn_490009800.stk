@@ -1,0 +1,70 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490009800>`}	
+[explain]
+{8=`<13::chn_explain_490009800>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490009800>`}	
+[grade]
+1	
+[rarity]
+6	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[weight]
+1	
+[icon]
+`Item/stackable/consumption_cn.img`
+1616	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/field_consumption.img`
+98	
+[stackable type]
+`[waste]`
+1	
+[move wav]
+`SCRAP_TOUCH`
+
+[string data]
+{8=`<11::chn_event_golden_dust_title>`}	{8=`<11::chn_event_golden_dust_main_14>`}	{8=`<11::chn_event_golden_dust_sub_14>`}	{8=`<11::chn_event_golden_dust_desc_14>`}	
+[/string data]
+
+[action type]
+`[item story book]`
+
+[/action type]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[unlimited waste]
+1	
+[int data]
+0	1091	
+[/int data]
+
+[compound need material info]
+
+[material count]
+1	
+[materials]
+490009785	4	
+[/materials]
+
+[/compound need material info]
+

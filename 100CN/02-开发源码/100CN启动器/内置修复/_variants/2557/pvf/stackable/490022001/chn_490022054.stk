@@ -1,0 +1,57 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022054>`}	
+[explain]
+{8=`<13::chn_explain_490022054>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022054>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`item/creature/creature_cn.img`
+228	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`FOOD_TOUCH`
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[booster info]
+
+[etc]
+1	400990594	1000	1	
+[/etc]
+
+[/booster info]
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+

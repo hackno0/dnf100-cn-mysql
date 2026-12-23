@@ -1,0 +1,47 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025746>`}	
+[explain]
+{8=`<13::chn_explain_490025746>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025746>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/material_univ.img`
+104	
+[icon mark]
+`item/IconMark.img`
+34	
+[field image]
+`Item/field_consumption.img`
+108	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`SCRAP_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[item category]
+`event`
+
+[/item category]
+
+[stack in account common item inventory]
+

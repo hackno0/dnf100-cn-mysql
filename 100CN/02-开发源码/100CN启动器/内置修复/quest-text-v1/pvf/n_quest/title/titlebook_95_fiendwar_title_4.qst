@@ -1,0 +1,39 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_7006>`}	
+[grade]
+`[title]`
+
+[level]
+95	10000	
+[check count]
+100	
+[/check count]
+
+[type]
+`[custom quest]`
+
+[sub type]
+1	
+[int data]
+1	0	1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+100331743	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_fiendwar_condition_7006>`}	
+[condition data]
+0	{8=`<11::condition_data_6593>`}	
+[/condition data]
+

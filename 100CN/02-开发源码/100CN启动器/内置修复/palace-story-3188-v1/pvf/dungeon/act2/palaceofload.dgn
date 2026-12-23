@@ -1,0 +1,372 @@
+#PVF_File
+
+[background pos]
+80	
+[name]
+{8=`<2::name_500>`}	
+[explain]
+{8=`<2::explain_505>`}	
+[cutscene image]
+`Map/CutScene/SkyCastle.img`
+0	
+[minimap image]
+`Map/MiniMap/Act2.img`
+
+[worldmap pattern info]
+2	6	`WorldMap/SelectdungeonSlot/skycastle.img`
+4	
+[minimum required level]
+22	
+[basis level]
+25	
+[champion]
+4	33	50	70	80	
+[special passive object item]
+0	-1	0	1	-1	4	1048	800	1049	800	1059	800	1061	800	
+[/special passive object item]
+
+[pathgate object]
+5660	5661	5662	5663	5664	5665	5666	5667	5668	5669	
+[story mode]
+
+[difficulty size]
+1	
+[increase exp rate]
+100	0	
+[WARLIKE]
+
+[ALL]
+100	0	
+[/WARLIKE]
+
+[SIGHT]
+
+[ALL]
+100	0	
+[/SIGHT]
+
+[STUCK]
+
+[ALL]
+100	0	
+[/STUCK]
+
+[MAX_HP]
+
+[ALL]
+160	0	
+[/MAX_HP]
+
+[ATTACKSPEED]
+
+[ALL]
+100	0	
+[/ATTACKSPEED]
+
+[MOVESPEED]
+
+[ALL]
+100	0	
+[/MOVESPEED]
+
+[ACTIVESTATUSTOLER]
+
+[ALL]
+100	0	
+[/ACTIVESTATUSTOLER]
+
+[ATTACK]
+
+[ALL]
+100	0	
+[/ATTACK]
+
+[DEFENSE]
+
+[ALL]
+100	0	
+[/DEFENSE]
+
+[HITRECOVERY]
+
+[ALL]
+100	0	
+[/HITRECOVERY]
+
+[quest list]
+3188	3190	3191	
+[/quest list]
+
+[/story mode]
+
+[maze info]
+
+[size]
+5	3	
+[greed]
+`AAAAAAJJEE
+ AAAAJJGGAA
+ BBFFHHEEAA`
+
+[map specification]
+`map`
+0	2	58639	`map`
+1	2	58640	`map`
+2	2	58641	`map`
+3	2	58642	`map`
+2	1	58643	`map`
+3	1	58644	`map`
+3	0	58645	`boss`
+4	0	58646	
+[/map specification]
+
+[start map]
+0	2	
+[/start map]
+
+[boss map]
+4	0	
+[/boss map]
+
+[maze info]
+
+[quest connection]
+0	4312	1	
+[size]
+3	6	
+[greed]
+`JJNNMM
+ KKKKKK
+ LLPPOO
+ KKKKKK
+ KKKKKK
+ DDHHGG`
+
+[map specification]
+`map`
+0	0	2401	`map`
+2	0	2414	`map`
+0	1	2402	`map`
+1	1	2409	`map`
+2	1	2415	`map`
+0	2	2403	`map`
+1	2	2410	`map`
+2	2	2416	`map`
+0	3	2404	`map`
+1	3	2411	`map`
+2	3	2417	`map`
+0	4	2405	`map`
+1	4	2412	`map`
+2	4	2418	`boss`
+1	0	2408	
+[/map specification]
+
+[start map]
+1	5	
+[/start map]
+
+[boss map]
+1	0	
+[/boss map]
+
+[maze info]
+
+[quest connection]
+0	4673	-1	
+[size]
+3	4	
+[greed]
+`JJNNMM
+ LLPPOO
+ DDPPGG
+AACCAA`
+
+[map specification]
+`map`
+0	0	2401	`map`
+2	0	2414	`map`
+0	1	2403	`map`
+1	1	2410	`map`
+2	1	2416	`boss`
+1	0	2423	
+[/map specification]
+
+[start map]
+1	3	
+[/start map]
+
+[boss map]
+1	0	
+[/boss map]
+
+[maze info]
+
+[quest connection]
+0	4674	-1	
+[size]
+3	2	
+[greed]
+`IIIIII
+ DDHHGG`
+
+[map specification]
+`map`
+0	0	2426	`map`
+2	0	2427	`map`
+1	1	2413	`boss`
+1	0	2424	
+[/map specification]
+
+[start map]
+0	1	2	1	
+[/start map]
+
+[boss map]
+1	0	
+[/boss map]
+
+[escape hell]
+1	
+[maze info]
+
+[quest connection]
+0	3188	-1	
+[size]
+3	5	
+[greed]
+`AAIIAA
+AALLEE
+JJHHMM
+DDNNGG
+AACCAA`
+
+[map specification]
+`map`
+1	4	57953	`map`
+0	3	57954	`map`
+1	3	57955	`map`
+2	3	57956	`map`
+0	2	57957	`map`
+1	2	57958	`map`
+2	2	57959	`map`
+1	1	57960	`map`
+2	1	57961	`boss`
+1	0	57962	
+[/map specification]
+
+[start map]
+1	4	
+[/start map]
+
+[boss map]
+1	0	
+[/boss map]
+
+[maze info]
+
+[quest connection]
+0	3190	-1	
+[size]
+3	5	
+[greed]
+`AAIIAA
+AADDMM
+JJNNGG
+DDOOAA
+AACCAA`
+
+[map specification]
+`map`
+1	4	57971	`map`
+1	3	57972	`map`
+0	3	57973	`map`
+0	2	57974	`map`
+1	2	57975	`map`
+2	2	57976	`map`
+2	1	57977	`map`
+1	1	57978	`boss`
+1	0	57979	
+[/map specification]
+
+[start map]
+1	4	
+[/start map]
+
+[boss map]
+1	0	
+[/boss map]
+
+[maze info]
+
+[quest connection]
+0	3191	-1	
+[size]
+1	2	
+[greed]
+`II
+CC`
+
+[map specification]
+`map`
+0	1	57980	`boss`
+0	0	57981	
+[/map specification]
+
+[start map]
+0	1	
+[/start map]
+
+[boss map]
+0	0	
+[/boss map]
+
+[maze info]
+
+[quest connection]
+0	7919	-1	
+[size]
+4	2	
+[greed]
+`AAAAJJEE
+BBFFGGAA`
+
+[map specification]
+`map`
+0	1	655936	`map`
+1	1	655937	`map`
+2	1	655938	`map`
+2	0	655939	`boss`
+3	0	655940	
+[/map specification]
+
+[start map]
+0	1	
+[/start map]
+
+[boss map]
+3	0	
+[/boss map]
+
+[escape hell]
+1	
+[event monster random map]
+0	
+[event monster]
+1	1000	21100	1	1000	1	1	5	
+[/event monster]
+
+[difficulty level]
+1	1	0	0	0	
+[recommend equipment]
+0	2	0	2	0	3	10	3	12	3	
+[/recommend equipment]
+
+[recommend party]
+`>`
+1	`>`
+2	`>`
+2	`>`
+3	`>`
+4	
+[/recommend party]
+

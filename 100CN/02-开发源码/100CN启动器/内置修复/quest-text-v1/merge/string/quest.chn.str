@@ -1,0 +1,90 @@
+Siroco_Single_Squad_Mission_08_Condition>通关希洛克单人或小队模式12次。
+condition_petevolve_02>通关诺伊佩拉的『黄金矿洞』。 (完成此任务， 宠物会进化为菲尼克斯)
+condition_petevolve_05>通关诺伊佩拉的『黄金矿洞』。 (完成此任务， 宠物会进化为格剌希亚拉波斯)
+depend_Siroco_Side_01_Sinjang>冒险家， 你来了， 我有急事找你！\n据士兵们说， 使徒希洛克和大魔法阵发生碰撞后， 他们在四处扩散的邪恶气息中发现了质地坚硬的花瓣状矿石。\n因为其长相特殊， 所以他们称之为‘紫英花瓣’。 但士兵们不知道那是希洛克的气息， 把它当成战利品偷偷藏了起来。\n如果你在天空之城发现了这些东西， 就请带回来。 千万不能让士兵们肆意收藏， 否则一不小心里面蕴含的气息很可能就会扩散， 进而再次侵袭整个天空之城。
+solve_Siroco_Side_01_Sinjang>你之前带回来的‘紫英花瓣’， 教团圣职者们经过长时间的祈祷后终于将它净化了。\n另外， 还获得了意外的收获。 在净化气息的过程中， 他们发现被污染的石英石可以变成纯粹的能源体。\n委托隶属于教团的‘光之铁匠铺’的铁匠们进行调查后， 找到了可以像专家一样为装备赋予力量的方法。\n这是第一个成品， 雷米迪亚大圣堂想将它赠予无论何时都奋勇向前的冒险家。\n我代表教团……不， 作为生活在阿拉德的一份子， 谨以此表示我们的感谢。
+condition_R_ElvenGard_02_1>    继续前往雷鸣废墟，从落雷凯诺手中拿回地图。若已回城，请重进『幽暗密林』。
+CN100_titlebook_name_6532>终极无色流
+CN100_titlebook_name_6533>影子杀手
+CN100_titlebook_name_6534>完美一击
+CN100_titlebook_name_6535>我是传奇
+CN100_titlebook_name_6536>被无视的可怜人
+CN100_titlebook_name_6537>奇迹创造者
+CN100_titlebook_name_6539>完美主义
+CN100_titlebook_name_6597>觉醒技施放狂人
+CN100_titlebook_name_6540>传说中的救世主
+CN100_titlebook_name_6541>神眷顾的孩子
+CN100_titlebook_name_6542>垃圾回收站
+CN100_titlebook_name_6543>人偶之恋
+CN100_titlebook_name_6544>一辈子的孤单
+CN100_titlebook_name_6565>基础达标者
+CN100_titlebook_name_6566>普通达标者
+CN100_titlebook_name_6567>装备达人
+CN100_titlebook_name_6568>首饰收藏家
+CN100_titlebook_name_6569>土罐的最爱
+CN100_titlebook_name_6570>火罐的最爱
+CN100_titlebook_name_6571>木罐的最爱
+CN100_titlebook_name_6572>水罐的最爱
+CN100_titlebook_name_6573>金罐的最爱
+CN100_titlebook_name_6574>小灯笼的奴隶
+CN100_titlebook_name_6575>标准草莓控
+CN100_titlebook_name_6576>锐眼达人
+CN100_titlebook_name_6577>遗忘的美好
+CN100_titlebook_name_6578>皇都军的蛀虫
+CN100_titlebook_name_6579>炼金术师的VIP顾客
+CN100_titlebook_name_6580>猪一样的生活
+CN100_titlebook_name_6581>最佳顾客
+CN100_titlebook_name_6582>完美克隆人
+CN100_titlebook_name_6583>快乐的饲养员
+CN100_titlebook_name_6584>徽章爱好者
+CN100_titlebook_name_6585>多彩人生
+CN100_titlebook_name_6586>别样痕迹秀
+CN100_titlebook_name_6587>不幸之幸
+CN100_titlebook_name_6588>坠入深渊的灵魂
+CN100_titlebook_name_6589>破碎的心
+CN100_titlebook_name_6590>凯丽的最爱
+CN100_titlebook_name_6591>尊贵的客人
+CN100_titlebook_name_6592>初级武斗家
+CN100_titlebook_name_6593>决斗场终极魔王
+CN100_titlebook_name_6594>无敌幸运星
+CN100_titlebook_name_6595>可疑份子
+CN100_titlebook_name_6598>噪音发源地
+CN100_titlebook_name_7003>超时空破坏者
+CN100_titlebook_name_7004>完美防御
+CN100_titlebook_name_7005>正面突破
+CN100_titlebook_name_7006>无敌破招王
+CN100_titlebook_name_7007>恶魔百敌斩
+CN100_titlebook_name_7008>不灭的超时空战士
+CN100_titlebook_name_8919>苍穹守护者
+CN100_titlebook_name_8920>天空支配者
+CN100_titlebook_name_8921>机动特攻队
+CN100_titlebook_name_8922>最后的七分钟
+CN100_titlebook_name_8923>背水一战
+CN100_titlebook_name_8924>长生不死
+CN100_titlebook_name_7012>忘冥河
+CN100_titlebook_name_7013>炎火狱
+CN100_titlebook_name_7014>幽枉狱
+CN100_titlebook_name_7015>畜牲道
+CN100_titlebook_name_7016>极鬼道
+CN100_titlebook_name_8728>无形之影
+CN100_titlebook_name_8729>引领潮流
+CN100_titlebook_name_8730>率队前进
+CN100_titlebook_name_8731>急行军
+CN100_titlebook_name_8732>无言之爱
+CN100_titlebook_name_8733>千钧一发
+CN100_titlebook_name_7017>冥灵之塔攀登者 - 10层
+CN100_titlebook_name_7018>冥灵之塔攀登者 - 20层
+CN100_titlebook_name_7019>冥灵之塔攀登者 - 30层
+CN100_titlebook_name_7020>冥灵之塔攀登者 - 40层
+CN100_titlebook_name_7021>冥灵之塔攀登者 - 50层
+CN100_titlebook_name_7022>冥灵之塔攀登者 - 60层
+CN100_titlebook_name_7023>冥灵之塔攀登者 - 70层
+CN100_titlebook_name_7024>冥灵之塔攀登者 - 80层
+CN100_titlebook_name_7025>冥灵之塔攀登者 - 90层
+CN100_titlebook_name_7026>冥灵之塔征服者
+CN100_titlebook_name_7028>地狱直达特快列车
+CN100_titlebook_name_7029>与伪装者共舞
+CN100_titlebook_name_7030>恶魔城旅人
+CN100_titlebook_name_7031>暗黑统帅
+CN100_titlebook_name_7032>来自混沌的秩序
+CN100_titlebook_name_7033>完美冒险家

@@ -1,0 +1,19 @@
+<Project>
+  <!-- 本版服务端和启动器合并器各自使用发布时的规则定义。 -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'FreshRoot'">
+    <Compile Remove="..\..\..\MOD管理核心\PVF合并\ModRules.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)02-开发源码\精灵的诗歌\服务端规则\ModRules.cs" Link="ModRules.cs" />
+  </ItemGroup>
+  <PropertyGroup>
+    <CN100BuildShell Condition="'$(CN100BuildShell)' == '' and Exists('$(ProgramFiles)\PowerShell\7\pwsh.exe')">$(ProgramFiles)\PowerShell\7\pwsh.exe</CN100BuildShell>
+    <CN100BuildShell Condition="'$(CN100BuildShell)' == ''">pwsh.exe</CN100BuildShell>
+    <CN100SourceRoot>$(MSBuildThisFileDirectory)</CN100SourceRoot>
+  </PropertyGroup>
+  <!-- 用随包依赖构建启动器。内置修复源目录改动时重新生成相应的内嵌资源。 -->
+  <Target Name="BuildEmbeddedModRuntime" BeforeTargets="PrepareForBuild" Condition="'$(MSBuildProjectName)' == '100CN启动器' and '$(DesignTimeBuild)' != 'true'">
+    <Exec UseUtf8Encoding="Always" Command="&quot;$(CN100BuildShell)&quot; -NoLogo -NoProfile -NonInteractive -File &quot;$(CN100SourceRoot)构建支持\准备内置.ps1&quot; -Output &quot;$(ModBuildRoot)&quot;" />
+  </Target>
+  <Target Name="BuildGmItemCatalog" BeforeTargets="PrepareForBuild" DependsOnTargets="BuildEmbeddedModRuntime" Condition="'$(MSBuildProjectName)' == '100CN启动器' and '$(DesignTimeBuild)' != 'true'">
+    <Error Condition="!Exists('$(ModBuildRoot)\CN100.Items.gz')" Text="缺少本版物品索引，请检查构建支持目录。" />
+  </Target>
+</Project>

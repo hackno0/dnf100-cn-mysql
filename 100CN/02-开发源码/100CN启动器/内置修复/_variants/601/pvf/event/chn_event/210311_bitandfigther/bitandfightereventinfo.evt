@@ -1,0 +1,389 @@
+#PVF_File
+
+[event period]
+`2021-01-26 06:00:00`
+`2021-04-22 06:00:00`
+
+[db table name]
+`bit_and_fighter_event`
+
+[default building info]
+29000	18	4	1	29001	16	9	1	29002	10	24	1	29003	26	24	1	29004	40	10	1	29005	22	8	1	29006	27	8	1	
+[/default building info]
+
+[default gold]
+500	
+[character status reset gold]
+500	500	
+[default item]
+10	10	
+[/default item]
+
+[character appearance info]
+10000	29000	1	10001	29000	1	10002	29001	1	10003	29001	1	10004	20013	1	10005	20006	1	10006	20008	1	10007	20004	1	10008	20007	1	10011	20009	1	10009	20010	1	10010	20010	1	10012	20012	1	10013	20011	1	10014	20005	1	10015	20014	1	
+[/character appearance info]
+
+[max fatigability]
+156	
+[timer interval]
+10	
+[create customer info]
+1002	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1003	100	1000	1500	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1004	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1005	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1006	100	1000	1500	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1007	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1008	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1009	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1010	100	1000	1500	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[create customer info]
+1011	100	500	1000	50	100	200	50	10	100	500	50	30	
+[/create customer info]
+
+[customer max num]
+1	3	2	4	3	5	4	6	5	8	6	9	7	10	8	11	9	12	10	14	11	15	12	16	13	17	14	18	15	19	
+[/customer max num]
+
+[character level exp]
+1	500	2	550	3	600	4	650	5	700	6	750	7	800	8	850	9	900	10	950	11	1050	12	1150	13	1250	14	1350	15	1450	16	2175	17	2275	18	2375	19	2475	20	2575	21	2725	22	2875	23	3025	24	3175	25	3325	26	3475	27	3625	28	3775	29	3925	30	4075	31	4225	32	4375	33	4525	34	4675	35	4825	36	7238	37	7388	38	7538	39	7688	40	7838	41	8088	42	8288	43	8488	44	8688	45	8888	46	9088	47	9288	48	9488	49	9688	50	9888	51	14832	52	15132	53	15432	54	15732	55	16032	56	16332	57	16632	58	16932	59	17232	60	17532	61	17882	62	18232	63	18582	64	18932	65	19282	66	28922	67	29272	68	29622	69	29972	70	30322	71	30722	72	31122	73	31522	74	31922	75	32322	76	32722	77	33122	78	33522	79	33922	80	34322	81	51483	82	51933	83	52383	84	52833	85	53283	86	53733	87	54183	88	54633	89	55083	90	55533	91	57533	92	59533	93	61533	94	63533	95	65533	96	67533	97	69533	98	71533	99	73533	
+[/character level exp]
+
+[map script file]
+`mapScript.lst`
+
+[object script file]
+`objectScript.lst`
+
+[item script file]
+`itemScript.lst`
+
+[expedition script file]
+`expeditionScript.lst`
+
+[boss mission]
+30200	500	0	3	1	30201	750	0	5	2	30202	1000	1	3	3	30203	1500	1	5	4	30204	3000	2	3	5	30205	4000	2	5	6	30206	5000	3	3	7	30207	7500	3	5	8	
+[/boss mission]
+
+[daily mission]
+`game connect`
+-1	1	500	0	0	{8=`<23::bnf_dailymission_title_0>`}	490020712	40	`event_601_0_mail_title`
+`event_601_0_mail_msg`
+`go expedition`
+-1	1	500	0	0	{8=`<23::bnf_dailymission_title_1>`}	490020712	40	`event_601_0_mail_title`
+`event_601_0_mail_msg`
+`make item`
+-1	30	500	0	0	{8=`<23::bnf_dailymission_title_2>`}	490020712	40	`event_601_0_mail_title`
+`event_601_0_mail_msg`
+`clear all mission`
+-1	1	1000	0	0	{8=`<23::bnf_dailymission_title_3>`}	490020712	80	`event_601_0_mail_title`
+`event_601_0_mail_msg`
+
+[/daily mission]
+
+[limited mission]
+`game connect`
+-1	5	10000	0	0	{8=`<23::bnf_limitmission_title_0>`}	490020712	50	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`game connect`
+-1	10	20000	0	0	{8=`<23::bnf_limitmission_title_1>`}	490020712	100	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`game connect`
+-1	15	50000	0	0	{8=`<23::bnf_limitmission_title_2>`}	490020712	150	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`upgrade building`
+29000	5	10000	0	0	{8=`<23::bnf_limitmission_title_3>`}	490020712	50	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`upgrade building`
+29000	10	20000	0	0	{8=`<23::bnf_limitmission_title_4>`}	490020712	100	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`upgrade building`
+29000	15	50000	0	0	{8=`<23::bnf_limitmission_title_5>`}	490020866	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`make item`
+-1	1000	1000	0	0	{8=`<23::bnf_limitmission_title_6>`}	490020712	50	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`make item`
+-1	2000	7500	0	0	{8=`<23::bnf_limitmission_title_7>`}	490020712	100	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`make item`
+-1	3000	15000	0	0	{8=`<23::bnf_limitmission_title_8>`}	490020712	150	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+0	1	500	0	0	{8=`<23::bnf_limitmission_title_9>`}	490020712	50	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+1	1	1000	0	0	{8=`<23::bnf_limitmission_title_10>`}	490020712	100	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+2	1	5000	0	0	{8=`<23::bnf_limitmission_title_11>`}	490020767	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+3	1	7500	0	0	{8=`<23::bnf_limitmission_title_12>`}	490020768	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+4	1	10000	0	0	{8=`<23::bnf_limitmission_title_13>`}	490020774	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+5	1	20000	0	0	{8=`<23::bnf_limitmission_title_14>`}	490020768	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+6	1	30000	0	0	{8=`<23::bnf_limitmission_title_15>`}	490020788	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`boss mission`
+7	1	40000	0	0	{8=`<23::bnf_limitmission_title_16>`}	490020787	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+`clear all mission`
+-1	1	50000	0	0	{8=`<23::bnf_limitmission_title_17>`}	490020775	1	`event_601_1_mail_title`
+`event_601_1_mail_msg`
+
+[/limited mission]
+
+[base room index]
+29000	
+[revival room index]
+29001	
+[cash buff point]
+30	30	30	
+[/cash buff point]
+
+[expedition open level]
+
+[info]
+
+[level]
+1	
+[list]
+100	101	1	2	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+2	
+[list]
+100	101	1	2	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+3	
+[list]
+100	101	1	2	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+4	
+[list]
+100	101	1	2	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+5	
+[list]
+100	101	102	103	1	2	3	4	
+[/list]
+
+[delete building]
+29005	
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+6	
+[list]
+100	101	102	103	1	2	3	4	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+7	
+[list]
+100	101	102	103	1	2	3	4	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+8	
+[list]
+100	101	102	103	1	2	3	4	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+9	
+[list]
+100	101	102	103	1	2	3	4	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+10	
+[list]
+100	101	102	103	104	105	1	2	3	4	5	6	
+[/list]
+
+[delete building]
+29006	
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+11	
+[list]
+100	101	102	103	104	105	1	2	3	4	5	6	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+12	
+[list]
+100	101	102	103	104	105	1	2	3	4	5	6	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+13	
+[list]
+100	101	102	103	104	105	1	2	3	4	5	6	7	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+14	
+[list]
+100	101	102	103	104	105	1	2	3	4	5	6	7	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[info]
+
+[level]
+15	
+[list]
+100	101	102	103	104	105	1	2	3	4	5	6	7	8	
+[/list]
+
+[delete building]
+
+[/delete building]
+
+[/info]
+
+[/expedition open level]
+

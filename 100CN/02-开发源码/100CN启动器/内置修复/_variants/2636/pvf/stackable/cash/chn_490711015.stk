@@ -1,0 +1,47 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711015>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711015>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+767	
+[field image]
+`Item/field_material.img`
+39	
+[stackable type]
+`[new lucky box]`
+1	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[action type]
+`[danjin jar lucky box]`
+
+[/action type]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

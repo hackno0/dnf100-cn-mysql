@@ -1,0 +1,61 @@
+#PVF_File
+
+[control panel]
+`event_1703_honeytime_info`
+`2020-05-18 06:00:00`
+`2021-05-20 06:00:00`
+
+[/control panel]
+
+[pc room event]
+`false`
+
+[daily reward autoget]
+`false`
+
+[daily reward loop]
+1	
+[daily reward items]
+1	490021322	1	1800000	`true`
+`true`
+1	490021775	1	1800000	`true`
+`true`
+1	490021625	1	1800000	`true`
+`true`
+1	490021324	1	1800000	`true`
+`true`
+
+[/daily reward items]
+
+[extend daily reward loop]
+0	
+[extend daily reward items]
+
+[/extend daily reward items]
+
+[period reward weekly loop increase value]
+0	1	
+[period reward item]
+1	490021328	1	5	`true`
+2	490021324	5	5	`true`
+3	490021330	1	5	`true`
+4	490021464	1	5	`true`
+
+[/period reward item]
+
+[specified period reward weekly loop increase value]
+0	0	
+[specified period reward item]
+
+[/specified period reward item]
+
+[inner reward ban]
+
+[/inner reward ban]
+
+[ui file]
+`UI/Event/PCRoomTimePoint/upgradeDailyEventWindow.xui`
+
+[twice img index]
+`Interface2/UI/PCRoomTimePoint/PC_TimePoint_cn.img`
+39	

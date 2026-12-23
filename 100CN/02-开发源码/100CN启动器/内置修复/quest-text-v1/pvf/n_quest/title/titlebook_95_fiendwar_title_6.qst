@@ -1,0 +1,35 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_7008>`}	
+[grade]
+`[title]`
+
+[limit dungeon index]
+291100364	291100339	
+[/limit dungeon index]
+
+[level]
+95	10000	
+[type]
+`[condition under clear]`
+
+[sub type]
+4	
+[int data]
+-1	-1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+100331745	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_fiendwar_condition_7008>`}	

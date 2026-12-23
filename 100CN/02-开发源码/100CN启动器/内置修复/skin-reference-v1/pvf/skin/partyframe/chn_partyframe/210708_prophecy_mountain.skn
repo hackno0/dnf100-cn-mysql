@@ -1,0 +1,24 @@
+#PVF_File
+
+[type]
+`party frame`
+
+[name]
+{8=`<30::chn_name_420000017>`}	
+[explain]
+{8=`<30::cn100_420000017_explain>`}
+
+[title]
+{8=`<30::chn_name_420000017>`}	
+[icon]
+`Interface2/Party/PartyFrame/partyframe_Icon_cn.img`
+16	
+[animation data]
+`Skin/PartyFrame/Animation/210708_prophecy_mountain.ani`
+
+[/animation data]
+
+[int data]
+-5	-8	
+[/int data]
+

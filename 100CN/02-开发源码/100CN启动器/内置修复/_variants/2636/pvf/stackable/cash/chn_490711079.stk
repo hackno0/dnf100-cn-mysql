@@ -1,0 +1,53 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711079>`}	
+[explain]
+{8=`<13::chn_explain_490711079>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711079>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+766	
+[icon mark]
+`Item/IconMark_cn.img`
+47	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[stack limit]
+1000	
+[booster info]
+
+[etc]
+1	490711014	10000	2	
+[/etc]
+
+[/booster info]
+
+[hide booster info]
+1	
+[need material]
+490708134	1	
+[/need material]
+

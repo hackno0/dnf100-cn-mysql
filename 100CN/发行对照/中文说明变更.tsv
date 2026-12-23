@@ -1,0 +1,7 @@
+﻿job	编号	技能	段	键	原值	新值
+0	226	强化 - 鬼影闪	explain ex	ghost_step_slash_ex_explain2	    增加[鬼影闪]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 8%%	    增加[鬼影闪]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 10%%
+2	401	强化 - 超频 : 压制	explain ex	Suppress_ex_explain2	增加[超频 : 压制]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 10%%	增加[超频 : 压制]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 8%%
+7	135	强化 - 瞬影连环踢	explain ex	dragon_kick_ex_explain2	    增加[瞬影连环踢]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 7%%	    增加[瞬影连环踢]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 10%%
+7	135	强化 - 瞬影连环踢	basic explain ex	dragon_kick_ex_basic_explain2	    增加[瞬影连环踢]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 7%%	    增加[瞬影连环踢]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 10%%
+9	142	强化 - 暗影斩	explain ex	dark_slash_ex_explain2	    增加[暗影斩]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 10%%	    增加[暗影斩]的攻击力。\n技能每增加Lv1时， 攻击力增加率 : 8%%
+12	212	强化 - 盾击	explain ex	shield_stark_ex_explain2	    增加[盾击]的攻击力和眩晕Lv。\n    技能每增加Lv1时， 攻击力增加率 : 10%%\n    技能每增加Lv1时， 眩晕Lv增加量 : Lv1	    增加[盾击]的攻击力和眩晕Lv。\n    技能每增加Lv1时， 攻击力增加率 : 8%%\n    技能每增加Lv1时， 眩晕Lv增加量 : Lv1

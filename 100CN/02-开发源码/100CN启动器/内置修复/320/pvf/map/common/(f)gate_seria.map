@@ -1,0 +1,108 @@
+#PVF_File
+
+[player number]
+2	8	
+[pvp start area]
+0	0	0	0	0	0	0	0	0	0	0	0	
+[type]
+`[normal]`
+
+[tile]
+`Tile/dummy.til`
+`Tile/dummy.til`
+`Tile/dummy.til`
+`Tile/dummy.til`
+
+[/tile]
+
+[extended tile]
+
+[tile files]
+0	`Tile/dummy_40px.til`
+
+[/tile files]
+
+[tile map]
+0	0	0	0	
+[/tile map]
+
+[/extended tile]
+
+[virtual movable area]
+362	152	155	220	292	170	73	190	514	153	95	210	103	224	240	86	605	216	120	119	689	233	180	50	
+[/virtual movable area]
+
+[sound]
+`M_GATE_NEW`
+
+[/sound]
+
+[animation]
+`Seria_Room/backgruond_eff.ani`
+`[bottom]`
+455	128	0	`Seria_Room/left_door.ani`
+`[bottom]`
+20	154	0	`Seria_Room/backgruond.ani`
+`[distantback]`
+35	-153	0	`Animation/obj/SeriaLight01_left.ani`
+`[normal]`
+868	209	0	`Animation/obj/SeriaLight00_left.ani`
+`[normal]`
+868	210	0	`Seria_Room/backgruond_40px.ani`
+`[bottom]`
+35	360	0	`Seria_Room/Flower_1.ani`
+`[normal]`
+688	-180	0	`Seria_Room/Flower_2.ani`
+`[normal]`
+258	-143	0	`Seria_Room/Flower_2.ani`
+`[normal]`
+123	-121	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+697	-132	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+791	-142	0	`Seria_Room/Leaf_2.ani`
+`[normal]`
+671	-134	0	`Seria_Room/Leaf_2.ani`
+`[normal]`
+619	-145	0	`Seria_Room/Leaf_3.ani`
+`[normal]`
+197	-118	0	`Seria_Room/Leaf_3.ani`
+`[normal]`
+141	-152	0	`Seria_Room/Leaf_3.ani`
+`[normal]`
+38	-148	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+641	-148	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+237	-143	0	`Seria_Room/backgruond_light.ani`
+`[normal]`
+446	131	0	`Seria_Room/backgruond_light_1.ani`
+`[normal]`
+446	130	0	`Seria_Room/backgruond_light_2.ani`
+`[normal]`
+446	130	0	
+[/animation]
+
+[NPC]
+2	`[left]`
+443	125	0	32	`[right]`
+751	190	0	22	`[right]`
+255	200	0	3084	`[right]`
+100	310	0	100000050	`[right]`
+589	172	0	500000103	`[left]`
+557	147	0	400001390	`[right]`
+340	105	0	
+[/NPC]
+
+[pvp channel limit npc]
+74	
+[/pvp channel limit npc]
+
+[wide mode camera vertical correction]
+-40	
+[limit map camera move]
+
+[top edge]
+0	0	
+[/limit map camera move]
+

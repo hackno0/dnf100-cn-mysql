@@ -1,0 +1,124 @@
+#PVF_File
+
+[name]
+`精灵宝戒`
+[grade]
+1
+[rarity]
+2
+[usable job]
+`[all]`
+[/usable job]
+[attach type]
+`[account]`
+[minimum level]
+1
+[weight]
+0
+[price]
+0
+[value]
+0
+[icon]
+`Item/stackable/MonsterCard_icon.img`
+109
+[field image]
+`Item/field_material.img`
+30
+[stackable type]
+`[material expert job]`
+1
+[move wav]
+`PAPER_TOUCH`
+[string data]
+`Interface/MonsterCard/MonsterCard_image.img`
+`[weapon]`
+`[coat]`
+`[pants]`
+`[shoulder]`
+`[waist]`
+`[shoes]`
+`[amulet]`
+`[wrist]`
+`[ring]`
+`[support]`
+`[magic stone]`
+`[earring]`
+`[title name]`
+[/string data]
+[sub type]
+1
+[int data]
+109	62012
+[/int data]
+[item category]
+`monster card`
+[/item category]
+[enchant table]
+[enchant index]
+0	
+[physical defense]
+32	
+[physical critical hit]
+5
+[magical critical hit]
+5
+[fame table]
+`enchant`
+1	
+[/enchant index]
+
+[enchant index]
+1	
+[physical defense]
+34	
+[physical critical hit]
+5
+[magical critical hit]
+5
+[fame table]
+`enchant`
+1	
+[/enchant index]
+
+[enchant index]
+2	
+[physical defense]
+36	
+[physical critical hit]
+5
+[magical critical hit]
+5
+[fame table]
+`enchant`
+1	
+[/enchant index]
+[/enchant table]
+[buff character single enchant table]
+[enchant index]
+0	
+[magical critical hit]
+2	
+[fame table]
+`enchant`
+1	
+[/enchant index]
+
+[enchant index]
+1	
+[magical critical hit]
+3	
+[fame table]
+`enchant`
+1	
+[/enchant index]
+
+[enchant index]
+2	
+[magical critical hit]
+4	
+[fame table]
+`enchant`
+1	
+[/enchant index]
+[/buff character single enchant table]

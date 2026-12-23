@@ -1,0 +1,67 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710881>`}	
+[explain]
+{8=`<13::chn_explain_490710881>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710881>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+756	
+[icon mark]
+`Item/IconMark_cn.img`
+84	
+[field image]
+`Item/FieldImage.img`
+28	
+[stackable type]
+`[upgrade limit cube]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[string data]
+{8=`<13::chn_error_10008649>`}	
+[/string data]
+
+
+[action type]
+`[limited cube]`
+
+[/action type]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[upgrade limit cube info]
+
+[A condition item]
+490710844	1	490710845	1	490710846	1	490710847	1	490710848	1	490710849	1	490710850	1	490710851	1	490710852	1	490710853	1	490710854	1	490710855	1	
+[/A condition item]
+
+[B condition item]
+3037	10	
+[result item]
+490710844	1	800	490710845	1	800	490710846	1	800	490710847	1	800	490710848	1	800	490710849	1	800	490710850	1	800	490710851	1	900	490710852	1	900	490710853	1	900	490710854	1	900	490710855	1	800	
+[/result item]
+
+[/upgrade limit cube info]
+

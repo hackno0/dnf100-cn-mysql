@@ -1,0 +1,67 @@
+{
+  "schema": 3,
+  "profile": "current100-wisdom-user-20220421-baseline",
+  "evidence": "User-supplied community baseline, not official exact probabilities: gold 10%, at least one epic per run 13%, mythic 0.07%. Rainbow guarantees one mythic; optional companion epics reuse the configured base epic hit rate when no separate rate is supplied. Local adaptation of the referenced 95 server independent-trial mechanism: trial count/weights come from the current100 hellparty.etc default difficulty table, and a conditional binomial quantity draw preserves the configured per-run hit rate. This calibration is not a recovered official Wisdom server formula. Equipment identities/weights are PVF area78. Fragments are guaranteed, normal 8-11 and adventure 11-14. No pity. User revision: ancient wisdom remnants (10313659) independently drop at20%, uniformly1-3 on success; wisdom guidance crystals (10313633) independently drop at1%, exactly one on success. Both difficulties use the same material probabilities. This replaces the mythic-only remnant condition.",
+  "scale": 100000,
+  "rates": {
+    "epicWeight": 13000,
+    "mythicWeight": 70,
+    "goldPillarWeight": 10000
+  },
+  "epic": {
+    "quantitySource": "pvf-default-hell-trials",
+    "trials": [
+      {
+        "attempts": 8,
+        "weight": 100
+      }
+    ],
+    "trialSource": "current Script.pvf etc/hellparty.etc [difficulty], tier A attempts8 epic-weight100; remaining tiers epic-weight0"
+  },
+  "materials": [
+    {
+      "itemId": 10313459,
+      "weight": 100000,
+      "quantities": [
+        {
+          "minimum": 8,
+          "maximum": 11
+        },
+        {
+          "minimum": 11,
+          "maximum": 14
+        }
+      ]
+    },
+    {
+      "itemId": 10313659,
+      "condition": "always",
+      "weight": 20000,
+      "quantities": [
+        {
+          "minimum": 1,
+          "maximum": 3
+        },
+        {
+          "minimum": 1,
+          "maximum": 3
+        }
+      ]
+    },
+    {
+      "itemId": 10313633,
+      "condition": "always",
+      "weight": 1000,
+      "quantities": [
+        {
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "minimum": 1,
+          "maximum": 1
+        }
+      ]
+    }
+  ]
+}

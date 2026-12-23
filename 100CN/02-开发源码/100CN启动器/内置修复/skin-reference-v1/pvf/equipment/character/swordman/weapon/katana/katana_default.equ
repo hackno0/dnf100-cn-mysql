@@ -1,0 +1,125 @@
+#PVF_File
+
+[name]
+{8=`<3::name_27850>`}	
+[grade]
+1	
+[rarity]
+0	
+[usable job]
+`[swordman]`
+`[demonic swordman]`
+`[at swordman]`
+
+[/usable job]
+
+[attach type]
+`[free]`
+
+[minimum level]
+1	
+[attack speed]
+80	
+[price]
+20000	
+[repair price]
+16000	
+[value]
+14400	
+[equipment physical attack]
+5	5	
+[add equipment physical attack]
+-5	-5	
+[equipment magical attack]
+5	5	
+[add equipment magical attack]
+-5	-5	
+[physical critical hit]
+2	
+[add physical critical hit]
+-2	
+[icon]
+`Item/weapon/swordman/katana.img`
+3	
+[field image]
+`Item/FieldImage.img`
+11	
+[equipment type]
+`[weapon]`
+20	
+[animation job]
+`[at swordman]`
+
+[variation]
+0	0	
+[layer variation]
+2050	`at_katanaa`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[layer variation]
+650	`at_katanab`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[layer variation]
+1350	`at_katanax`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[animation job]
+`[swordman]`
+
+[variation]
+0	0	
+[layer variation]
+2790	`katanac`
+
+[equipment ani script]
+`equipment/character/swordman.lay`
+
+[layer variation]
+650	`katanab`
+
+[equipment ani script]
+`equipment/character/swordman.lay`
+
+[animation job]
+`[demonic swordman]`
+
+[variation]
+0	0	
+[layer variation]
+2790	`katanac`
+
+[equipment ani script]
+`equipment/character/dsswordman.lay`
+
+[layer variation]
+650	`katanab`
+
+[equipment ani script]
+`equipment/character/dsswordman.lay`
+
+[sub type]
+1	
+[move wav]
+`SWDA_TOUCH`
+
+[durability]
+45	
+[weight]
+0	
+[item group name]
+`katana`
+
+[cool time]
+10000	
+[impossible contents]
+`disjoint`
+
+[/impossible contents]
+

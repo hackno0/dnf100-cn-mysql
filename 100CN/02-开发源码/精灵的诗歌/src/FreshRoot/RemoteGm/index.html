@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>100 测试服 · GM 管理</title><link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+  <script src="/management.js" defer></script>
+</head>
+<body>
+  <header><div><span class="brand">100</span><div><strong>测试服管理</strong><small>角色、资产与发放</small></div></div><div><span id="operator"></span><button id="logout" hidden>退出管理</button></div></header>
+  <main>
+    <section id="login" class="card login"><span class="eyebrow">GM CONSOLE</span><h1>登录测试服管理</h1><p>使用独立管理账号登录。</p>
+      <form id="login-form"><label>管理账号<input name="username" autocomplete="username" required></label><label>管理密码<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">登录</button></form>
+    </section>
+    <div id="workspace" hidden>
+      <section class="page-head"><div><span class="eyebrow">DNF 100 · 测试环境</span><h1>服务与角色</h1><p id="summary">正在读取服务状态…</p></div><button id="refresh">刷新数据</button></section>
+      <nav class="section-links"><a href="#career-panel">转职与觉醒</a><a href="#task-panel">任务管理</a><a href="#testing-shortcuts">任务券与次数恢复</a></nav>
+      <section class="layout">
+        <aside class="card"><div class="section-title"><h2>角色列表</h2><span id="role-count"></span></div><label class="search">查找角色或账号<input id="search" type="search" placeholder="角色名、账号或角色编号"></label><div id="roles"></div><p id="empty" hidden>当前还没有角色。创建测试账号后，在游戏内创建角色。</p></aside>
+        <div class="main-column">
+          <section class="card"><div class="section-title"><div><h2 id="role-name">选择一个角色</h2><p id="role-detail">选择后查看余额、疲劳与在线状态。</p></div><span id="online" class="badge"></span></div><div id="balances" class="stats"></div></section>
+          <section class="card"><h2>角色调整</h2><p>金币、点券和等级在角色退出到选角界面后修改；疲劳在回城后恢复。</p>
+            <form id="adjust-form" class="grid"><label>调整项目<select name="kind"><option value="gold">设置金币</option><option value="cera">设置点券</option><option value="level">设置等级</option><option value="fatigue">恢复全部疲劳</option></select></label><label>目标数值<input name="amount" type="number" min="0" max="2147483647" step="1" required value="0"></label><button class="primary">核对并保存</button></form>
+          </section>
+          <section class="card"><h2>物品邮件</h2><p>物品使用本版编号，发送到所选角色邮箱。可先查询原生物品选项，再确认发放。</p>
+            <form id="mail-form" class="grid"><label>物品编号<input name="itemId" type="number" min="1" step="1" required></label><label>数量<input name="count" type="number" min="1" max="2147483647" step="1" value="1" required></label><label>邮件标题<input name="text" maxlength="80" value="测试服 GM 发放"></label><button class="primary">核对并发信</button></form><div class="actions"><button id="inbox">查看邮箱</button><button id="item-options">查询物品选项</button></div>
+          </section>
+          <section class="card" id="testing-shortcuts"><h2>测试快捷操作</h2><p>任务完成券会发到所选角色邮箱；副本和团本次数按当前角色的原生每日、每周计数一次恢复。</p>
+            <div class="grid"><label>任务完成券<select id="ticket-kind"><option value="">正在读取 100 原生目录…</option></select></label><label>数量<input id="ticket-count" type="number" min="1" max="99" step="1" value="1"></label></div>
+            <div class="actions"><button id="send-ticket" class="primary">核对并发送任务完成券</button><button id="unlock-dungeons">解锁全部副本前置任务</button><button id="reset-counts" class="primary">核对并恢复副本/团本次数</button></div>
+            <p>完成券保留原生等级和职业条件。副本前置解锁只补任务标记，不发任务奖励；次数恢复包含普雷、漩涡、希洛克、奥兹玛及周常，需要退到选角界面。</p>
+          </section>
+          <section class="card" id="career-panel"><div class="section-title"><h2>转职与觉醒</h2><button id="career-refresh">刷新职业</button></div><p id="career-current">选择角色后读取职业。</p>
+            <div class="grid"><label>基础职业<select id="career-job"></select></label><label>转职分支<select id="career-branch"></select></label><label>觉醒阶段<select id="career-stage"></select></label><button id="career-save" class="primary">写入转职 / 觉醒</button></div>
+            <p>同账号角色退到选角后修改。更换基础职业前需卸下装备、护石和符文；修改会按目标职业重置技能和快捷栏，冲突任务会提示处理。</p>
+            <div class="grid"><label>剩余 SP（0–50000）<input id="career-sp" type="number" min="0" max="50000" step="1"></label><button id="career-sp-save">设置剩余 SP</button><label>额外 TP（0–200）<input id="career-tp" type="number" min="0" max="200" step="1"></label><button id="career-tp-save">设置 TP 加成</button></div>
+            <div class="actions"><button id="career-reset">重置当前职业技能</button></div><details><summary>已学技能</summary><div class="table-wrap"><table><thead><tr><th>技能编号</th><th>等级</th><th>技能栏位置</th></tr></thead><tbody id="career-skills"></tbody></table></div></details>
+          </section>
+          <section class="card" id="task-panel"><div class="section-title"><h2>任务管理</h2><button id="task-refresh">刷新任务</button></div><p>按 100 原生任务目录查询。测试完成只写任务标记，不发经验、金币或物品；转职与觉醒请使用上方专用功能。</p>
+            <form id="task-search-form" class="grid"><label>任务名称或编号<input id="task-search" type="search" maxlength="80" placeholder="例如：希洛克、12312"></label><label>任务类别<select id="task-grade"><option value="">全部类别</option></select></label><label>任务状态<select id="task-state"><option value="all">全部状态</option><option value="available">可接</option><option value="active">已接取</option><option value="completed">已完成</option><option value="locked">条件未满足</option></select></label><button class="primary">搜索</button></form>
+            <div class="table-wrap"><table><thead><tr><th><input id="task-select-all" type="checkbox" aria-label="选中本页可操作任务"></th><th>任务</th><th>状态</th><th>操作</th></tr></thead><tbody id="task-rows"></tbody></table></div>
+            <div class="actions"><button id="task-prev">上一页</button><span id="task-page"></span><button id="task-next">下一页</button></div>
+            <div class="actions"><button id="task-complete" class="primary">完成所选任务</button><button id="task-chain">完成所选任务及前置链</button><button id="task-uncomplete">取消所选完成标记</button></div>
+            <div class="task-reset"><label>清空确认：填写当前角色名<input id="task-confirm-name" autocomplete="off" placeholder="仅在清空时需要"></label><div class="actions"><button id="task-clear-active">清空在接任务</button><button id="task-reset" class="danger">清空该角色任务记录</button><button id="task-history">查看修改记录 / 撤销</button></div><p>清空保留账号共享任务、已发奖励回执、职业及背包；重新进角色后按当前等级重新提供任务。清空和批量写入前会再次显示目标角色与范围。</p></div>
+          </section>
+          <section class="card"><h2>测试账号</h2><form id="account-form" class="grid"><label>账号<input name="account" pattern="[a-z0-9_.-]{1,30}" maxlength="30" autocomplete="off" required></label><label>初始密码<input name="password" type="password" maxlength="64" autocomplete="new-password" required></label><button class="primary">核对并创建</button></form><button id="accounts">查看账号列表</button></section>
+          <details class="card"><summary>原生管理接口</summary><p>调用 100 已有的管理功能。写入前会显示角色和参数，操作后保留回执。</p><form id="native-form"><label>操作<select name="operation" id="native-operation"></select></label><label>参数（JSON）<textarea name="payload" rows="6">{}</textarea></label><button class="primary">执行所选操作</button></form></details>
+          <section class="card"><div class="section-title"><h2>操作结果</h2><span id="request-id"></span></div><pre id="result">尚未执行操作。</pre></section>
+        </div>
+      </section>
+    </div>
+    <p id="feedback" role="status" hidden></p>
+  </main>
+  <dialog id="review"><h2>确认本次操作</h2><p id="review-target"></p><p id="review-description"></p><details><summary>操作参数</summary><pre id="review-parameters"></pre></details><div class="actions"><button id="cancel">返回修改</button><button id="confirm" class="primary">确认执行</button></div></dialog>
+</body>
+</html>

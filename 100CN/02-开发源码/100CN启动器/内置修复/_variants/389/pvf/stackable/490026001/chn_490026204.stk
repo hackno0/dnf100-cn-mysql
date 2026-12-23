@@ -1,0 +1,50 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026204>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026204>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+10000	
+[icon]
+`Item/stackable/consumption_event.img`
+237	
+[icon mark]
+`item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+32	
+[stackable type]
+`[enchant waste]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[monster card id]
+490026219	
+[/monster card id]
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[expert type]
+`[enchanter]`
+

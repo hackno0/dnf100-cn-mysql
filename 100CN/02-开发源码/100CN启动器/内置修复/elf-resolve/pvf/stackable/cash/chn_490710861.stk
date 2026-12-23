@@ -1,0 +1,53 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710861>`}	
+[explain]
+{8=`<13::chn_explain_490710861>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710861>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[free]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+754	
+[icon mark]
+`Item/IconMark_cn.img`
+77	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+
+[booster category num]
+1	0	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+490710824	4	490710825	4	490710826	4	490710827	4	490710828	4	490710829	4	490710830	4	490710831	4	490710832	4	490710833	4	490710834	4	490710835	4	490710836	4	490710837	4	490710838	4	490710839	4	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_item>`}	
+[/booster category name]
+
+[hide booster info]
+1	

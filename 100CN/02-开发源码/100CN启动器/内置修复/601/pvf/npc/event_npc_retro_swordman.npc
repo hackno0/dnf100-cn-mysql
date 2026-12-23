@@ -1,0 +1,55 @@
+#PVF_File
+
+[small face]
+`Map/Npc/NpcFace04.img`
+73	
+[big face]
+`Map/Npc/NpcFace03.img`
+30	
+[popup face]
+`Map/Npc/NpcFace04.img`
+73	
+[field animation]
+`Animation/event_npc_Retro_swordman.ani`
+
+[look around]
+0	
+[name]
+{8=`<8::BitNFighter_name_00>`}	
+[field name]
+{8=`<8::BitNFighter_field_name_00>`}	
+[role]
+`[item shop]`
+400000158	`[open link event popup]`
+0	
+[/role]
+
+[npc role data]
+`[open link event popup]`
+
+[string data]
+{8=`<8::role_100000634>`}	`bit and fighter event window`
+
+[/string data]
+
+[int data]
+601	
+[/int data]
+
+[/npc role data]
+
+[click area]
+40	15	20	80	60	120	20	20	
+[field role]
+
+[name]
+{8=`<8::BitNFighter_minigame_title>`}	
+[img]
+`Interface2/popup_menu/popup_icon_npc.img`
+67	
+[/field role]
+
+[open visible event]
+601	
+[event id]
+601	

@@ -1,0 +1,100 @@
+﻿100CN 典藏单机版 1.0　修复源码
+编译说明　|　对应 1.0增量修复 20261222-065933
+
+一、快速编译
+
+1. 完整解压源码包，建议放在较短的本地目录，例如 D:\CN100Src。
+   进入能看到「一键编译.cmd」「build.ps1」「02-开发源码」的目录。
+   不要单独移动 FreshRoot 或启动器项目。根目录的构建文件负责选择版本和依赖。
+2. 使用 Windows x64，安装 .NET 10 SDK x64 和 PowerShell 7.2 或更高版本的 PowerShell 7。
+   请确认命令 dotnet --version 输出 10.0.x，pwsh --version 输出 PowerShell 7.x。
+   单机入口还使用 Windows 自带的 .NET Framework 4.x x64 C# 编译器。
+3. 双击「一键编译.cmd」。也可以在源码根目录打开终端执行下面的命令。
+
+   pwsh -NoProfile -File .\build.ps1
+
+4. 看到「编译完成」后，到「构建输出\程序\服务端」查看结果。
+   主程序包括「核心\FreshRoot.dll」「100CN典藏启动器\100CN启动器.dll」和「启动单机.exe」。
+   构建过程不启动游戏、不读取角色、不自动安装，也不要求先下载完整客户端。
+
+默认构建使用本地 NuGet 源和本版内嵌依赖。已在 Windows x64、.NET SDK 10.0.403、
+PowerShell 7.7 下使用独立的空缓存编译。包里包含四个 NuGet 依赖，不包含 SDK 安装程序。
+
+二、选择编译目标
+
+在源码根目录执行其中一条命令。每条命令只写入本目录下的「构建输出」。
+
+   pwsh -NoProfile -File .\build.ps1 -项目 服务端
+   pwsh -NoProfile -File .\build.ps1 -项目 启动器
+   pwsh -NoProfile -File .\build.ps1 -项目 入口
+   pwsh -NoProfile -File .\build.ps1 -项目 客户端组件
+   pwsh -NoProfile -File .\build.ps1 -项目 全部
+
+默认「主程序」编译前三项。「全部」另编译两个本区 C++ 组件。只有编译客户端组件时才需要
+Visual Studio 2022 Build Tools 的 C++ x64 工具和 Windows 10 或 11 SDK。
+本次使用 MSVC 14.44 和 Windows SDK 10.0.26100.0。使用其他 VS 安装方式时，可从
+“x64 Native Tools Command Prompt for VS 2022”进入源码根目录后执行上述命令。
+
+C++ 输出在「构建输出\客户端组件」。us100_client.dll 和 us100_shortcuts.dll 是本区配套组件。
+启动器部分功能会识别已知组件版本。自行改动组件后请核对配套接口和版本判断，避免混用。
+本次 1.0 增量修复本身不要求替换这两个组件。
+
+三、从哪里改
+
+• 服务端　02-开发源码\精灵的诗歌\src\FreshRoot
+  项目为 FreshRoot.csproj，目标 net10.0，Release 构建开启 CN100Shortcuts。
+  转职变更看 GameServer.CareerChange.cs，职业体验看 GameServer.CareerPreview.cs。
+  技能数据看 all-job-skills.json，学习限制看 CharStore.Branch.cs。
+  无色消耗和称号进度看 EventSkillUseCN.Pvf.cs。
+  初装由 CharStore.cs 和 CharStore.CreationEquipment.Pvf.cs 按职业分支发放。
+
+• 启动器　02-开发源码\100CN启动器
+  项目为 100CN启动器.csproj，目标 net10.0-windows，使用 Windows Forms 与 WebView2。
+  「界面」下为启动器、GM 和 MOD 管理页面。「内置修复」下有 12,795 份本版修复文件。
+  五项强化技能的六条说明位于「内置修复\skill-tp-text-v1\merge\string\skill.chn.str」。
+  修改内置修复目录后重新编译启动器，脚本会核对文件内容，发现改动后重新生成内嵌修复包。
+
+• 通用 MOD 管理　02-开发源码\MOD管理核心
+  启动器直接编译本目录的管理代码。修复名称登记见 ModFolders.cs。
+  本版服务端和合并器采用不同的 ModRules.cs。
+  「02-开发源码\精灵的诗歌\服务端规则」保留实际编进服务端的版本。
+  「02-开发源码\MOD管理核心\PVF合并」保留合并器版本。
+  Directory.Build.targets 已将二者分开，不要用其中一份覆盖另一份。
+
+• 启动入口与客户端组件
+  入口源码在「02-开发源码\独立运行\启动单机.cs」。
+  C++ 源文件、头文件及地图表在「02-开发源码\客户端组件\native\client_runtime」。
+  「03-MOD开发」只保留启动器工程直接嵌入的两份房间补边动画，合计 389 字节。
+  本源码包不包含 100CN典藏MOD 作者工程、装扮或其他作品素材。
+
+• 发行对照
+  「1.0增量修复.txt」为本次玩家更新内容。「两轮职业修复文件.csv」列出 12 个改动文件。
+  另有技能字段、中文说明、建角装备和客户端技能树核对表，便于定位对应数据。
+  「9项发行文件.csv」记录本次补丁相对 1.0 首发的九个玩家路径和原发行 SHA256。
+  主程序编译完成后，查看「构建输出\本次编译对照.csv」可比较本地输出和原发行文件。
+  编译目录、编译器版本、调试信息和构建时间会影响文件校验值。单个文件校验值不同不等于编译失败。
+
+四、依赖与边界
+
+• 「构建支持\离线包」含 Npgsql 9.0.3、Microsoft.Extensions.Logging.Abstractions 8.0.2、
+  Microsoft.Extensions.DependencyInjection.Abstractions 8.0.2、Microsoft.Web.WebView2 1.0.3179.45。
+  NuGet.Config 使用本地源。添加新包时同时更新项目引用和离线包，避免依赖开发机的全局缓存。
+• 「构建支持\内嵌资源」含发行时的通用合并组件 CN100.ModRuntime.zip、物品索引 CN100.Items.gz
+  和内置修复基准 CN100.Repairs.zip。修复原文件随包提供，直接修改源码目录即可。
+  首次或后续构建都会比对修复内容。保持原样时复用发行资源，改动时从修复目录重新打包。
+• 包含自维护的「PVF合并」和「物品检索」工程源码。常规编译直接嵌入已核对的合并组件和索引。
+  单独重建这两个辅助工程需要配套的外部 PVF-Utility 开发环境，重建物品索引还需要同版原始资料。
+  修改这两个子工程不会自动刷新发行组件或索引。自行重建后须同步相应的内嵌依赖再编译启动器。
+• 本包聚焦 1.0 已发布的维护工程。没有打包原游戏客户端、第三方引擎源码、完整运行库、
+  玩家存档、账号数据、工作区备份、私钥库或历史构建目录。第三方组件保留各自的许可说明。
+
+五、常见问题
+
+• 找不到 dotnet 或只安装了运行时　安装 .NET 10 SDK x64 并重新打开终端。
+• 找不到 pwsh　安装 PowerShell 7 x64，确认 pwsh.exe 可从终端运行。
+• 报错找不到 windows.h　检查是否装了 Windows SDK 和 C++ 桌面开发工具。只编译主程序可略过 C++。
+• 找不到本地包或内嵌资源　先完整解压并保留目录结构，检查「构建支持」、NuGet.Config 和
+  Directory.Build.targets 是否齐全。Windows 路径过长时改用更短的解压位置。
+• 要在游戏里验证时，另用 1.0 测试副本。按「发行对照\9项发行文件.csv」中的相对路径选择已改文件。
+  新增的界面或依赖文件也要一起带上。保留原来的「服务端\运行库」「服务端\单机通信」和「客户端」。
+  运行启动器还需要 WebView2 Runtime。源码和编译输出仅用于开发，不能单独充当完整游戏。

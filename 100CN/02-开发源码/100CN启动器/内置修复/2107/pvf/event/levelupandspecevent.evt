@@ -1,0 +1,85 @@
+#PVF_File
+
+[control panel]
+` event_levelup_and_spec_2201`
+`2021-12-23 06:00:00`
+`2037-12-31 06:00:00`
+1	
+[/control panel]
+
+[is select level acc character]
+0	
+[no process level acc character]
+0	
+[ui file]
+`UI/Event/DailyMission/withcountdown.xui`
+
+[first login reward]
+490025807	1	`event_368_mail_title_01`
+`event_368_mail_msg_01`
+
+[/first login reward]
+
+[levelup reward]
+10	490025811	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+20	490025814	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+30	490025816	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+40	490025818	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+50	490025820	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+60	490025822	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+70	490025825	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+80	490025827	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+90	490025828	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+95	490025831	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+100	490025832	1	`event_368_mail_title_03`
+`event_368_mail_msg_01`
+
+[/levelup reward]
+
+[prevent delete charac]
+1	
+[job]
+`[all]`
+
+[grow up]
+-1	
+[use guide pannel]
+0	
+[once character popup]
+`jrun character select window`
+
+[connect event index]
+851	
+[spec level]
+1	
+[registable level]
+1	2	3	4	5	6	7	8	9	10	11	12	13	14	15	16	17	18	19	20	21	22	23	24	25	26	27	28	29	30	31	32	33	34	35	36	37	38	39	40	41	42	43	44	45	46	47	48	49	50	51	52	53	54	55	56	57	58	59	60	61	62	63	64	65	66	67	68	69	70	71	72	73	74	75	76	77	78	79	80	81	82	83	84	85	86	87	88	89	90	91	92	93	94	95	96	97	98	99	
+[/registable level]
+
+[question icon tooltip]
+{8=`<23::event_368_1_0_question_msg>`}	-125	0	
+[/question icon tooltip]
+
+[spec question icon tooltip]
+{8=`<23::event_368_1_1_question_msg>`}	-125	0	{8=`<23::event_368_1_2_question_msg>`}	-125	0	
+[/spec question icon tooltip]
+
+[select character mark image]
+`Interface2/selectcharacter/Modecover.img`
+1	
+[spec reward]
+
+[/spec reward]
+
+[prevent delete charac]
+1	

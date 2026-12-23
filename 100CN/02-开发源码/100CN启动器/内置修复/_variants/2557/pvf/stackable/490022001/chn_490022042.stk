@@ -1,0 +1,61 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022042>`}	
+[explain]
+{8=`<13::chn_explain_490022042>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022042>`}	
+[grade]
+1	
+[rarity]
+7	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+2510	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[upgradable legacy]`
+1	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[fix upgrade]
+0	
+[int data]
+100050897	100	1	100050898	100	1	100050899	100	1	100060773	100	1	100060774	100	1	100060775	100	1	100070717	100	1	100070718	100	1	100070719	100	1	100080743	100	1	100080744	100	1	100080745	100	1	100090548	100	1	100090549	100	1	100090550	100	1	100312842	100	1	100312843	100	1	100312844	100	1	100312845	100	1	100390336	100	1	100390337	100	1	100390338	100	1	100390339	100	1	100050912	100	1	100312846	100	1	100390340	100	1	100060786	100	1	100312847	100	1	100390341	100	1	100070728	100	1	100312848	100	1	100390342	100	1	100080752	100	1	100312849	100	1	100390343	100	1	
+[/int data]
+
+[lottery use cost]
+0	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	
+[confirm to use]
+{8=`<20::FlyingShipStory_Common_03>`}	

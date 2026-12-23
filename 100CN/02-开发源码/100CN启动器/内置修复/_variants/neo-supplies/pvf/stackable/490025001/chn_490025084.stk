@@ -1,0 +1,75 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025084>`}	
+[explain]
+{8=`<13::chn_explain_490025084>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025084>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+50	
+[icon]
+`Item/stackable/consumption.img`
+403	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+32	
+[stackable type]
+`[expert town potion]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[expiration date]
+`2022-04-21 06:00:00`
+
+[action type]
+`[add fatigue]`
+30	
+[/action type]
+
+[use action packet]
+1	
+[cooltime maintenance]
+1	1	1	
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[total usable count]
+1	
+[item category]
+`event`
+
+[/item category]
+
+[purchase limit]
+`account`
+`weekly`
+1	
+[/purchase limit]
+
+[need material]
+490024517	10	
+[/need material]
+

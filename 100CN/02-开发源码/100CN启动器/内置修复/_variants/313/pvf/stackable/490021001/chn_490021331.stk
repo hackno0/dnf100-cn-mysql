@@ -1,0 +1,68 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490021331>`}	
+[explain]
+{8=`<13::chn_explain_490021331>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490021331>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+1000	
+[icon]
+`Item/stackable/consumption.img`
+317	
+[icon mark]
+`item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+24	
+[stackable type]
+`[etc]`
+0	
+[move wav]
+`BOOK_TOUCH`
+
+[expiration date]
+`2021-05-20 06:00:00`
+
+[action type]
+`[equipment purify]`
+
+[/action type]
+
+[item category]
+`event`
+
+[/item category]
+
+[need material]
+490014491	100	
+[/need material]
+
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+

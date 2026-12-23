@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>FreshRoot</AssemblyName>
+    <Version>1.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>annotations</Nullable>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <!-- Keep the local client and server paired even in an isolated build without a sibling client folder.
+       -p:CN100Shortcuts=false still produces a standalone base version. -->
+  <PropertyGroup Condition="'$(CN100Shortcuts)' == ''">
+    <CN100Shortcuts>true</CN100Shortcuts>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(CN100Shortcuts)' == 'true'">
+    <DefineConstants>$(DefineConstants);CN100_SHORTCUTS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(CN100Shortcuts)' == 'true'">
+    <EmbeddedResource Include="shortcut-rules.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="9.0.3" />
+    <PackageReference Include="MySqlConnector" Version="3.0.0" />
+  </ItemGroup>
+  <ItemGroup><EmbeddedResource Include="gm-quest-names.json" LogicalName="FreshRoot.gm-quest-names.json" /><EmbeddedResource Include="avatar-model-jobs.json.gz" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="gift-resources.json.gz" /><EmbeddedResource Include="equipment-kinds.json.gz" /></ItemGroup>
+<ItemGroup><EmbeddedResource Include="aura-travel.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="quest-catalog.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="swordman-skills.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="branch-grants.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="past-quests.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="all-job-skills.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="quest-collection-drops.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="awakening-profiles.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="awakening-skill-caps.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="initial-job-skills.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="npc-quests.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="equipment-repair.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="extended-quest-rooms.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="jade-options.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="dungeon-rewards.json"/><EmbeddedResource Include="card-reward-items.json"/><EmbeddedResource Include="wisdom-drops.json"/></ItemGroup><ItemGroup><EmbeddedResource Include="talisman-box-pool.json"/><EmbeddedResource Include="siroco-quest-layouts.json"/></ItemGroup><ItemGroup><EmbeddedResource Include="special-dungeon-layouts.json"/><EmbeddedResource Include="special-dungeon-rooms.json"/><EmbeddedResource Include="oculus-rules.json"/><EmbeddedResource Include="sirocco-challenge-layouts.json"/><EmbeddedResource Include="sirocco-challenge-rooms.json"/><EmbeddedResource Include="sirocco-raid-layouts.json"/><EmbeddedResource Include="sirocco-raid-rooms.json"/><EmbeddedResource Include="exile-blackcrow-layouts.json"/><EmbeddedResource Include="exile-blackcrow-rooms.json"/><EmbeddedResource Include="ozma-raid-layouts.json"/><EmbeddedResource Include="ozma-raid-rooms.json"/><EmbeddedResource Include="prey-fiendwar-layouts.json"/><EmbeddedResource Include="prey-fiendwar-rooms.json"/></ItemGroup><ItemGroup><EmbeddedResource Include="equipment-meta.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="sewing-pool.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="equipment-craft.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="wisdom-pools.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="battlepass-catalog.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="avatar-option-rules.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="account-cargo-policy.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="evildom-boss-runes.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="saint-talisman-box-pool.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="equipment-adjustments.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="medal-daphne.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="blade-dungeon-layouts.json" /><EmbeddedResource Include="blade-dungeon-rooms.json" /><EmbeddedResource Include="blade-quest-catalog.json" /><EmbeddedResource Include="blade-shop.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="miang-catalog.json.gz" /><EmbeddedResource Include="miang-dungeons.json.gz" /><EmbeddedResource Include="pet-beads.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="epic-quest-layouts.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="epic-quest-rooms.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="epic-quests-meta.json" /></ItemGroup><ItemGroup><EmbeddedResource Include="tutorial-data.json" /><EmbeddedResource Include="quest-rewards.json.gz" /></ItemGroup><ItemGroup><EmbeddedResource Include="wear-sale.json.gz" /></ItemGroup><ItemGroup>
+    <EmbeddedResource Include="story-drops.json.gz" />
+    <EmbeddedResource Include="weapon-craft-cn.json.gz" LogicalName="FreshRoot.weapon-craft-cn.json.gz" />
+    <EmbeddedResource Include="armor-craft-cn.json.gz" LogicalName="FreshRoot.armor-craft-cn.json.gz" />
+    <EmbeddedResource Include="legacy-jars.json.gz" LogicalName="FreshRoot.legacy-jars.json.gz" />
+    <EmbeddedResource Include="growth-rune-pools.json" />
+    <EmbeddedResource Include="rune-book.json.gz" LogicalName="FreshRoot.rune-book.json.gz" />
+    <EmbeddedResource Include="attendance-names.json.gz" LogicalName="FreshRoot.attendance-names.json.gz" />
+    <EmbeddedResource Include="rune-gifts.json.gz" LogicalName="FreshRoot.rune-gifts.json.gz" />
+    <EmbeddedResource Include="level-acceleration.json" LogicalName="FreshRoot.level-acceleration.json" />
+    <EmbeddedResource Include="sewing-cn.json.gz" LogicalName="FreshRoot.sewing-cn.json.gz" />
+    <EmbeddedResource Include="vagabond-lightsabers.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\..\MOD管理核心\PVF合并\ModRules.cs" Link="ModRules.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="equipment-price.json.gz" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../../RemoteTransport/*.cs" Link="RemoteTransport/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="RemoteGm/*" LogicalName="FreshRoot.RemoteGm.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
+
+
+
+

@@ -1,0 +1,32 @@
+#PVF_File
+
+[name]
+{8=`<15::name_18322>`}
+[map image]
+`WorldMap/Stadium.img`
+0
+[ui path]
+`WorldMap/UI/Stadium.xui`
+
+[dungeon]
+9609
+[in progress]
+6302	9609
+[in progress]
+6303	9609
+[in progress]
+6304	9610
+[in progress]
+6305	9609
+[in progress]
+6310	9609
+[in progress]
+6311	9610
+[in progress]
+6312	9608	-1
+[/dungeon]
+
+[quick party]
+1
+[hell dungeon]
+0

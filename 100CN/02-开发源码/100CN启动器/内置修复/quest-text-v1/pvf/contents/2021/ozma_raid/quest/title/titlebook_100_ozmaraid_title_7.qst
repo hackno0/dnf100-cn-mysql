@@ -1,0 +1,35 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_7033>`}	
+[grade]
+`[title]`
+
+[level]
+100	10000	
+[type]
+`[raid phase clear]`
+
+[sub type]
+0	
+[int data]
+1	7	1	20	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+100332216	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_ozma_condition_7033>`}	
+[condition data]
+0	{8=`<11::condition_data_7033>`}	
+[/condition data]
+

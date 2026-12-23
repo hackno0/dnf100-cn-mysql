@@ -1,0 +1,17 @@
+#PVF_File
+
+[NPC]
+20325	
+[type]
+`[etc]`
+
+[sell info]
+
+[item list]
+490009181	490009182	490009188	490009185	490009186	490009187	
+[/item list]
+
+[/sell info]
+
+[message]
+{8=`<5::And_01>`}	

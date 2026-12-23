@@ -1,0 +1,259 @@
+#PVF_File
+
+[play time]
+0	1200	1	1200	2	1200	3	900	6	1200	
+[/play time]
+
+[shop npc index]
+0	100000277	1	100000277	2	400001123	3	100000461	6	100000277	
+[/shop npc index]
+
+[dungeon index]
+0	100000007	1	0	2	400000389	3	100000213	6	100002669	
+[/dungeon index]
+
+[shop open monster index]
+0	109010572	1	109010572	2	407001138	3	109011027	6	407001138	
+[/shop open monster index]
+
+[boss]
+0	109010503	1	109010503	2	407001123	3	109011047	6	407001123	
+[/boss]
+
+[luise]
+0	109010542	1	109010542	2	407001128	6	407001128	
+[/luise]
+
+[rosebery ron]
+0	109010532	1	109010532	2	407001132	6	407001132	
+[/rosebery ron]
+
+[soryun]
+0	109010522	0	109010512	0	109010513	1	109010522	1	109010512	1	109010513	2	407001133	2	407001134	2	407001135	6	407001133	6	407001134	6	407001135	
+[/soryun]
+
+[grim seeker]
+0	109010532	2514	0	109010542	2715	1	109010532	2514	1	109010542	2715	2	407001132	2514	2	407001128	2715	3	109011021	2514	3	109011022	2715	6	407001132	2514	6	407001128	2715	
+[/grim seeker]
+
+[imposters]
+0	109010552	3318	0	109010562	3519	1	109010552	3318	1	109010562	3519	2	407001136	3318	2	407001137	3519	3	109011025	3318	3	109011026	3519	6	407001136	3318	6	407001137	3519	
+[/imposters]
+
+[kaiju]
+0	109010572	3720	0	109010582	3921	1	109010572	3720	1	109010582	3921	2	407001138	3720	2	407001139	3921	3	109011027	3720	3	109011028	3921	6	407001138	3720	6	407001139	3921	
+[/kaiju]
+
+[move object]
+0	109054546	0	0	109054547	0	0	109054548	1	1	109054546	0	1	109054547	0	1	109054548	1	2	109054546	0	2	109054547	0	2	109054548	1	3	109061694	0	6	109054546	0	6	109054547	0	6	109054548	1	
+[/move object]
+
+[extend mode boss]
+109011020	109011021	109011022	
+[/extend mode boss]
+
+[extend mode named]
+109011027	109011028	109011025	109011026	
+[/extend mode named]
+
+[extend mode random boss]
+0	1	2	0	2	1	1	0	2	1	2	0	2	0	1	2	1	0	
+[/extend mode random boss]
+
+[extend mode random named]
+0	1	2	3	1	0	2	3	0	1	3	2	1	0	3	2	2	3	0	1	2	3	1	0	3	2	0	1	3	2	1	0	
+[/extend mode random named]
+
+[extend mode named pos]
+1	0	3	0	1	2	3	2	
+[/extend mode named pos]
+
+[extend mode boss pos]
+1	1	2	1	3	1	
+[/extend mode boss pos]
+
+[extend mad soryun index]
+109010534	
+[extend town stair index]
+109057063	
+[extend stair grid pos]
+0	1	
+[imposters buff]
+25	0	50	0	0	
+[/imposters buff]
+
+[attack bonus damage rate]
+35	50	
+[extra attack bonus damage rate]
+50	35	
+[need fatigue]
+0	30	1	30	2	30	3	8	6	30	
+[/need fatigue]
+
+[disconnect wait time]
+300	
+[disconnect retry item]
+10313050	
+[limit daily enter count]
+0	1	1	1	2	1	3	-1	6	1	
+[/limit daily enter count]
+
+[limit weekly enter count]
+0	2	1	2	2	2	3	-1	6	2	
+[/limit weekly enter count]
+
+[limit weekly boss reward count]
+0	1	1	1	2	1	3	-1	6	1	
+[/limit weekly boss reward count]
+
+[kill coin limit bonus]
+0	109010582	4	1	109010582	4	2	407001139	4	3	109011028	2	6	407001139	4	
+[/kill coin limit bonus]
+
+[kill timeover bonus]
+0	109010532	20	0	109010542	20	1	109010532	20	1	109010542	20	2	407001132	20	2	407001128	20	3	109011025	33	3	109011026	33	6	407001132	20	6	407001128	20	
+[/kill timeover bonus]
+
+[recruiting area]
+0	81	1	990	328	1	81	1	990	328	2	81	1	990	328	3	81	3	990	328	6	81	1	990	328	
+[/recruiting area]
+
+[waiting area]
+0	81	2	700	260	1	81	2	700	260	2	81	2	700	260	3	81	4	700	260	6	81	2	700	260	
+[/waiting area]
+
+[movie time]
+77	
+[enter time]
+5200	
+[spawn plan]
+
+[normal]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	1	0	3	1	0	0	0	1	
+[/plan]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	0	0	3	1	0	0	1	1	
+[/plan]
+
+[plan]
+1	1	1	1	0	0	2	1	1	1	1	0	3	1	0	0	1	1	
+[/plan]
+
+[plan]
+1	1	1	0	1	0	2	1	1	1	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	0	1	0	2	1	1	1	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	1	1	0	2	1	1	0	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	0	0	0	2	1	1	1	1	0	3	1	0	1	1	1	
+[/plan]
+
+[hard]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	1	0	3	1	0	0	0	1	
+[/plan]
+
+[guide]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	1	0	3	1	0	0	0	1	
+[/plan]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	0	0	3	1	0	0	1	1	
+[/plan]
+
+[plan]
+1	1	1	1	0	0	2	1	1	1	1	0	3	1	0	0	1	1	
+[/plan]
+
+[plan]
+1	1	1	0	1	0	2	1	1	1	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	0	1	0	2	1	1	1	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	1	1	0	2	1	1	0	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	0	0	0	2	1	1	1	1	0	3	1	0	1	1	1	
+[/plan]
+
+[extend]
+
+[plan]
+
+[/plan]
+
+[single]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	1	0	3	1	0	0	0	1	
+[/plan]
+
+[plan]
+1	1	1	1	1	0	2	1	1	1	0	0	3	1	0	0	1	1	
+[/plan]
+
+[plan]
+1	1	1	1	0	0	2	1	1	1	1	0	3	1	0	0	1	1	
+[/plan]
+
+[plan]
+1	1	1	0	1	0	2	1	1	1	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	0	1	0	2	1	1	1	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	1	1	0	2	1	1	0	1	0	3	1	0	1	0	1	
+[/plan]
+
+[plan]
+1	1	1	0	0	0	2	1	1	1	1	0	3	1	0	1	1	1	
+[/plan]
+
+[/extend]
+
+[/spawn plan]
+
+[effect passive object index]
+109055674	
+[effect setting]
+90	1	100	5	120	20	
+[/effect setting]
+
+[repair machine index]
+317	
+[warning prayer rate]
+50	70	90	
+[/warning prayer rate]
+
+[nayu passive object index]
+0	109054103	1	109054103	2	490005439	3	109054103	6	490005439	
+[/nayu passive object index]
+
+[quest clear condition]
+0	-1	1	-1	2	-1	3	6229	6	-1	
+[/quest clear condition]
+
+[limit minimum member count]
+0	1	2	1	3	1	6	1	
+[/limit minimum member count]

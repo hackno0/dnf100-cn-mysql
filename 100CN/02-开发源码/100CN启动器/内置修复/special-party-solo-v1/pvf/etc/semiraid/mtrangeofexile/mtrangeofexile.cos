@@ -1,0 +1,134 @@
+
+
+
+
+
+
+
+
+
+
+
+[last boss index] 109010897
+
+[movie time] 67
+[disconnect wait time] 300
+[disconnect retry item] 10318001
+[sub dungeon active buff rate] 45
+[sub dungeon passive buff rate] 35
+[active buff]
+	[symbol] `active_buff`		
+    [max gauge] 100         	
+    [max count] 3 				
+    [start gauge] 100       	
+	[decrese delay] 700			
+	[duration] 45000			
+    [cooltime] 60000        	
+    [enable dead condition] 1 	
+	[passive index] 109070237 109070239		
+[/active buff]
+
+[return to village time] 5
+[disconnect reward mail title] <4::mt_range_of_exile_reward_title>
+[disconnect reward mail explain] <4::mt_range_of_exile_reward_explain>
+[dungeon table]
+	[dungeon]
+		[type] 0 
+		
+		[list]
+			0 100000377
+			0 100000490
+			0 100000379
+			1 100000380
+			2 100000381
+		[/list]
+		
+		[party member count] 1							
+		[play time] 3600										
+		[need fatigue] 30										
+		[limit daily enter count] 1							
+		[limit weekly enter count] 2						
+		[limit weekly boss reward count] 1			
+		[incount dungeon index] 100000381
+		[waiting area] 93 2 700 260			
+		[recruiting area] 93 1 990 328		
+		
+		
+		[limit level] 100
+		
+		[expectation reward]
+			10317940
+			10317941
+			10317419
+			10317908
+			490026412
+			490026413
+		[/expectation reward]
+	[/dungeon]
+	
+	[dungeon]
+		[type] 2 
+		
+		
+		[list]
+			0 100000382
+			0 100000383
+			0 100000384
+			1 100000385
+			2 100000386
+		[/list]
+		[party member count] 1
+		[play time] 3600
+		[need fatigue] 30
+		[limit daily enter count] 1
+		[limit weekly enter count] 2
+		[limit weekly boss reward count] 1
+		[limit level] 100
+		[incount dungeon index] 100000386
+		[waiting area] 93 2 700 260		
+		[recruiting area] 93 1 990 328	
+		
+		[expectation reward]
+			10317940
+			10317941
+			10317419
+			10317908
+			490026412
+			490026413
+		[/expectation reward]
+	[/dungeon]
+	
+	[dungeon]
+		[type] 6 
+		
+		[list]
+			0 100002664
+			0 100002665
+			0 100002666
+			1 100002667
+			2 100002668
+		[/list]
+		
+		[party member count] 1							
+		[play time] 3600										
+		[need fatigue] 30										
+		[limit daily enter count] 1							
+		[limit weekly enter count] 2						
+		[limit weekly boss reward count] 1			
+		[incount dungeon index] 100000381
+		[waiting area] 93 2 700 260			
+		[recruiting area] 93 1 990 328		
+		
+		
+		[limit level] 100
+		
+		[expectation reward]
+			10317940
+			10317941
+			10317419
+			10317908
+			490026412
+			490026413
+		[/expectation reward]
+	[/dungeon]	
+[/dungeon table]

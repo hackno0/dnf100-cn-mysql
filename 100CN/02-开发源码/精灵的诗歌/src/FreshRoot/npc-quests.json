@@ -1,0 +1,7040 @@
+[
+  {
+    "Id": 62,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      72
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Towers/epic_20_TowerOfIllusion_1.qst"
+  },
+  {
+    "Id": 63,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "72",
+    "Path": "n_Quest/Towers/epic_20_TowerOfIllusion_2.qst"
+  },
+  {
+    "Id": 7339,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "12",
+    "Path": "n_Quest/Towers/epic_65_TowerOfUltimate_agamemnon_1.qst"
+  },
+  {
+    "Id": 2680,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      127
+    ],
+    "Npc": "127",
+    "Path": "n_Quest/time_piece/side_Job01.qst"
+  },
+  {
+    "Id": 5835,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      127
+    ],
+    "Npc": "127",
+    "Path": "n_Quest/time_piece/side_Job02.qst"
+  },
+  {
+    "Id": 999,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "-1",
+    "Path": "n_Quest/job/CC_start.qst"
+  },
+  {
+    "Id": 5039,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_aiolos_01.qst"
+  },
+  {
+    "Id": 5095,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_alcyone_01.qst"
+  },
+  {
+    "Id": 5043,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_ascension_01.qst"
+  },
+  {
+    "Id": 5059,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_ashuarte_01.qst"
+  },
+  {
+    "Id": 4934,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_bloodevil_01.qst"
+  },
+  {
+    "Id": 5087,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_cheonseon_01.qst"
+  },
+  {
+    "Id": 5007,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_commander_01.qst"
+  },
+  {
+    "Id": 4962,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_conqueror_01.qst"
+  },
+  {
+    "Id": 5139,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_creator_01.qst"
+  },
+  {
+    "Id": 5011,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_crimsonrose_01.qst"
+  },
+  {
+    "Id": 4966,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_darkemperor_01.qst"
+  },
+  {
+    "Id": 5135,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_darkknight_01.qst"
+  },
+  {
+    "Id": 4930,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_darkloard_01.qst"
+  },
+  {
+    "Id": 4946,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_deicide_01.qst"
+  },
+  {
+    "Id": 4994,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_destroyer_01.qst"
+  },
+  {
+    "Id": 4986,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_diva_01.qst"
+  },
+  {
+    "Id": 5123,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_dreadnought_01.qst"
+  },
+  {
+    "Id": 5131,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_durandal_01.qst"
+  },
+  {
+    "Id": 5051,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_eclipse_01.qst"
+  },
+  {
+    "Id": 5031,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_eternal_01.qst"
+  },
+  {
+    "Id": 5115,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_evilgod_01.qst"
+  },
+  {
+    "Id": 5023,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_freyja_01.qst"
+  },
+  {
+    "Id": 5111,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_gaia_01.qst"
+  },
+  {
+    "Id": 5055,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_geniewhiz_01.qst"
+  },
+  {
+    "Id": 4926,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_godsword_01.qst"
+  },
+  {
+    "Id": 4970,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_grandmaster_01.qst"
+  },
+  {
+    "Id": 5107,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_grimreaper_01.qst"
+  },
+  {
+    "Id": 5075,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_immortal_01.qst"
+  },
+  {
+    "Id": 4938,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_indara_01.qst"
+  },
+  {
+    "Id": 5083,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_inferno_01.qst"
+  },
+  {
+    "Id": 5067,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_justice_01.qst"
+  },
+  {
+    "Id": 4978,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_kaiser_01.qst"
+  },
+  {
+    "Id": 4942,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_majesty_01.qst"
+  },
+  {
+    "Id": 4954,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_nemesis_01.qst"
+  },
+  {
+    "Id": 4958,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_nenemperor_01.qst"
+  },
+  {
+    "Id": 4974,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_nenempress_01.qst"
+  },
+  {
+    "Id": 5027,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_oblivion_01.qst"
+  },
+  {
+    "Id": 5019,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_optimus_01.qst"
+  },
+  {
+    "Id": 5047,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_overmind_01.qst"
+  },
+  {
+    "Id": 4982,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_poisonqueen_01.qst"
+  },
+  {
+    "Id": 4998,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_prime_01.qst"
+  },
+  {
+    "Id": 4990,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_raven_01.qst"
+  },
+  {
+    "Id": 5091,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_redeemer_01.qst"
+  },
+  {
+    "Id": 5063,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_saint_01.qst"
+  },
+  {
+    "Id": 5119,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_savior_01.qst"
+  },
+  {
+    "Id": 5079,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_seraphim_01.qst"
+  },
+  {
+    "Id": 5103,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_siranui_01.qst"
+  },
+  {
+    "Id": 5015,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_stormtrooper_01.qst"
+  },
+  {
+    "Id": 4950,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_swordempress_01.qst"
+  },
+  {
+    "Id": 5071,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_taeulsunin_01.qst"
+  },
+  {
+    "Id": 5099,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_thanatos_01.qst"
+  },
+  {
+    "Id": 5035,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_vampirelord_01.qst"
+  },
+  {
+    "Id": 5127,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_warlord_01.qst"
+  },
+  {
+    "Id": 5909,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_genocider_01.qst"
+  },
+  {
+    "Id": 5915,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob\\new_epicjob2\\new_erebus_01.qst"
+  },
+  {
+    "Id": 6900,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/new_hitman_2nd_01.qst"
+  },
+  {
+    "Id": 6906,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/new_agent_2nd_01.qst"
+  },
+  {
+    "Id": 6912,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/new_troubleshooter_2nd_01.qst"
+  },
+  {
+    "Id": 6918,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/new_specialist_2nd_01.qst"
+  },
+  {
+    "Id": 5161,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/new_devilghost_2nd_01.qst"
+  },
+  {
+    "Id": 5167,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/new_hecate_2nd_01.qst"
+  },
+  {
+    "Id": 2109,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "36",
+    "Path": "n_Quest/common/Alphraira/normal_1_Alphraira_evol_belzebute_1.qst"
+  },
+  {
+    "Id": 2110,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      36
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/common/Alphraira/normal_1_Alphraira_evol_belzebute_2.qst"
+  },
+  {
+    "Id": 10020,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      144
+    ],
+    "Npc": "144",
+    "Path": "n_Quest/Expertjob/normal_60_Expert_job_disjointer_3.qst"
+  },
+  {
+    "Id": 11007,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      144
+    ],
+    "Npc": "144",
+    "Path": "n_Quest/Expertjob/normal_60_Expert_job_enchanter_3.qst"
+  },
+  {
+    "Id": 11013,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      144
+    ],
+    "Npc": "144",
+    "Path": "n_Quest/Expertjob/normal_60_Expert_job_archemist_3.qst"
+  },
+  {
+    "Id": 11016,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      144
+    ],
+    "Npc": "144",
+    "Path": "n_Quest/Expertjob/normal_60_Expert_job_doll_3.qst"
+  },
+  {
+    "Id": 10100,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      6
+    ],
+    "Npc": "6",
+    "Path": "n_Quest/special\\PoongjinTraningRoom\\epic_PoongjinTraningRoom.qst"
+  },
+  {
+    "Id": 4391,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Hell/achievement_70_Hell_quake_1.qst"
+  },
+  {
+    "Id": 4539,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Hell/achievement_81_Hell_quake_1.qst"
+  },
+  {
+    "Id": 2002,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Hell/achievement_85_Hell_quake_1.qst"
+  },
+  {
+    "Id": 2900,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Hell/achievement_86_Hell_quake_1.qst"
+  },
+  {
+    "Id": 6880,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Hell/achievement_70_Hell_train_1.qst"
+  },
+  {
+    "Id": 5782,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      65
+    ],
+    "Npc": "66",
+    "Path": "n_Quest/Hell/achievement_70_Hell_train_2.qst"
+  },
+  {
+    "Id": 5783,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "65",
+    "Path": "n_Quest/Hell/achievement_70_Hell_train_2_2.qst"
+  },
+  {
+    "Id": 6080,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Hell/achievement_95_Hell_Harlem.qst"
+  },
+  {
+    "Id": 6081,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      609
+    ],
+    "Npc": "609",
+    "Path": "n_Quest/Hell/achievement_95_Hell_crack_of_the_sky.qst"
+  },
+  {
+    "Id": 10112,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      486
+    ],
+    "Npc": "614",
+    "Path": "n_Quest/Hell/achievement_95_Hell_inferno_1.qst"
+  },
+  {
+    "Id": 10103,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "122",
+    "Path": "n_Quest/Hell/achievement_70_Hell_inferno_1.qst"
+  },
+  {
+    "Id": 10104,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Hell/achievement_70_Hell_inferno_2.qst"
+  },
+  {
+    "Id": 10105,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Hell/achievement_81_Hell_inferno_1.qst"
+  },
+  {
+    "Id": 10106,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Hell/achievement_81_Hell_inferno_2.qst"
+  },
+  {
+    "Id": 10107,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "352",
+    "Path": "n_Quest/Hell/achievement_85_Hell_inferno_1.qst"
+  },
+  {
+    "Id": 10108,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "347",
+    "Path": "n_Quest/Hell/achievement_85_Hell_inferno_2.qst"
+  },
+  {
+    "Id": 10109,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "473",
+    "Path": "n_Quest/Hell/achievement_86_Hell_inferno_1.qst"
+  },
+  {
+    "Id": 10110,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      45
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Hell/achievement_86_Hell_inferno_2.qst"
+  },
+  {
+    "Id": 12746,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      348
+    ],
+    "Npc": "348",
+    "Path": "n_Quest/slough/fruz/epic_83_powerstation_shield_elven_01.qst"
+  },
+  {
+    "Id": 12791,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      348
+    ],
+    "Npc": "348",
+    "Path": "n_Quest/slough/grandine/epic_83_powerstation_shield_chaos_01.qst"
+  },
+  {
+    "Id": 13601,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      146
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/lostland/epic_25_lostland_01.qst"
+  },
+  {
+    "Id": 13609,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1052
+    ],
+    "Npc": "146",
+    "Path": "n_Quest/lostland/epic_25_lostland_09.qst"
+  },
+  {
+    "Id": 3100,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "11",
+    "Path": "n_Quest/StoryBook\\story_book1.qst"
+  },
+  {
+    "Id": 3101,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "144",
+    "Path": "n_Quest/StoryBook\\story_book2.qst"
+  },
+  {
+    "Id": 2670,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      157
+    ],
+    "Npc": "157",
+    "Path": "n_Quest/PVP/PVP_tookuk_01.qst"
+  },
+  {
+    "Id": 2671,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      323
+    ],
+    "Npc": "159",
+    "Path": "n_Quest/PVP/PVP_tookuk_02.qst"
+  },
+  {
+    "Id": 2675,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      323
+    ],
+    "Npc": "157",
+    "Path": "n_Quest/PVP/PVP_poonwoona_01.qst"
+  },
+  {
+    "Id": 4873,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "1247",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/ElvenGard/ElvenGard_Epic_01_1.qst"
+  },
+  {
+    "Id": 4875,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "1247",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/ElvenGard/ElvenGard_Epic_04_1.qst"
+  },
+  {
+    "Id": 3152,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/ElvenGard/ElvenGard_Epic_08.qst"
+  },
+  {
+    "Id": 3153,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/ElvenGard/ElvenGard_Epic_09.qst"
+  },
+  {
+    "Id": 3155,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "1",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/ElvenGard/ElvenGard_Epic_11.qst"
+  },
+  {
+    "Id": 3159,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      564
+    ],
+    "Npc": "564",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_02.qst"
+  },
+  {
+    "Id": 3161,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      29
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_04.qst"
+  },
+  {
+    "Id": 3165,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      29
+    ],
+    "Npc": "29",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_08.qst"
+  },
+  {
+    "Id": 3166,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      553
+    ],
+    "Npc": "29",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_09.qst"
+  },
+  {
+    "Id": 3167,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      29
+    ],
+    "Npc": "149",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_10.qst"
+  },
+  {
+    "Id": 3172,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      358
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_15.qst"
+  },
+  {
+    "Id": 3173,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164787,
+      1,
+      10164789,
+      1,
+      29
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_16.qst"
+  },
+  {
+    "Id": 3174,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "29",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_17.qst"
+  },
+  {
+    "Id": 3175,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_18.qst"
+  },
+  {
+    "Id": 3176,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      29
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_19.qst"
+  },
+  {
+    "Id": 3180,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      358
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_23.qst"
+  },
+  {
+    "Id": 3181,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      5
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_24.qst"
+  },
+  {
+    "Id": 3184,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      17
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_27.qst"
+  },
+  {
+    "Id": 3186,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      553
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_29.qst"
+  },
+  {
+    "Id": 3192,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_35.qst"
+  },
+  {
+    "Id": 3193,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10165054,
+      1,
+      12
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Handonmyre/Handonmyre_Epic_36.qst"
+  },
+  {
+    "Id": 3194,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      19
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_01.qst"
+  },
+  {
+    "Id": 3195,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      358
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_02.qst"
+  },
+  {
+    "Id": 3196,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      11
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_03.qst"
+  },
+  {
+    "Id": 3207,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      19
+    ],
+    "Npc": "19",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_14.qst"
+  },
+  {
+    "Id": 3208,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      11
+    ],
+    "Npc": "19",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_15.qst"
+  },
+  {
+    "Id": 3216,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      19
+    ],
+    "Npc": "149",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_23.qst"
+  },
+  {
+    "Id": 3217,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_24.qst"
+  },
+  {
+    "Id": 3219,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_26.qst"
+  },
+  {
+    "Id": 3220,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_27.qst"
+  },
+  {
+    "Id": 3221,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      308
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_28.qst"
+  },
+  {
+    "Id": 3222,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      564
+    ],
+    "Npc": "564",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Behimos/Behimos_Epic_29.qst"
+  },
+  {
+    "Id": 3225,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      149
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_02.qst"
+  },
+  {
+    "Id": 3226,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      554
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_03.qst"
+  },
+  {
+    "Id": 3227,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "149",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_04.qst"
+  },
+  {
+    "Id": 3231,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      155
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_08.qst"
+  },
+  {
+    "Id": 3234,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      554
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_11.qst"
+  },
+  {
+    "Id": 3235,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      305
+    ],
+    "Npc": "12",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_12.qst"
+  },
+  {
+    "Id": 3250,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "305",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_27.qst"
+  },
+  {
+    "Id": 3251,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      554
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_28.qst"
+  },
+  {
+    "Id": 3252,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_29.qst"
+  },
+  {
+    "Id": 3253,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_30.qst"
+  },
+  {
+    "Id": 3609,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      303
+    ],
+    "Npc": "303",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_26_01.qst"
+  },
+  {
+    "Id": 3610,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164786,
+      1,
+      303
+    ],
+    "Npc": "303",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Alphraira/Alphraira_Epic_26_02.qst"
+  },
+  {
+    "Id": 3254,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      305
+    ],
+    "Npc": "569",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_01.qst"
+  },
+  {
+    "Id": 3255,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      303
+    ],
+    "Npc": "305",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_02.qst"
+  },
+  {
+    "Id": 3266,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      560
+    ],
+    "Npc": "1259",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_13.qst"
+  },
+  {
+    "Id": 3267,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      304
+    ],
+    "Npc": "305",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_14.qst"
+  },
+  {
+    "Id": 3268,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      556
+    ],
+    "Npc": "556",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_15.qst"
+  },
+  {
+    "Id": 3269,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164765,
+      1,
+      13
+    ],
+    "Npc": "64",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_16.qst"
+  },
+  {
+    "Id": 3276,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      560
+    ],
+    "Npc": "560",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_23.qst"
+  },
+  {
+    "Id": 3277,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      304
+    ],
+    "Npc": "64",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_24.qst"
+  },
+  {
+    "Id": 3279,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_26.qst"
+  },
+  {
+    "Id": 3280,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Underpoot/Underpoot_Epic_27.qst"
+  },
+  {
+    "Id": 3282,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      41
+    ],
+    "Npc": "39",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_02.qst"
+  },
+  {
+    "Id": 3287,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      45
+    ],
+    "Npc": "40",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_07.qst"
+  },
+  {
+    "Id": 3288,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_08.qst"
+  },
+  {
+    "Id": 3289,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      18
+    ],
+    "Npc": "18",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_09.qst"
+  },
+  {
+    "Id": 3290,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      42
+    ],
+    "Npc": "39",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_10.qst"
+  },
+  {
+    "Id": 3294,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      41
+    ],
+    "Npc": "42",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_14.qst"
+  },
+  {
+    "Id": 3298,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      40
+    ],
+    "Npc": "40",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_18.qst"
+  },
+  {
+    "Id": 3324,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      40
+    ],
+    "Npc": "309",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_26.qst"
+  },
+  {
+    "Id": 3328,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      40
+    ],
+    "Npc": "149",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_30.qst"
+  },
+  {
+    "Id": 3329,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      18
+    ],
+    "Npc": "18",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_31.qst"
+  },
+  {
+    "Id": 3613,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      41
+    ],
+    "Npc": "41",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_06_01.qst"
+  },
+  {
+    "Id": 3614,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      40
+    ],
+    "Npc": "41",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/StormPass/StormPass_Epic_06_02.qst"
+  },
+  {
+    "Id": 3330,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      308
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Northmyre/Northmyre_Epic_01.qst"
+  },
+  {
+    "Id": 3331,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      56
+    ],
+    "Npc": "308",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Northmyre/Northmyre_Epic_02.qst"
+  },
+  {
+    "Id": 3345,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164754,
+      1,
+      13
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Northmyre/Northmyre_Epic_16.qst"
+  },
+  {
+    "Id": 3427,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      310
+    ],
+    "Npc": "496",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_01.qst"
+  },
+  {
+    "Id": 3428,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      310
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_02.qst"
+  },
+  {
+    "Id": 3429,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      498
+    ],
+    "Npc": "496",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_03.qst"
+  },
+  {
+    "Id": 3430,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "496",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_04.qst"
+  },
+  {
+    "Id": 3434,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "302",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_08.qst"
+  },
+  {
+    "Id": 3441,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "1280",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_15.qst"
+  },
+  {
+    "Id": 3445,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "498",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorSilvercrown/MirrorSilvercrown_Epic_19.qst"
+  },
+  {
+    "Id": 3448,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "318",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_02.qst"
+  },
+  {
+    "Id": 3450,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      301
+    ],
+    "Npc": "498",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_04.qst"
+  },
+  {
+    "Id": 3451,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10165045,
+      1,
+      497
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_05.qst"
+  },
+  {
+    "Id": 3464,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      561
+    ],
+    "Npc": "497",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_18.qst"
+  },
+  {
+    "Id": 3471,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      558
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_25.qst"
+  },
+  {
+    "Id": 3474,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      561
+    ],
+    "Npc": "561",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_20_01.qst"
+  },
+  {
+    "Id": 3477,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      497
+    ],
+    "Npc": "561",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorMelt/MirrorMelt_Epic_23_02.qst"
+  },
+  {
+    "Id": 3478,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      497
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_01.qst"
+  },
+  {
+    "Id": 3479,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      499
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_02.qst"
+  },
+  {
+    "Id": 3480,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      306
+    ],
+    "Npc": "499",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_03.qst"
+  },
+  {
+    "Id": 3484,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      499
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_07.qst"
+  },
+  {
+    "Id": 3485,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      563
+    ],
+    "Npc": "361",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_08.qst"
+  },
+  {
+    "Id": 3488,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      306
+    ],
+    "Npc": "1249",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_11.qst"
+  },
+  {
+    "Id": 3491,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      499
+    ],
+    "Npc": "1066",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_14.qst"
+  },
+  {
+    "Id": 3504,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      499
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_24.qst"
+  },
+  {
+    "Id": 3507,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      563
+    ],
+    "Npc": "342",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_27.qst"
+  },
+  {
+    "Id": 3509,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164800,
+      10,
+      310
+    ],
+    "Npc": "349",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_29.qst"
+  },
+  {
+    "Id": 3510,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      563
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/MirrorBehimos/MirrorBehimos_Epic_15_01.qst"
+  },
+  {
+    "Id": 3512,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "149",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_01.qst"
+  },
+  {
+    "Id": 3513,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      358
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_02.qst"
+  },
+  {
+    "Id": 3514,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      303
+    ],
+    "Npc": "56",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_03.qst"
+  },
+  {
+    "Id": 3515,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164792,
+      1,
+      56
+    ],
+    "Npc": "358",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_04.qst"
+  },
+  {
+    "Id": 3516,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      60
+    ],
+    "Npc": "56",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_05.qst"
+  },
+  {
+    "Id": 3517,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_06.qst"
+  },
+  {
+    "Id": 3527,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_16.qst"
+  },
+  {
+    "Id": 3531,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      562
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_20.qst"
+  },
+  {
+    "Id": 3535,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "1075",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_24.qst"
+  },
+  {
+    "Id": 3541,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164760,
+      1,
+      58
+    ],
+    "Npc": "57",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_30.qst"
+  },
+  {
+    "Id": 3554,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      60
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_43.qst"
+  },
+  {
+    "Id": 3555,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "57",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_10_01.qst"
+  },
+  {
+    "Id": 3556,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "59",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_10_02.qst"
+  },
+  {
+    "Id": 3558,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_14_01.qst"
+  },
+  {
+    "Id": 3559,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "59",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_14_02.qst"
+  },
+  {
+    "Id": 3561,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      60
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_21_01.qst"
+  },
+  {
+    "Id": 3562,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      362
+    ],
+    "Npc": "60",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_21_02.qst"
+  },
+  {
+    "Id": 3563,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_21_03.qst"
+  },
+  {
+    "Id": 3564,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      57
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_29_01.qst"
+  },
+  {
+    "Id": 3566,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Epic_36_01.qst"
+  },
+  {
+    "Id": 3568,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Side_Gunner_01.qst"
+  },
+  {
+    "Id": 3569,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Antber/Antber_Side_atGunner_01.qst"
+  },
+  {
+    "Id": 3570,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      65
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/LuftHafen/LuftHafen_Epic_01.qst"
+  },
+  {
+    "Id": 3580,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      66
+    ],
+    "Npc": "65",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/LuftHafen/LuftHafen_Epic_10.qst"
+  },
+  {
+    "Id": 3604,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      133
+    ],
+    "Npc": "56",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/LuftHafen/LuftHafen_Epic_29.qst"
+  },
+  {
+    "Id": 6924,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      562
+    ],
+    "Npc": "562",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/LuftHafen/LuftHafen_Epic_29_side.qst"
+  },
+  {
+    "Id": 3605,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/LuftHafen/LuftHafen_Epic_30.qst"
+  },
+  {
+    "Id": 3615,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_01.qst"
+  },
+  {
+    "Id": 3616,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      308
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_02.qst"
+  },
+  {
+    "Id": 3618,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_04.qst"
+  },
+  {
+    "Id": 3619,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      122
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_05.qst"
+  },
+  {
+    "Id": 3620,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164762,
+      1,
+      126
+    ],
+    "Npc": "122",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_06.qst"
+  },
+  {
+    "Id": 3621,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_07.qst"
+  },
+  {
+    "Id": 3622,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      3037,
+      500,
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_08.qst"
+  },
+  {
+    "Id": 3626,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "1019",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_12.qst"
+  },
+  {
+    "Id": 3631,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "5",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_17.qst"
+  },
+  {
+    "Id": 3633,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      13
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_19.qst"
+  },
+  {
+    "Id": 3634,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164777,
+      1,
+      1298
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_20.qst"
+  },
+  {
+    "Id": 3641,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "1013",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_27.qst"
+  },
+  {
+    "Id": 3652,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164788,
+      1,
+      1
+    ],
+    "Npc": "311",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_38.qst"
+  },
+  {
+    "Id": 3660,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_46.qst"
+  },
+  {
+    "Id": 3663,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164778,
+      1,
+      28
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_49.qst"
+  },
+  {
+    "Id": 3664,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_50.qst"
+  },
+  {
+    "Id": 3671,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_57.qst"
+  },
+  {
+    "Id": 3674,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164757,
+      1,
+      126
+    ],
+    "Npc": "1030",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_60.qst"
+  },
+  {
+    "Id": 3679,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_65.qst"
+  },
+  {
+    "Id": 3680,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      3150,
+      50,
+      3020,
+      30,
+      11
+    ],
+    "Npc": "11",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_03_01.qst"
+  },
+  {
+    "Id": 3681,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164779,
+      1,
+      122
+    ],
+    "Npc": "11",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_03_02.qst"
+  },
+  {
+    "Id": 3684,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10165047,
+      1,
+      3
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_23_01.qst"
+  },
+  {
+    "Id": 3685,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "3",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_23_02.qst"
+  },
+  {
+    "Id": 3688,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164766,
+      1,
+      1013
+    ],
+    "Npc": "1013",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_26_03.qst"
+  },
+  {
+    "Id": 3689,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "12",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_30_01.qst"
+  },
+  {
+    "Id": 3690,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "12",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_30_02.qst"
+  },
+  {
+    "Id": 3691,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_30_03.qst"
+  },
+  {
+    "Id": 3694,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "1018",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_56_01.qst"
+  },
+  {
+    "Id": 3695,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Shonan/Shonan_Epic_56_02.qst"
+  },
+  {
+    "Id": 3696,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_01.qst"
+  },
+  {
+    "Id": 3697,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      60
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_02.qst"
+  },
+  {
+    "Id": 3730,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164775,
+      1,
+      77
+    ],
+    "Npc": "79",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_09.qst"
+  },
+  {
+    "Id": 3734,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2000
+    ],
+    "Npc": "78",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_13.qst"
+  },
+  {
+    "Id": 3741,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2001
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_20.qst"
+  },
+  {
+    "Id": 3742,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      78
+    ],
+    "Npc": "2001",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_21.qst"
+  },
+  {
+    "Id": 3743,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      76
+    ],
+    "Npc": "78",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_22.qst"
+  },
+  {
+    "Id": 3750,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_29.qst"
+  },
+  {
+    "Id": 3755,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_34.qst"
+  },
+  {
+    "Id": 3757,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_36.qst"
+  },
+  {
+    "Id": 3758,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "133",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_03_01.qst"
+  },
+  {
+    "Id": 3760,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      76
+    ],
+    "Npc": "78",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_04_01.qst"
+  },
+  {
+    "Id": 3761,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_04_02.qst"
+  },
+  {
+    "Id": 3762,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      79
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_08_01.qst"
+  },
+  {
+    "Id": 3763,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      3033,
+      200,
+      3034,
+      200,
+      3035,
+      200,
+      3036,
+      200,
+      79
+    ],
+    "Npc": "79",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_08_02.qst"
+  },
+  {
+    "Id": 3764,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164801,
+      50,
+      136
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_15_01.qst"
+  },
+  {
+    "Id": 3765,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      76
+    ],
+    "Npc": "136",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_15_02.qst"
+  },
+  {
+    "Id": 3766,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      76
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Slough/Slough_Epic_27_01.qst"
+  },
+  {
+    "Id": 3768,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      332
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Anton/Anton_Epic_01.qst"
+  },
+  {
+    "Id": 3769,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      336
+    ],
+    "Npc": "332",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Anton/Anton_Epic_02.qst"
+  },
+  {
+    "Id": 3779,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      335
+    ],
+    "Npc": "335",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Anton/Anton_Epic_12.qst"
+  },
+  {
+    "Id": 3831,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      133
+    ],
+    "Npc": "133",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_01_01.qst"
+  },
+  {
+    "Id": 3833,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      346
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_02.qst"
+  },
+  {
+    "Id": 3835,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      348
+    ],
+    "Npc": "346",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_04.qst"
+  },
+  {
+    "Id": 3840,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      349
+    ],
+    "Npc": "349",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_09.qst"
+  },
+  {
+    "Id": 3844,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_13.qst"
+  },
+  {
+    "Id": 3850,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      344
+    ],
+    "Npc": "353",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_19.qst"
+  },
+  {
+    "Id": 3853,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "345",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_20_02.qst"
+  },
+  {
+    "Id": 3865,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      349
+    ],
+    "Npc": "346",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_30.qst"
+  },
+  {
+    "Id": 3866,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      344
+    ],
+    "Npc": "349",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_31.qst"
+  },
+  {
+    "Id": 3867,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      331
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_32.qst"
+  },
+  {
+    "Id": 3870,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      346
+    ],
+    "Npc": "331",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_34_01.qst"
+  },
+  {
+    "Id": 3871,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      331
+    ],
+    "Npc": "331",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_34_02.qst"
+  },
+  {
+    "Id": 3872,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      331
+    ],
+    "Npc": "331",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_34_02_atS.qst"
+  },
+  {
+    "Id": 3873,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      349
+    ],
+    "Npc": "331",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_34_03.qst"
+  },
+  {
+    "Id": 3874,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      349
+    ],
+    "Npc": "331",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_34_03_atS.qst"
+  },
+  {
+    "Id": 3880,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_38_02.qst"
+  },
+  {
+    "Id": 3882,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "362",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_40.qst"
+  },
+  {
+    "Id": 3883,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      348
+    ],
+    "Npc": "347",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Zelba/Zelba_Epic_41.qst"
+  },
+  {
+    "Id": 3923,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      346
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_F/Luke_F_Epic_01_01.qst"
+  },
+  {
+    "Id": 3924,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      331
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_F/Luke_F_Epic_01_02.qst"
+  },
+  {
+    "Id": 3925,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      349
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_F/Luke_F_Epic_01_03.qst"
+  },
+  {
+    "Id": 3941,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      344
+    ],
+    "Npc": "338",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_F/Luke_F_Epic_11.qst"
+  },
+  {
+    "Id": 3942,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      346
+    ],
+    "Npc": "349",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_F/Luke_F_Epic_12.qst"
+  },
+  {
+    "Id": 3945,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      453
+    ],
+    "Npc": "346",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_01.qst"
+  },
+  {
+    "Id": 3948,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      453
+    ],
+    "Npc": "455",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_04.qst"
+  },
+  {
+    "Id": 3952,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      454
+    ],
+    "Npc": "1135",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_08.qst"
+  },
+  {
+    "Id": 3953,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      453
+    ],
+    "Npc": "455",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_09.qst"
+  },
+  {
+    "Id": 3958,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      454
+    ],
+    "Npc": "348",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_12.qst"
+  },
+  {
+    "Id": 3968,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      455
+    ],
+    "Npc": "1141",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_22.qst"
+  },
+  {
+    "Id": 3972,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      455
+    ],
+    "Npc": "1140",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/TimeBeast/TimeBeast_Epic_25_01.qst"
+  },
+  {
+    "Id": 3982,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      453
+    ],
+    "Npc": "1146",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Fear/Fear_Epic_09.qst"
+  },
+  {
+    "Id": 3983,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      474
+    ],
+    "Npc": "454",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Fear/Fear_Epic_10.qst"
+  },
+  {
+    "Id": 3986,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      455
+    ],
+    "Npc": "455",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Fear/Fear_Epic_13.qst"
+  },
+  {
+    "Id": 4841,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      471
+    ],
+    "Npc": "471",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Epic_10.qst"
+  },
+  {
+    "Id": 4843,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Epic_12.qst"
+  },
+  {
+    "Id": 4844,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Epic_13_01.qst"
+  },
+  {
+    "Id": 4845,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Epic_13_02.qst"
+  },
+  {
+    "Id": 4846,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Epic_13_03.qst"
+  },
+  {
+    "Id": 4848,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "1153",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Epic_15.qst"
+  },
+  {
+    "Id": 4849,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Forest_of_Redwitch/Forest_of_Redwitch_Side_mage.qst"
+  },
+  {
+    "Id": 4850,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      348
+    ],
+    "Npc": "1153",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_01.qst"
+  },
+  {
+    "Id": 4852,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164807,
+      1,
+      346
+    ],
+    "Npc": "1153",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_03_01.qst"
+  },
+  {
+    "Id": 4853,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164807,
+      1,
+      331
+    ],
+    "Npc": "1153",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_03_02.qst"
+  },
+  {
+    "Id": 4854,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10164807,
+      1,
+      349
+    ],
+    "Npc": "1153",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_03_03.qst"
+  },
+  {
+    "Id": 4864,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      346
+    ],
+    "Npc": "346",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_08.qst"
+  },
+  {
+    "Id": 4865,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      344
+    ],
+    "Npc": "344",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_09.qst"
+  },
+  {
+    "Id": 4868,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      352
+    ],
+    "Npc": "352",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_11.qst"
+  },
+  {
+    "Id": 4869,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      342
+    ],
+    "Npc": "331",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_12.qst"
+  },
+  {
+    "Id": 4870,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      133
+    ],
+    "Npc": "347",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_13.qst"
+  },
+  {
+    "Id": 4871,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "133",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/Devildom/Luke_End/Luke_End_Epic_14.qst"
+  },
+  {
+    "Id": 5931,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_02.qst"
+  },
+  {
+    "Id": 5932,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      472
+    ],
+    "Npc": "486",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_03.qst"
+  },
+  {
+    "Id": 5933,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_04.qst"
+  },
+  {
+    "Id": 5923,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      609
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_08.qst"
+  },
+  {
+    "Id": 5939,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_11.qst"
+  },
+  {
+    "Id": 5940,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      473
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_12.qst"
+  },
+  {
+    "Id": 5942,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      608
+    ],
+    "Npc": "608",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Bordertown\\Bordertown_Epic_14.qst"
+  },
+  {
+    "Id": 5943,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10305900,
+      1,
+      610
+    ],
+    "Npc": "608",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Totaleclipse\\Totaleclipse_Epic_01.qst"
+  },
+  {
+    "Id": 5959,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      607
+    ],
+    "Npc": "608",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Darkcity\\Darkcity_Epic_02.qst"
+  },
+  {
+    "Id": 5971,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      607
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Separationarea\\Separationarea_Epic_01.qst"
+  },
+  {
+    "Id": 5972,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      608
+    ],
+    "Npc": "609",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Separationarea\\Separationarea_Epic_02.qst"
+  },
+  {
+    "Id": 6017,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      608
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Royalecasino\\Royalecasino_Epic_05.qst"
+  },
+  {
+    "Id": 6019,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      608
+    ],
+    "Npc": "1147",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Royalecasino\\Royalecasino_Epic_07.qst"
+  },
+  {
+    "Id": 6033,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      607
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Royalecasino\\Royalecasino_Epic_21.qst"
+  },
+  {
+    "Id": 6038,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      607
+    ],
+    "Npc": "471",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Royalecasino\\Royalecasino_Epic_26.qst"
+  },
+  {
+    "Id": 6044,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      614
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Tayberrs\\Tayberrs_Epic_06.qst"
+  },
+  {
+    "Id": 6045,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      469
+    ],
+    "Npc": "614",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Harlem\\Tayberrs\\Tayberrs_Epic_07.qst"
+  },
+  {
+    "Id": 8660,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "614",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_01.qst"
+  },
+  {
+    "Id": 8661,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_02.qst"
+  },
+  {
+    "Id": 8663,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "15",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_04.qst"
+  },
+  {
+    "Id": 8664,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      618
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_05.qst"
+  },
+  {
+    "Id": 8665,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      619
+    ],
+    "Npc": "621",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_06.qst"
+  },
+  {
+    "Id": 8669,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      619
+    ],
+    "Npc": "620",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_10.qst"
+  },
+  {
+    "Id": 8670,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "619",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_11.qst"
+  },
+  {
+    "Id": 8671,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Cosmofiend_Epic_12.qst"
+  },
+  {
+    "Id": 8672,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      618
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Cosmofiend\\Fiendwar_enter.qst"
+  },
+  {
+    "Id": 10022,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      17
+    ],
+    "Npc": "17",
+    "Path": "n_Quest/common/Epicmachine/Epic_Fusion_Machine_06.qst"
+  },
+  {
+    "Id": 5759,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      125
+    ],
+    "Npc": "125",
+    "Path": "n_Quest/common\\shonan_Blue_dragon_fight.qst"
+  },
+  {
+    "Id": 5760,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      125
+    ],
+    "Npc": "125",
+    "Path": "n_Quest/common\\shonan_Yellow_dragon_fight.qst"
+  },
+  {
+    "Id": 2888,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/new_quest/open_tera_dimension.qst"
+  },
+  {
+    "Id": 2903,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "347",
+    "Path": "n_Quest/LukeRaid/Luke_enter_01.qst"
+  },
+  {
+    "Id": 2904,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      353
+    ],
+    "Npc": "347",
+    "Path": "n_Quest/LukeRaid/Luke_enter_02.qst"
+  },
+  {
+    "Id": 2941,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      486
+    ],
+    "Npc": "486",
+    "Path": "n_Quest/new_quest/open_legend.qst"
+  },
+  {
+    "Id": 10111,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      603
+    ],
+    "Npc": "603",
+    "Path": "n_Quest/new_quest/CollosseumofEmpire/open_Collosseum.qst"
+  },
+  {
+    "Id": 6082,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      610
+    ],
+    "Npc": "610",
+    "Path": "n_Quest/new_quest/open_harlem_dimension.qst"
+  },
+  {
+    "Id": 6083,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      610
+    ],
+    "Npc": "610",
+    "Path": "n_Quest/common/guide_95_material_change.qst"
+  },
+  {
+    "Id": 6116,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      486
+    ],
+    "Npc": "486",
+    "Path": "n_Quest/new_quest/open_legend_tayberrs.qst"
+  },
+  {
+    "Id": 6119,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/new_quest/Harlem/open_Assult_01.qst"
+  },
+  {
+    "Id": 6146,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      610
+    ],
+    "Npc": "610",
+    "Path": "n_Quest/new_quest/open_disaster_area.qst"
+  },
+  {
+    "Id": 6170,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      611
+    ],
+    "Npc": "607",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\OperationHope\\Operation_open.qst"
+  },
+  {
+    "Id": 6050,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      614
+    ],
+    "Npc": "614",
+    "Path": "n_Quest/Quest_Renewal\\EXP\\harlem\\harlem_exp_open.qst"
+  },
+  {
+    "Id": 6200,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8000
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_01.qst"
+  },
+  {
+    "Id": 6202,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8002
+    ],
+    "Npc": "8002",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_03.qst"
+  },
+  {
+    "Id": 6203,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8002
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_04.qst"
+  },
+  {
+    "Id": 6204,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "8004",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_05.qst"
+  },
+  {
+    "Id": 6205,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8004
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_06.qst"
+  },
+  {
+    "Id": 6207,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8002
+    ],
+    "Npc": "8006",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_08.qst"
+  },
+  {
+    "Id": 6208,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "8006",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_09.qst"
+  },
+  {
+    "Id": 6211,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8004
+    ],
+    "Npc": "8004",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Epic_12.qst"
+  },
+  {
+    "Id": 6218,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      -1
+    ],
+    "Npc": "-1",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/PreyIsys_Invisible.qst"
+  },
+  {
+    "Id": 6220,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/Ending/PreyIsys_Epic_Ending_01.qst"
+  },
+  {
+    "Id": 6222,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "100000045",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/Ending/PreyIsys_Epic_Ending_03.qst"
+  },
+  {
+    "Id": 6224,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/Quest_Renewal/Epic_Quest/PreyIsys/Ending/PreyIsys_Epic_Ending_05.qst"
+  },
+  {
+    "Id": 6300,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8007
+    ],
+    "Npc": "8007",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_gathering\\Devildom_Gathering_Epic_01.qst"
+  },
+  {
+    "Id": 6306,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000094
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_gathering\\Devildom_Gathering_Epic_07.qst"
+  },
+  {
+    "Id": 6307,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000097
+    ],
+    "Npc": "100000092",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_gathering\\Devildom_Gathering_Epic_08.qst"
+  },
+  {
+    "Id": 6308,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000096
+    ],
+    "Npc": "100000098",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_gathering\\Devildom_Gathering_Epic_09.qst"
+  },
+  {
+    "Id": 6315,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      -1
+    ],
+    "Npc": "-1",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_gathering\\Devildom_Gathering_Invisible.qst"
+  },
+  {
+    "Id": 4740,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      159
+    ],
+    "Npc": "6",
+    "Path": "n_Quest/PVP/epic_35_PVP_01.qst"
+  },
+  {
+    "Id": 4741,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      157
+    ],
+    "Npc": "159",
+    "Path": "n_Quest/PVP/epic_35_PVP_02.qst"
+  },
+  {
+    "Id": 4743,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      158
+    ],
+    "Npc": "157",
+    "Path": "n_Quest/PVP/epic_35_PVP_04.qst"
+  },
+  {
+    "Id": 6404,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000149
+    ],
+    "Npc": "100000149",
+    "Path": "n_Quest/Quest_Renewal/Side_Quest/Evildomwar/Talisman_00.qst"
+  },
+  {
+    "Id": 7905,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000118
+    ],
+    "Npc": "100000118",
+    "Path": "n_Quest/Quest_Renewal/Adventure/01_Ian/Adventure_Ian_7905.qst"
+  },
+  {
+    "Id": 7912,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000119
+    ],
+    "Npc": "100000119",
+    "Path": "n_Quest/Quest_Renewal/Adventure/02_Herba/Adventure_Herba_7912.qst"
+  },
+  {
+    "Id": 7913,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      42
+    ],
+    "Npc": "100000120",
+    "Path": "n_Quest/Quest_Renewal/Adventure/03_Simon/Adventure_Simon_7913.qst"
+  },
+  {
+    "Id": 7916,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      303
+    ],
+    "Npc": "100000120",
+    "Path": "n_Quest/Quest_Renewal/Adventure/03_Simon/Adventure_Simon_7916.qst"
+  },
+  {
+    "Id": 7920,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "100000120",
+    "Path": "n_Quest/Quest_Renewal/Adventure/03_Simon/Adventure_Simon_7920.qst"
+  },
+  {
+    "Id": 7922,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      347
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Quest_Renewal/Adventure/03_Simon/Adventure_Simon_7922.qst"
+  },
+  {
+    "Id": 7925,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000120
+    ],
+    "Npc": "100000120",
+    "Path": "n_Quest/Quest_Renewal/Adventure/03_Simon/Adventure_Simon_7925.qst"
+  },
+  {
+    "Id": 7926,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "100000121",
+    "Path": "n_Quest/Quest_Renewal/Adventure/04_Wagner/Adventure_Wagner_7926.qst"
+  },
+  {
+    "Id": 7928,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Adventure/04_Wagner/Adventure_Wagner_7928.qst"
+  },
+  {
+    "Id": 7931,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Adventure/04_Wagner/Adventure_Wagner_7931.qst"
+  },
+  {
+    "Id": 7932,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "100000122",
+    "Path": "n_Quest/Quest_Renewal/Adventure/05_Chloe/Adventure_Chloe_7932.qst"
+  },
+  {
+    "Id": 7934,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "100000122",
+    "Path": "n_Quest/Quest_Renewal/Adventure/05_Chloe/Adventure_Chloe_7934.qst"
+  },
+  {
+    "Id": 7938,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      13
+    ],
+    "Npc": "13",
+    "Path": "n_Quest/Quest_Renewal/Adventure/05_Chloe/Adventure_Chloe_7938.qst"
+  },
+  {
+    "Id": 7950,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      473
+    ],
+    "Npc": "473",
+    "Path": "n_Quest/Quest_Renewal/Adventure/07_The_Old/Adventure_The_Old_7950.qst"
+  },
+  {
+    "Id": 7955,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Quest_Renewal/Adventure/08_Larmen/Adventure_Larmen_7955.qst"
+  },
+  {
+    "Id": 7957,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "100000113",
+    "Path": "n_Quest/Quest_Renewal/Adventure/09_Fox_Girl/Adventure_Fox_Girl_7957.qst"
+  },
+  {
+    "Id": 7959,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "100000113",
+    "Path": "n_Quest/Quest_Renewal/Adventure/09_Fox_Girl/Adventure_Fox_Girl_7959.qst"
+  },
+  {
+    "Id": 7961,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Adventure/09_Fox_Girl/Adventure_Fox_Girl_7961.qst"
+  },
+  {
+    "Id": 7963,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      469
+    ],
+    "Npc": "469",
+    "Path": "n_Quest/Quest_Renewal/Adventure/09_Fox_Girl/Adventure_Fox_Girl_7963.qst"
+  },
+  {
+    "Id": 7968,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000117
+    ],
+    "Npc": "100000117",
+    "Path": "n_Quest/Quest_Renewal/Adventure/10_Herwin/Adventure_Herwin_7968.qst"
+  },
+  {
+    "Id": 7971,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      302
+    ],
+    "Npc": "302",
+    "Path": "n_Quest/Quest_Renewal/Adventure/11_Lumish/Adventure_Lumish_7971.qst"
+  },
+  {
+    "Id": 7973,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "100000114",
+    "Path": "n_Quest/Quest_Renewal/Adventure/11_Lumish/Adventure_Lumish_7973.qst"
+  },
+  {
+    "Id": 7981,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "100000116",
+    "Path": "n_Quest/Quest_Renewal/Adventure/13_Nathan/Adventure_Nathan_7981.qst"
+  },
+  {
+    "Id": 7983,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      144
+    ],
+    "Npc": "17",
+    "Path": "n_Quest/Quest_Renewal/Adventure/13_Nathan/Adventure_Nathan_7983.qst"
+  },
+  {
+    "Id": 7985,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      4
+    ],
+    "Npc": "17",
+    "Path": "n_Quest/Quest_Renewal/Adventure/13_Nathan/Adventure_Nathan_7985.qst"
+  },
+  {
+    "Id": 7987,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      4
+    ],
+    "Npc": "17",
+    "Path": "n_Quest/Quest_Renewal/Adventure/13_Nathan/Adventure_Nathan_7987.qst"
+  },
+  {
+    "Id": 7988,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_7988.qst"
+  },
+  {
+    "Id": 7991,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_7991.qst"
+  },
+  {
+    "Id": 7992,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_7992.qst"
+  },
+  {
+    "Id": 7994,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_7994.qst"
+  },
+  {
+    "Id": 7997,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_7997.qst"
+  },
+  {
+    "Id": 7999,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_7999.qst"
+  },
+  {
+    "Id": 8000,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      605
+    ],
+    "Npc": "605",
+    "Path": "n_Quest/Quest_Renewal/Adventure/00_Timothy/Adventure_Timothy_8000.qst"
+  },
+  {
+    "Id": 6330,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000162
+    ],
+    "Npc": "100000164",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_01.qst"
+  },
+  {
+    "Id": 6331,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000096
+    ],
+    "Npc": "100000192",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_02.qst"
+  },
+  {
+    "Id": 6333,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000178
+    ],
+    "Npc": "473",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_04.qst"
+  },
+  {
+    "Id": 6335,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000161
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_06.qst"
+  },
+  {
+    "Id": 6336,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000179
+    ],
+    "Npc": "100000161",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_07.qst"
+  },
+  {
+    "Id": 6337,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000181
+    ],
+    "Npc": "100000180",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_08.qst"
+  },
+  {
+    "Id": 6338,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000181
+    ],
+    "Npc": "100000181",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_09.qst"
+  },
+  {
+    "Id": 6381,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000181
+    ],
+    "Npc": "100000179",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Act_13_1.qst"
+  },
+  {
+    "Id": 6351,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000174
+    ],
+    "Npc": "100000082",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Ending_03.qst"
+  },
+  {
+    "Id": 6352,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000173
+    ],
+    "Npc": "100000174",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Ending_04.qst"
+  },
+  {
+    "Id": 6353,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000179
+    ],
+    "Npc": "100000179",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Side_lala_01.qst"
+  },
+  {
+    "Id": 6354,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000181
+    ],
+    "Npc": "1367",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Side_lala_02.qst"
+  },
+  {
+    "Id": 6355,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000179
+    ],
+    "Npc": "1367",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Side_lala_03.qst"
+  },
+  {
+    "Id": 6357,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000175
+    ],
+    "Npc": "100000181",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Side_Seberren_02.qst"
+  },
+  {
+    "Id": 6358,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000092
+    ],
+    "Npc": "100000175",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Side_Seberren_03.qst"
+  },
+  {
+    "Id": 6380,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      -1
+    ],
+    "Npc": "-1",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Devildom_War\\Devildom_War_Invisible.qst"
+  },
+  {
+    "Id": 6360,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      57
+    ],
+    "Npc": "150",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\SkyWar\\Jailbreak\\Act_SkyWar_6360.qst"
+  },
+  {
+    "Id": 6361,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      57
+    ],
+    "Npc": "57",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\SkyWar\\Jailbreak\\Act_SkyWar_6361.qst"
+  },
+  {
+    "Id": 6367,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "57",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\SkyWar\\Jailbreak\\Act_SkyWar_6367.qst"
+  },
+  {
+    "Id": 6368,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      65
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\SkyWar\\Jailbreak\\Act_SkyWar_6368.qst"
+  },
+  {
+    "Id": 6369,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      482
+    ],
+    "Npc": "65",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\SkyWar\\Jailbreak\\Act_SkyWar_6369.qst"
+  },
+  {
+    "Id": 6370,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "56",
+    "Path": "n_Quest/new_quest/gent/revolt/gent_revolt_01.qst"
+  },
+  {
+    "Id": 6379,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      332
+    ],
+    "Npc": "335",
+    "Path": "n_Quest/new_quest/gent/revolt/gent_revolt_10.qst"
+  },
+  {
+    "Id": 6384,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000226
+    ],
+    "Npc": "76",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_01.qst"
+  },
+  {
+    "Id": 6386,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000231
+    ],
+    "Npc": "482",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_03.qst"
+  },
+  {
+    "Id": 6387,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000238
+    ],
+    "Npc": "482",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_04.qst"
+  },
+  {
+    "Id": 6388,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000244
+    ],
+    "Npc": "478",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_05.qst"
+  },
+  {
+    "Id": 6389,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000239
+    ],
+    "Npc": "477",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_06.qst"
+  },
+  {
+    "Id": 6390,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000242
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_07.qst"
+  },
+  {
+    "Id": 6391,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000231
+    ],
+    "Npc": "479",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_08.qst"
+  },
+  {
+    "Id": 6392,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      76
+    ],
+    "Npc": "482",
+    "Path": "n_Quest/new_quest/gent/revolt_se/gent_revolt_se_09.qst"
+  },
+  {
+    "Id": 6393,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Quest_Renewal/Adventure/14_Pharrell/Adventure_Pharrell_6393.qst"
+  },
+  {
+    "Id": 6395,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Quest_Renewal/Adventure/14_Pharrell/Adventure_Pharrell_6395.qst"
+  },
+  {
+    "Id": 6397,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      77
+    ],
+    "Npc": "77",
+    "Path": "n_Quest/Quest_Renewal/Adventure/14_Pharrell/Adventure_Pharrell_6397.qst"
+  },
+  {
+    "Id": 6398,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      481
+    ],
+    "Npc": "481",
+    "Path": "n_Quest/Quest_Renewal/Adventure/15_Lucas/Adventure_Lucas_6398.qst"
+  },
+  {
+    "Id": 6408,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      481
+    ],
+    "Npc": "1093",
+    "Path": "n_Quest/Quest_Renewal/Adventure/15_Lucas/Adventure_Lucas_6408.qst"
+  },
+  {
+    "Id": 6061,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000257
+    ],
+    "Npc": "100000256",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Soldoros_Decision/Soldoros_Decision_Episode_01.qst"
+  },
+  {
+    "Id": 6066,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      352
+    ],
+    "Npc": "100000263",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Soldoros_Decision/Soldoros_Decision_Episode_06.qst"
+  },
+  {
+    "Id": 6420,
+    "Name": "",
+    "Type": "`[seek n meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      10313702,
+      1,
+      100000338
+    ],
+    "Npc": "100000385",
+    "Path": "n_Quest/Room_For_Memory/Room_For_Memory2_01.qst"
+  },
+  {
+    "Id": 6421,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000338
+    ],
+    "Npc": "100000337",
+    "Path": "n_Quest/Room_For_Memory/Room_For_Memory2_02.qst"
+  },
+  {
+    "Id": 6423,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000338
+    ],
+    "Npc": "100000337",
+    "Path": "n_Quest/Room_For_Memory/Room_For_Memory2_04.qst"
+  },
+  {
+    "Id": 6067,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      353
+    ],
+    "Npc": "353",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Soldoros_Decision/Soldoros_Decision_Adv_01.qst"
+  },
+  {
+    "Id": 6068,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      352
+    ],
+    "Npc": "353",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Soldoros_Decision/Soldoros_Decision_Adv_02.qst"
+  },
+  {
+    "Id": 6238,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000395
+    ],
+    "Npc": "100000395",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\TheOculus\\TheOculus_Side_01.qst"
+  },
+  {
+    "Id": 12102,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      58
+    ],
+    "Npc": "133",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\SkyWar\\SkyWar_Act_01.qst"
+  },
+  {
+    "Id": 12104,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      59
+    ],
+    "Npc": "58",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\SkyWar\\SkyWar_Act_03.qst"
+  },
+  {
+    "Id": 12106,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      65
+    ],
+    "Npc": "335",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\SkyWar\\SkyWar_Act_05.qst"
+  },
+  {
+    "Id": 12114,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000304
+    ],
+    "Npc": "1162",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\SkyWar\\SkyWar_Act_13.qst"
+  },
+  {
+    "Id": 12116,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000304
+    ],
+    "Npc": "100000301",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\SkyWar\\SkyWar_Act_15.qst"
+  },
+  {
+    "Id": 12120,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000305
+    ],
+    "Npc": "100000305",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\SkyWar\\SkyWar_Act_19.qst"
+  },
+  {
+    "Id": 12123,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "100000198",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_01.qst"
+  },
+  {
+    "Id": 12124,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000326
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_02.qst"
+  },
+  {
+    "Id": 12125,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000311
+    ],
+    "Npc": "100000326",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_03.qst"
+  },
+  {
+    "Id": 12126,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000310
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_04.qst"
+  },
+  {
+    "Id": 12130,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000311
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_08.qst"
+  },
+  {
+    "Id": 12131,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000310
+    ],
+    "Npc": "100000310",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_09.qst"
+  },
+  {
+    "Id": 12135,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000310
+    ],
+    "Npc": "100000310",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_13.qst"
+  },
+  {
+    "Id": 12143,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000313
+    ],
+    "Npc": "100000311",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\DarkTemple\\DarkTemple_Act_21.qst"
+  },
+  {
+    "Id": 12144,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "100000319",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_01.qst"
+  },
+  {
+    "Id": 12145,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "1",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_02.qst"
+  },
+  {
+    "Id": 12148,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000340
+    ],
+    "Npc": "-1",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_05.qst"
+  },
+  {
+    "Id": 12149,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000340
+    ],
+    "Npc": "1",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_06.qst"
+  },
+  {
+    "Id": 12152,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000369
+    ],
+    "Npc": "100000344",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_09.qst"
+  },
+  {
+    "Id": 12153,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000368
+    ],
+    "Npc": "100000340",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_10.qst"
+  },
+  {
+    "Id": 12154,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000369
+    ],
+    "Npc": "100000368",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_11.qst"
+  },
+  {
+    "Id": 12160,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000317
+    ],
+    "Npc": "100000317",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_17.qst"
+  },
+  {
+    "Id": 12161,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000315
+    ],
+    "Npc": "100000321",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_18.qst"
+  },
+  {
+    "Id": 12162,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000323
+    ],
+    "Npc": "100000315",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_19.qst"
+  },
+  {
+    "Id": 12167,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000319
+    ],
+    "Npc": "100000319",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Return\\TheOculus\\TheOculus_Act_24.qst"
+  },
+  {
+    "Id": 12168,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000358
+    ],
+    "Npc": "100000198",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Storm_Lane\\Episode_Storm_Lane_01.qst"
+  },
+  {
+    "Id": 12169,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      310
+    ],
+    "Npc": "100000358",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Storm_Lane\\Episode_Storm_Lane_02.qst"
+  },
+  {
+    "Id": 12170,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000358
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Storm_Lane\\Episode_Storm_Lane_03.qst"
+  },
+  {
+    "Id": 12172,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000358
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Storm_Lane\\Episode_Storm_Lane_05.qst"
+  },
+  {
+    "Id": 12173,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "28",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Guidance_of_Wisdom\\Episode_Guidance_of_Wisdom_01.qst"
+  },
+  {
+    "Id": 12175,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Guidance_of_Wisdom\\Episode_Guidance_of_Wisdom_03.qst"
+  },
+  {
+    "Id": 12180,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000303
+    ],
+    "Npc": "100000303",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\Repetition\\Lv100_Step1\\Side_Sky_01.qst"
+  },
+  {
+    "Id": 12185,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000379
+    ],
+    "Npc": "100000379",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\Repetition\\Lv100_Step3\\Side_TheOculus_01.qst"
+  },
+  {
+    "Id": 6225,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000320
+    ],
+    "Npc": "100000327",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\TheOculus_Abyss\\Episode_TheOculus_Abyss_01.qst"
+  },
+  {
+    "Id": 6229,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000456
+    ],
+    "Npc": "100000320",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\TheOculus_Abyss\\Episode_TheOculus_Abyss_05.qst"
+  },
+  {
+    "Id": 12211,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "100000506",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Dark_Dimension\\Dark_Dimension_Episode_01.qst"
+  },
+  {
+    "Id": 12212,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000534
+    ],
+    "Npc": "148",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Dark_Dimension\\Dark_Dimension_Episode_02.qst"
+  },
+  {
+    "Id": 12215,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000534
+    ],
+    "Npc": "100000508",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\Dark_Dimension\\Dark_Dimension_Episode_05.qst"
+  },
+  {
+    "Id": 12313,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "1",
+    "Data": [
+      100000263
+    ],
+    "Npc": "100000263",
+    "Path": "n_Quest/Room_For_Memory/Room_For_Memory1_04_new.qst"
+  },
+  {
+    "Id": 12351,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      310
+    ],
+    "Npc": "100000599",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\MtRangeOfExile\\MtRangeOfExile_Act_02.qst"
+  },
+  {
+    "Id": 12353,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      148
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\MtRangeOfExile\\MtRangeOfExile_Act_04.qst"
+  },
+  {
+    "Id": 12360,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000601
+    ],
+    "Npc": "100000601",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\MtRangeOfExile\\MtRangeOfExile_Act_11.qst"
+  },
+  {
+    "Id": 12361,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000326
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\MtRangeOfExile\\MtRangeOfExile_Act_12.qst"
+  },
+  {
+    "Id": 12366,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000601
+    ],
+    "Npc": "100000601",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\MtRangeOfExile_DT\\MtRangeOfExile_Act_05_DT.qst"
+  },
+  {
+    "Id": 12371,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000601
+    ],
+    "Npc": "100000601",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\MtRangeOfExile_DT\\MtRangeOfExile_Act_10_DT.qst"
+  },
+  {
+    "Id": 12373,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000602
+    ],
+    "Npc": "100000602",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\Lucile_Redmayne_Favor\\Lucille_Favor_02.qst"
+  },
+  {
+    "Id": 12374,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000602
+    ],
+    "Npc": "100000602",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\Lucile_Redmayne_Favor\\Lucille_Favor_03.qst"
+  },
+  {
+    "Id": 12375,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000606
+    ],
+    "Npc": "100000605",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\TheNight_of_Revelation\\Episode_TheNight_of_Revelation_01.qst"
+  },
+  {
+    "Id": 12380,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000605
+    ],
+    "Npc": "100000602",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\TheNight_of_Revelation\\Episode_TheNight_of_Revelation_06.qst"
+  },
+  {
+    "Id": 12382,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000326
+    ],
+    "Npc": "100000326",
+    "Path": "n_Quest/Quest_Renewal\\Epic_Quest\\Black_Purgatory\\Black_Purgatory_Act_01.qst"
+  },
+  {
+    "Id": 12468,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/Vendetta_01.qst"
+  },
+  {
+    "Id": 20516,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_New_Year_Greeting_2010_01.qst"
+  },
+  {
+    "Id": 20517,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      13
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_New_Year_Greeting_2010_02.qst"
+  },
+  {
+    "Id": 20518,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      9
+    ],
+    "Npc": "13",
+    "Path": "n_Quest/Event/chn_New_Year_Greeting_2010_03.qst"
+  },
+  {
+    "Id": 20519,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      11
+    ],
+    "Npc": "9",
+    "Path": "n_Quest/Event/chn_New_Year_Greeting_2010_04.qst"
+  },
+  {
+    "Id": 20520,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      28
+    ],
+    "Npc": "11",
+    "Path": "n_Quest/Event/chn_New_Year_Greeting_2010_05.qst"
+  },
+  {
+    "Id": 20583,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      27
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_2012_albert_fight_1.qst"
+  },
+  {
+    "Id": 20629,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      36
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_tree_daily_event.qst"
+  },
+  {
+    "Id": 20630,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      27
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_2012_albert_fight2_01.qst"
+  },
+  {
+    "Id": 20633,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      62
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_impossible_dungeon_daily.qst"
+  },
+  {
+    "Id": 20638,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      62
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_impossible_dungeon_daily2.qst"
+  },
+  {
+    "Id": 20639,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_helping_seria_01_20639.qst"
+  },
+  {
+    "Id": 20640,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_helping_seria_02_20640.qst"
+  },
+  {
+    "Id": 20644,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_helping_seria_06_20644.qst"
+  },
+  {
+    "Id": 20647,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_helping_seria_09_20647.qst"
+  },
+  {
+    "Id": 20648,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      13
+    ],
+    "Npc": "12",
+    "Path": "n_Quest/Event/chn_event_helping_seria_10_20648.qst"
+  },
+  {
+    "Id": 20650,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      13
+    ],
+    "Npc": "13",
+    "Path": "n_Quest/Event/chn_event_helping_seria_12_20650.qst"
+  },
+  {
+    "Id": 20652,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      13
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_helping_seria_14_20652.qst"
+  },
+  {
+    "Id": 20666,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      62
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_impossible_dungeon_change2013_daily_20666.qst"
+  },
+  {
+    "Id": 20671,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      153
+    ],
+    "Npc": "153",
+    "Path": "n_Quest/Event/chn_event_infected_area_02_20671.qst"
+  },
+  {
+    "Id": 20672,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      152
+    ],
+    "Npc": "153",
+    "Path": "n_Quest/Event/chn_event_infected_area_03_20672.qst"
+  },
+  {
+    "Id": 20673,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      6
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_at_fighter_20673.qst"
+  },
+  {
+    "Id": 20674,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      17
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_at_gunner_20674.qst"
+  },
+  {
+    "Id": 20675,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_at_mage_20675.qst"
+  },
+  {
+    "Id": 20676,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      7
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_demonic_swordman_20676.qst"
+  },
+  {
+    "Id": 20677,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      6
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_fighter_20677.qst"
+  },
+  {
+    "Id": 20678,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      17
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_gunner_20678.qst"
+  },
+  {
+    "Id": 20679,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      12
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_mage_20679.qst"
+  },
+  {
+    "Id": 20680,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      45
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_priest_20680.qst"
+  },
+  {
+    "Id": 20681,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      7
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_swordman_20681.qst"
+  },
+  {
+    "Id": 20682,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      64
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_tomb_sweep_01_thief_20682.qst"
+  },
+  {
+    "Id": 20696,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_chinese_dream_01_20696.qst"
+  },
+  {
+    "Id": 20708,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      117
+    ],
+    "Npc": "117",
+    "Path": "n_Quest/Event/chn_2013_Atswordman_ready_04.qst"
+  },
+  {
+    "Id": 20712,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      6
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_fight_tee_01_20712.qst"
+  },
+  {
+    "Id": 20714,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      146
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_golden_road_daily.qst"
+  },
+  {
+    "Id": 20715,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      146
+    ],
+    "Npc": "146",
+    "Path": "n_Quest/LargusLake/chn_event_daily_material_20715.qst"
+  },
+  {
+    "Id": 20718,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      62
+    ],
+    "Npc": "62",
+    "Path": "n_Quest/Event/chn_event_impossible_dng_daily.qst"
+  },
+  {
+    "Id": 20719,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      20007
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_F1_fight_ad.qst"
+  },
+  {
+    "Id": 20739,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      20013
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_get_merried_01.qst"
+  },
+  {
+    "Id": 20741,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      62
+    ],
+    "Npc": "62",
+    "Path": "n_Quest/Event/chn_event_impossible_dng_daily_2014_20741.qst"
+  },
+  {
+    "Id": 20743,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      20013
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_normal_get_merried.qst"
+  },
+  {
+    "Id": 20815,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20815.qst"
+  },
+  {
+    "Id": 20816,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      301
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20816.qst"
+  },
+  {
+    "Id": 20817,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      302
+    ],
+    "Npc": "301",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20817.qst"
+  },
+  {
+    "Id": 20818,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      3
+    ],
+    "Npc": "302",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20818.qst"
+  },
+  {
+    "Id": 20819,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      17
+    ],
+    "Npc": "3",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20819.qst"
+  },
+  {
+    "Id": 20820,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      45
+    ],
+    "Npc": "17",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20820.qst"
+  },
+  {
+    "Id": 20821,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      6
+    ],
+    "Npc": "45",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20821.qst"
+  },
+  {
+    "Id": 20822,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      7
+    ],
+    "Npc": "6",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20822.qst"
+  },
+  {
+    "Id": 20823,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      155
+    ],
+    "Npc": "7",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20823.qst"
+  },
+  {
+    "Id": 20824,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      305
+    ],
+    "Npc": "155",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20824.qst"
+  },
+  {
+    "Id": 20825,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      27
+    ],
+    "Npc": "305",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20825.qst"
+  },
+  {
+    "Id": 20826,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      9
+    ],
+    "Npc": "27",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20826.qst"
+  },
+  {
+    "Id": 20827,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      5
+    ],
+    "Npc": "9",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20827.qst"
+  },
+  {
+    "Id": 20828,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      26
+    ],
+    "Npc": "5",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20828.qst"
+  },
+  {
+    "Id": 20829,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      123
+    ],
+    "Npc": "26",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20829.qst"
+  },
+  {
+    "Id": 20830,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      313
+    ],
+    "Npc": "123",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20830.qst"
+  },
+  {
+    "Id": 20831,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      60
+    ],
+    "Npc": "313",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20831.qst"
+  },
+  {
+    "Id": 20832,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      1
+    ],
+    "Npc": "60",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20832.qst"
+  },
+  {
+    "Id": 20833,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      307
+    ],
+    "Npc": "1",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20833.qst"
+  },
+  {
+    "Id": 20834,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      19
+    ],
+    "Npc": "307",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20834.qst"
+  },
+  {
+    "Id": 20835,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      306
+    ],
+    "Npc": "19",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20835.qst"
+  },
+  {
+    "Id": 20836,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      11
+    ],
+    "Npc": "306",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20836.qst"
+  },
+  {
+    "Id": 20837,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      39
+    ],
+    "Npc": "11",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20837.qst"
+  },
+  {
+    "Id": 20838,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      310
+    ],
+    "Npc": "39",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20838.qst"
+  },
+  {
+    "Id": 20839,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      41
+    ],
+    "Npc": "310",
+    "Path": "n_Quest/Event/chn_20140617_bigTransition/event_bigtransition_20839.qst"
+  },
+  {
+    "Id": 20840,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_impossible_dungeon_daily_20840.qst"
+  },
+  {
+    "Id": 20841,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_gunner_awaked_20841.qst"
+  },
+  {
+    "Id": 20844,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/Event/chn_event_mage_awaked_20844.qst"
+  },
+  {
+    "Id": 8317,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      20055
+    ],
+    "Npc": "20055",
+    "Path": "n_Quest/Event/chn_sao_20849_apc_1.qst"
+  },
+  {
+    "Id": 8318,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      20054
+    ],
+    "Npc": "20054",
+    "Path": "n_Quest/Event/chn_sao_20850_apc_2.qst"
+  },
+  {
+    "Id": 8530,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      20095
+    ],
+    "Npc": "20091",
+    "Path": "n_Quest/Event/chn_20150922_kronos_dungeon/chn_kronos_8530.qst"
+  },
+  {
+    "Id": 8554,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      132
+    ],
+    "Npc": "20089",
+    "Path": "n_Quest/requiem/event/chn_event_2015_ancient_event_8554.qst"
+  },
+  {
+    "Id": 8567,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      132
+    ],
+    "Npc": "20089",
+    "Path": "n_Quest/requiem/event/chn_event_2016_ancient_event_8567.qst"
+  },
+  {
+    "Id": 6235,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      72
+    ],
+    "Npc": "72",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\Boss_Rush\\Boss_Rush_open.qst"
+  },
+  {
+    "Id": 6237,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      72
+    ],
+    "Npc": "72",
+    "Path": "n_Quest/Quest_Renewal\\Side_Quest\\Boss_Rush\\Boss_Rush_Hard_Open.qst"
+  },
+  {
+    "Id": 8681,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/GContents/180619_FIENDWAR/chn_fiendwar_normal_enter_01.qst"
+  },
+  {
+    "Id": 8682,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000040
+    ],
+    "Npc": "400000040",
+    "Path": "n_Quest/GContents/180619_FIENDWAR/chn_fiendwar_normal_enter_02.qst"
+  },
+  {
+    "Id": 8927,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/GContents/190523_ChinaTown/chn_ChinaTown_enter_01.qst"
+  },
+  {
+    "Id": 8928,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000061
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/GContents/190523_ChinaTown/chn_ChinaTown_enter_02.qst"
+  },
+  {
+    "Id": 8929,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000061
+    ],
+    "Npc": "400000061",
+    "Path": "n_Quest/GContents/190523_ChinaTown/chn_ChinaTown_enter_03.qst"
+  },
+  {
+    "Id": 8930,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000061
+    ],
+    "Npc": "400000061",
+    "Path": "n_Quest/GContents/190523_ChinaTown/chn_ChinaTown_enter_04.qst"
+  },
+  {
+    "Id": 8931,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000061
+    ],
+    "Npc": "400000061",
+    "Path": "n_Quest/GContents/190523_TeachingSystem/chn_TeachingSystem_guide_01.qst"
+  },
+  {
+    "Id": 8932,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000056
+    ],
+    "Npc": "400000061",
+    "Path": "n_Quest/GContents/190523_TeachingSystem/chn_TeachingSystem_guide_02.qst"
+  },
+  {
+    "Id": 8933,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400000056
+    ],
+    "Npc": "400000056",
+    "Path": "n_Quest/GContents/190523_TeachingSystem/chn_TeachingSystem_guide_03.qst"
+  },
+  {
+    "Id": 8925,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/GContents/190606_Isys_normal/Isys_normal_clear_01.qst"
+  },
+  {
+    "Id": 8935,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      8001
+    ],
+    "Npc": "8001",
+    "Path": "n_Quest/GContents/190606_Isys_normal/Isys_normal_clear_03.qst"
+  },
+  {
+    "Id": 8709,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001083
+    ],
+    "Npc": "400001083",
+    "Path": "n_Quest/GContents/191128_WeekDungeon/weekdungeon_01.qst"
+  },
+  {
+    "Id": 8710,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001081
+    ],
+    "Npc": "400001083",
+    "Path": "n_Quest/GContents/191128_WeekDungeon/weekdungeon_02.qst"
+  },
+  {
+    "Id": 8702,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001092
+    ],
+    "Npc": "400001092",
+    "Path": "n_Quest/GContents/191114_Relic_Play/chn_Relic_Play_01.qst"
+  },
+  {
+    "Id": 8703,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001092
+    ],
+    "Npc": "400001092",
+    "Path": "n_Quest/GContents/191114_Relic_Play/chn_Relic_Play_02.qst"
+  },
+  {
+    "Id": 8704,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001093
+    ],
+    "Npc": "400001092",
+    "Path": "n_Quest/GContents/191114_Relic_Play/chn_Relic_Play_03.qst"
+  },
+  {
+    "Id": 8705,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001093
+    ],
+    "Npc": "400001093",
+    "Path": "n_Quest/GContents/191114_Relic_Play/chn_Relic_Play_04.qst"
+  },
+  {
+    "Id": 8706,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001094
+    ],
+    "Npc": "400001093",
+    "Path": "n_Quest/GContents/191114_Relic_Play/chn_Relic_Play_05.qst"
+  },
+  {
+    "Id": 8722,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "",
+    "Data": [
+      100000198
+    ],
+    "Npc": "100000198",
+    "Path": "n_Quest/GContents/200423_Wisdom_Epic_Rental/Side_Wisdom_Epic_Rental_01.qst"
+  },
+  {
+    "Id": 8717,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      2
+    ],
+    "Npc": "2",
+    "Path": "n_Quest/GContents/200618_MiangDevilPalace/MiangDevilPalace_01.qst"
+  },
+  {
+    "Id": 8718,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001114
+    ],
+    "Npc": "400001114",
+    "Path": "n_Quest/GContents/200618_MiangDevilPalace/MiangDevilPalace_02.qst"
+  },
+  {
+    "Id": 8719,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001122
+    ],
+    "Npc": "400001114",
+    "Path": "n_Quest/GContents/200618_MiangDevilPalace/MiangDevilPalace_03.qst"
+  },
+  {
+    "Id": 8721,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001114
+    ],
+    "Npc": "400001140",
+    "Path": "n_Quest/GContents/200618_MiangDevilPalace/MiangDevilPalace_05.qst"
+  },
+  {
+    "Id": 8734,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001083
+    ],
+    "Npc": "400001083",
+    "Path": "n_Quest/GContents/200813_WeekMissionsystem/WeekMissionsystem_01.qst"
+  },
+  {
+    "Id": 8749,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      146
+    ],
+    "Npc": "146",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_01.qst"
+  },
+  {
+    "Id": 8750,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000198
+    ],
+    "Npc": "146",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_02.qst"
+  },
+  {
+    "Id": 8751,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000198
+    ],
+    "Npc": "100000198",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_03.qst"
+  },
+  {
+    "Id": 8752,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001172
+    ],
+    "Npc": "100000198",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_04.qst"
+  },
+  {
+    "Id": 8753,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001172
+    ],
+    "Npc": "400001172",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_Account_01.qst"
+  },
+  {
+    "Id": 8765,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001176
+    ],
+    "Npc": "400001172",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_Account_13.qst"
+  },
+  {
+    "Id": 8766,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001172
+    ],
+    "Npc": "400001209",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_Account_14.qst"
+  },
+  {
+    "Id": 8776,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001177
+    ],
+    "Npc": "400001172",
+    "Path": "n_Quest/Quest_Renewal/Episode_Quest/Ilrustrea/Ilrustrea_Episode_Account_24.qst"
+  },
+  {
+    "Id": 12408,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      385
+    ],
+    "Npc": "384",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\CurseOfBloodyfruit2\\12408_Episode_CurseOfBloodyfruit2_01.qst"
+  },
+  {
+    "Id": 12403,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      385
+    ],
+    "Npc": "385",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\CurseOfBloodyfruit2\\12403_Episode_CurseOfBloodyfruit2_02.qst"
+  },
+  {
+    "Id": 12407,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      385
+    ],
+    "Npc": "385",
+    "Path": "n_Quest/Quest_Renewal\\Episode_Quest\\CurseOfBloodyfruit2\\12407_Episode_CurseOfBloodyfruit2_06.qst"
+  },
+  {
+    "Id": 12475,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      72
+    ],
+    "Npc": "72",
+    "Path": "n_Quest/Towers/Tower_Of_Grave/Tower_Of_Grave_1.qst"
+  },
+  {
+    "Id": 12411,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000666
+    ],
+    "Npc": "100000664",
+    "Path": "Contents/2021/Ozma_Raid/Quest/Ozma\\Ozma_Act_01.qst"
+  },
+  {
+    "Id": 12422,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000326
+    ],
+    "Npc": "100000318",
+    "Path": "Contents/2021/Ozma_Raid/Quest/Ozma\\Ozma_Act_12.qst"
+  },
+  {
+    "Id": 12446,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      100000824
+    ],
+    "Npc": "100000824",
+    "Path": "Contents\\2021\\Blade_Scenario\\Quest\\Episode\\Guide_Episode_04.qst"
+  },
+  {
+    "Id": 12595,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      126
+    ],
+    "Npc": "126",
+    "Path": "n_Quest/Epicjob/new_epicjob2/ExMachina_01.qst"
+  },
+  {
+    "Id": 8895,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001412
+    ],
+    "Npc": "400001412",
+    "Path": "Live/Event/Chn/2022/0421_Growth_Booster/Quest/Growth_Booster_01.qst"
+  },
+  {
+    "Id": 8896,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001413
+    ],
+    "Npc": "400001412",
+    "Path": "Live/Event/Chn/2022/0421_Growth_Booster/Quest/Growth_Booster_02.qst"
+  },
+  {
+    "Id": 17000,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001420
+    ],
+    "Npc": "400001420",
+    "Path": "Live\\Event\\Chn\\2022\\0526_Pre_Sanctus_Bellum\\Quest\\Pre_Sanctus_Bellum_01.qst"
+  },
+  {
+    "Id": 8884,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001285
+    ],
+    "Npc": "400001285",
+    "Path": "live/event/chn/2021/0914_decisionsuntodestiny2/quest/decisionsuntodestiny2_1.qst"
+  },
+  {
+    "Id": 8885,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "-1",
+    "Data": [
+      400001287
+    ],
+    "Npc": "400001285",
+    "Path": "live/event/chn/2021/0914_decisionsuntodestiny2/quest/decisionsuntodestiny2_2.qst"
+  },
+  {
+    "Id": 9758,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "",
+    "Data": [
+      500000173
+    ],
+    "Npc": "500000172",
+    "Path": "live/event/univ/2022/0308_7thanniversarytown/quest/event_quest_1.qst"
+  },
+  {
+    "Id": 9759,
+    "Name": "",
+    "Type": "`[meet npc]`",
+    "Sub": "",
+    "Data": [
+      500000175
+    ],
+    "Npc": "500000173",
+    "Path": "live/event/univ/2022/0308_7thanniversarytown/quest/event_quest_2.qst"
+  }
+]

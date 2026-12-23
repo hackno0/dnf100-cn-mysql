@@ -1,0 +1,15 @@
+{
+  "Revision": 0,
+  "MasterEnabled": true,
+  "Events": [
+    { "Id": 4180, "Name": "精灵战歌", "Enabled": true },
+    { "Id": 4181, "Name": "精灵宝戒手工坊", "Enabled": true },
+    { "Id": 4182, "Name": "世界树重生", "Enabled": true },
+    { "Id": 4188, "Name": "精灵之森大冒险", "Enabled": true },
+    { "Id": 10003, "Name": "精灵之森活动城镇与任务", "Enabled": true },
+    { "Id": 2535, "Name": "云上长安战未央", "Enabled": true },
+    { "Id": 2552, "Name": "冥域时空", "Enabled": true },
+    { "Id": 2615, "Name": "每周任务", "Enabled": true },
+    { "Id": 2107, "Name": "成长加速作战", "Enabled": true }
+  ]
+}

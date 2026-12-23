@@ -1,0 +1,58 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490009180>`}	
+[explain]
+{8=`<13::chn_explain_490009180>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490009180>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[weight]
+0	
+[price]
+0	
+[cool time]
+800	
+[icon]
+`Item/stackable/consumption_cn.img`
+1481	
+[icon mark]
+`Item/IconMark_cn.img`
+79	
+[stackable type]
+`[random reward item]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2018-09-17 06:00:00`
+
+[action usable place]
+`[village]`
+
+[/action usable place]
+
+[shared effect]
+1	
+[chn random image percent]
+0	80000	-1	`Common/CommonEffect/Animation/171005_joust/firework.ani`
+`mess_StringError`
+1	20000	490009190	`Common/CommonEffect/Animation/171005_joust/firework.ani`
+`mess_StringError`
+
+[/chn random image percent]
+

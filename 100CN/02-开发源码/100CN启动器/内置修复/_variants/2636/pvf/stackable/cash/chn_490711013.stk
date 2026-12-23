@@ -1,0 +1,69 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711013>`}	
+[explain]
+{8=`<13::chn_explain_490711013>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711013>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+765	
+[field image]
+`Item/field_event.img`
+10	
+[stackable type]
+`[random upgradable legacy]`
+1	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[action type]
+`[randombox]`
+1	
+[/action type]
+
+[lucky item list]
+490711114	`COLOR_YELLOW03`
+490711115	`COLOR_ORANGE_YELLOW01`
+
+[/lucky item list]
+
+[RANDOMBOX]
+
+[int data]
+490711015	1	0	490711015	50000	1	0	
+[/int data]
+
+[sealing removal item]
+2	490711014	1	490711013	1	
+[/sealing removal item]
+
+[/RANDOMBOX]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[usable event]
+2636	

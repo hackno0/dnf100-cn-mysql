@@ -1,0 +1,128 @@
+#PVF_File
+
+[player number]
+2	8	
+[pvp start area]
+0	0	0	0	0	0	0	0	0	0	0	0	
+[type]
+`[normal]`
+
+[tile]
+`Tile/dummy.til`
+`Tile/dummy.til`
+`Tile/dummy.til`
+`Tile/dummy.til`
+
+[/tile]
+
+[extended tile]
+
+[tile files]
+0	`Tile/dummy_40px.til`
+
+[/tile files]
+
+[tile map]
+0	0	0	0	
+[/tile map]
+
+[/extended tile]
+
+[virtual movable area]
+362	152	155	220	292	170	73	190	514	183	95	180	103	224	240	86	605	216	120	119	689	233	180	50	687	228	180	50	573	120	150	50	30	224	100	86	
+[/virtual movable area]
+
+[sound]
+`M_GATE_NEW`
+
+[/sound]
+
+[animation]
+`Seria_Room/backgruond_eff.ani`
+`[bottom]`
+455	128	0	`Seria_Room/left_door.ani`
+`[bottom]`
+20	154	0	`Seria_Room/backgruond.ani`
+`[distantback]`
+35	-153	0	`Animation/obj/SeriaLight01_left.ani`
+`[normal]`
+868	209	0	`Animation/obj/SeriaLight00_left.ani`
+`[normal]`
+868	210	0	`Seria_Room/backgruond_40px.ani`
+`[bottom]`
+35	360	0	`Seria_Room/backgruond_light.ani`
+`[normal]`
+446	131	0	`Seria_Room/Flower_1.ani`
+`[normal]`
+688	-180	0	`Seria_Room/Flower_2.ani`
+`[normal]`
+258	-143	0	`Seria_Room/Flower_2.ani`
+`[normal]`
+123	-121	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+697	-132	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+791	-142	0	`Seria_Room/Leaf_2.ani`
+`[normal]`
+671	-134	0	`Seria_Room/Leaf_2.ani`
+`[normal]`
+619	-145	0	`Seria_Room/Leaf_3.ani`
+`[normal]`
+197	-118	0	`Seria_Room/Leaf_3.ani`
+`[normal]`
+141	-152	0	`Seria_Room/Leaf_3.ani`
+`[normal]`
+38	-148	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+641	-148	0	`Seria_Room/Leaf_1.ani`
+`[normal]`
+237	-143	0	`Seria_Room/backgruond_light.ani`
+`[normal]`
+446	131	0	`Seria_Room/backgruond_light_1.ani`
+`[normal]`
+446	130	0	`Seria_Room/backgruond_light_2.ani`
+`[normal]`
+446	130	0	
+[/animation]
+
+[condition visible animation]
+`../Common/Seria_Room/chn_welcome/0_welcome_normal.ani`
+`[normal]`
+330	-168	0	0	
+[/condition visible animation]
+
+[NPC]
+2	`[right]`
+455	125	0	32	`[right]`
+751	190	0	22	`[right]`
+255	200	0	400001121	`[right]`
+350	135	0	400001082	`[right]`
+115	341	0	400001083	`[right]`
+115	341	0	400001420	`[left]`
+118	226	0	400001412	`[left]`
+565	150	0	400001417	`[right]`
+230	324	0	100001455	`[right]`
+620	300	0	500000172	`[left]`
+620	300	0	400001285	`[left]`
+834	321	0	400001390	`[right]`
+340	105	0	
+[/NPC]
+
+[pvp channel limit npc]
+74	
+[/pvp channel limit npc]
+
+[passive object]
+54170	49	224	0	
+[/passive object]
+
+[wide mode camera vertical correction]
+-40	
+[limit map camera move]
+
+[top edge]
+0	0	
+[/limit map camera move]
+
+[map name]
+{8=`<6::map_name_455>`}	

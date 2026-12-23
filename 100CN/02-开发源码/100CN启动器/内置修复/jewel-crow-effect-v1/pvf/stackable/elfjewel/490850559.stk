@@ -1,0 +1,83 @@
+#PVF_File
+
+[name]
+`精灵宝戒`
+[grade]
+1
+[rarity]
+2
+[usable job]
+`[all]`
+[/usable job]
+[attach type]
+`[account]`
+[minimum level]
+1
+[weight]
+0
+[price]
+0
+[value]
+0
+[icon]
+`Item/stackable/MonsterCard_icon.img`
+109
+[field image]
+`Item/field_material.img`
+30
+[stackable type]
+`[material expert job]`
+1
+[move wav]
+`PAPER_TOUCH`
+[string data]
+`Interface/MonsterCard/MonsterCard_image.img`
+`[weapon]`
+`[coat]`
+`[pants]`
+`[shoulder]`
+`[waist]`
+`[shoes]`
+`[amulet]`
+`[wrist]`
+`[ring]`
+`[support]`
+`[magic stone]`
+`[earring]`
+`[title name]`
+[/string data]
+[sub type]
+1
+[int data]
+109	62012
+[/int data]
+[item category]
+`monster card`
+[/item category]
+[enchant table]
+[enchant index]
+0	
+[magical attack]
+10	
+[equipment magical attack]
+20	20	
+[if]
+[time]
+500	1	0
+[/if]
+[then]
+[target]
+`myself`
+-1
+[equipment duration]
+0
+[stat by condition]
+`skill attack bonus rate`
+`%`
+3
+[/then]
+[fame table]
+`enchant`
+1	
+[/enchant index]
+[/enchant table]

@@ -1,0 +1,220 @@
+#PVF_File
+
+[player number]
+2	8	
+[pvp start area]
+0	0	0	0	0	0	0	0	0	0	0	0	
+[dungeon]
+100002512	
+[/dungeon]
+
+[type]
+`[normal]`
+
+[greed]
+`EE EE`
+
+[tile]
+`LeadOfTheEnd/tile/Tile_0.til`
+`LeadOfTheEnd/tile/Tile_1.til`
+`LeadOfTheEnd/tile/Tile_2.til`
+`LeadOfTheEnd/tile/Tile_3.til`
+`LeadOfTheEnd/tile/Tile_0.til`
+
+[/tile]
+
+[extended tile]
+
+[tile files]
+0	`LeadOfTheEnd/tile/Tile_Ex_0.til`
+1	`LeadOfTheEnd/tile/Tile_Ex_1.til`
+2	`LeadOfTheEnd/tile/Tile_Ex_2.til`
+3	`LeadOfTheEnd/tile/Tile_Ex_3.til`
+
+[/tile files]
+
+[tile map]
+0	1	2	3	0	
+[/tile map]
+
+[/extended tile]
+
+[far sight scroll]
+56	
+[middle sight scroll]
+90	
+[background animation]
+
+[ani info]
+
+[filename]
+`WatcherOfCrack/background/Back_Far.ani`
+
+[layer]
+`[distantback]`
+
+[order]
+`[below]`
+
+[/ani info]
+
+[/background animation]
+
+[dungeon movable area]
+10	157	1100	300	
+[/dungeon movable area]
+
+[pathgate pos]
+-6	245	-80	305	-128	-56	-181	237	
+[sound]
+`M_LEAD_OF_WISDOM`
+`AMB_WISDOM`
+
+[/sound]
+
+[animation]
+`LeadOfTheEnd/background/Back_Middle.ani`
+`[middleback]`
+717	68	0	`LeadOfTheEnd/object/bottom_0.ani`
+`[bottom]`
+583	294	0	`LeadOfTheEnd/object/bottom_1.ani`
+`[bottom]`
+360	343	0	`LeadOfTheEnd/object/bottom_2.ani`
+`[bottom]`
+848	232	0	`LeadOfTheEnd/object/Pillar.ani`
+`[closeback]`
+682	141	0	`LeadOfTheEnd/object/Pillar_Half_1.ani`
+`[closeback]`
+1055	145	0	`LeadOfTheEnd/object/Rock.ani`
+`[normal]`
+933	458	0	`LeadOfTheEnd/object/Rock_1.ani`
+`[closeback]`
+933	146	0	`LeadOfTheEnd/object/Rock_2.ani`
+`[normal]`
+434	495	0	`LeadOfTheEnd/object/Stone.ani`
+`[close]`
+704	498	0	`LeadOfTheEnd/object/Wall_2.ani`
+`[closeback]`
+42	156	0	`LeadOfTheEnd/object/Wall_3.ani`
+`[closeback]`
+276	149	0	`LeadOfTheEnd/background/Back_Middle_Blackfog.ani`
+`[middleback]`
+591	129	0	`LeadOfTheEnd/background/Back_Middle_Blackfog.ani`
+`[middleback]`
+1213	155	0	`LeadOfTheEnd/object/Crystal_4.ani`
+`[closeback]`
+193	128	0	`LeadOfTheEnd/object/Crystal_Dodge_1.ani`
+`[close]`
+36	425	0	`LeadOfTheEnd/object/Crystal_Dodge.ani`
+`[close]`
+1057	446	0	`LeadOfTheEnd/object/Crystal_Dodge_2.ani`
+`[closeback]`
+194	65	0	`LeadOfTheEnd/object/Crystal_Dodge.ani`
+`[closeback]`
+208	137	0	`LeadOfTheEnd/object/Crystal_Dodge.ani`
+`[closeback]`
+1073	100	0	`LeadOfTheEnd/object/Crystal_Dodge_2.ani`
+`[closeback]`
+652	85	0	
+[/animation]
+
+[passive object]
+109062708	1363	250	0	109062708	-243	250	0	72231	634	707	0	109080457	6	319	0	109080458	1122	252	0	
+[/passive object]
+
+[monster]
+109013262	1	0	638	269	0	1	1	`[fixed]`
+`[normal]`
+109013275	1	0	536	272	0	1	1	`[fixed]`
+`[boss]`
+109013262	1	0	600	300	0	1	1	`[fixed]`
+`[normal]`
+109013262	1	0	650	300	0	1	1	`[fixed]`
+`[normal]`
+
+[/monster]
+
+[monster specific AI]
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+
+[/monster specific AI]
+
+[event monster position]
+146	260	0	144	264	0	144	262	0	143	263	0	
+[/event monster position]
+
+[phase shift map]
+
+[phase]
+
+[map index]
+100003506	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[phase]
+
+[map index]
+100003507	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[phase]
+
+[map index]
+100003508	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[phase]
+
+[map index]
+100003509	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[phase]
+
+[map index]
+100003510	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[phase]
+
+[map index]
+100003505	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[/phase shift map]
+
+[map name]
+{8=`<6::map_name_455>`}	

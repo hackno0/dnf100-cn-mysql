@@ -1,0 +1,73 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025685>`}	
+[explain]
+{8=`<13::chn_explain_490025685>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025685>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[value]
+0	
+[cool time]
+1000	
+[icon]
+`Item/stackable/consumption_cn.img`
+1690	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[booster category num]
+0	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+10306760	1	10309054	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_item>`}	
+[/booster category name]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[expiration date]
+`2022-05-26 06:00:00`
+

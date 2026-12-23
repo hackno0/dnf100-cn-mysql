@@ -1,0 +1,43 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710888>`}	
+[explain]
+{8=`<13::chn_explain_490710888>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710888>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+1148	
+[stackable type]
+`[etc]`
+1	
+[move wav]
+`PAPER_TOUCH`
+
+
+[trade limit]
+1	`[account]`
+
+[check usable itemlevel]
+55	100	
+[equipment amplify reinforcement ticket]
+11	100	`fixed`
+-1	
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+

@@ -1,0 +1,281 @@
+#PVF_File
+
+[name]
+{8=`<3::name_101030148>`}	
+[basic explain]
+{8=`<3::basic_explain_101030148>`}	
+[detail explain]
+{8=`<3::detail_explain_101030148>`}	
+[grade]
+74	
+[rarity]
+3	
+[usable job]
+`[swordman]`
+`[demonic swordman]`
+`[at swordman]`
+`[knight]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+70	
+[physical attack]
+74	
+[attack speed]
+0	
+[stuck]
+-1.0	
+[anti evil]
+544	
+[price]
+118400	
+[repair price]
+94720	
+[add repair price]
+4736	
+[value]
+94720	
+[equipment physical attack]
+774	719	
+[equipment magical attack]
+669	621	
+[separate attack]
+419	283	
+[add separate attack]
+1	1	
+[skill levelup]
+`[swordman]`
+16	3	`[swordman]`
+175	2	`[at swordman]`
+7	3	`[knight]`
+7	3	
+[/skill levelup]
+
+[icon]
+`item/new_equipment/01_weapon/swordman/club/club.img`
+80	
+[field image]
+`Item/FieldImage.img`
+8	
+[equipment type]
+`[weapon]`
+23	
+[animation job]
+`[swordman]`
+
+[variation]
+22	0	
+[layer variation]
+2790	`clubc`
+
+[equipment ani script]
+`equipment/character/swordman.lay`
+
+[layer variation]
+650	`clubb`
+
+[equipment ani script]
+`equipment/character/swordman.lay`
+
+[animation job]
+`[demonic swordman]`
+
+[variation]
+22	0	
+[layer variation]
+2790	`clubc`
+
+[equipment ani script]
+`equipment/character/dsswordman.lay`
+
+[layer variation]
+650	`clubb`
+
+[equipment ani script]
+`equipment/character/dsswordman.lay`
+
+[animation job]
+`[at swordman]`
+
+[variation]
+22	0	
+[layer variation]
+2150	`at_cluba`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[layer variation]
+650	`at_clubb`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[layer variation]
+1350	`at_clubx`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[animation job]
+`[knight]`
+
+[variation]
+22	0	
+[layer variation]
+2050	`kn_cluba`
+
+[equipment ani script]
+`equipment/character/knight.lay`
+
+[layer variation]
+650	`kn_clubb`
+
+[equipment ani script]
+`equipment/character/knight.lay`
+
+[layer variation]
+1350	`kn_clubx`
+
+[equipment ani script]
+`equipment/character/knight.lay`
+
+[sub type]
+2	
+[move wav]
+`BLUNT_TOUCH`
+
+[durability]
+45	
+[weight]
+3400	
+[item group name]
+`club`
+
+[cool time]
+10000	
+[if]
+
+[cooltime]
+4000	
+[attack success]
+1	
+[/if]
+
+[then]
+
+[target]
+`enemy`
+-1	
+[duration]
+2000	
+[reduce duration to human armor at pvp module]
+50	
+[probability]
+3	
+[reduce probability at pvp module]
+80	
+[active status]
+`stun`
+74	
+[/then]
+
+[if]
+
+[cooltime]
+3000	
+[my attack state]
+`jump attack`
+
+[attack success]
+1	
+[/if]
+
+[then]
+
+[target]
+`enemy`
+-1	
+[probability]
+10	
+[reduce probability at pvp module]
+80	
+[duration]
+3000	
+[reduce duration to human armor at pvp module]
+50	
+[active status]
+`stun`
+74	
+[/then]
+
+[if]
+
+[time]
+2000	1	0	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+5000	
+[add absolute damage buff]
+2	`all`
+`%`
+10	
+[appendage control]
+`add condition add absolute damage`
+`string`
+3	`2`
+`my attack state`
+`jump attack`
+
+[/then]
+
+[if]
+
+[time]
+2000	1	0	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+5000	
+[add absolute damage buff]
+-1	`all`
+`%`
+10	
+[appendage control]
+`add condition add absolute damage`
+`string`
+4	`-1`
+`skill attack`
+`swordman`
+`16`
+
+[appendage control]
+`add condition add absolute damage`
+`string`
+3	`-1`
+`prob`
+`100`
+
+[/then]
+
+[impossible contents]
+`disjoint`
+`pollution`
+
+[/impossible contents]
+

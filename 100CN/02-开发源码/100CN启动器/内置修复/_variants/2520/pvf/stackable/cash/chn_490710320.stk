@@ -1,0 +1,51 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710320>`}	
+[explain]
+{8=`<13::chn_explain_490710320>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710320>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+100	
+[icon]
+`Item/stackable/consumption.img`
+2432	
+[field image]
+`Item/field_material.img`
+143	
+[stackable type]
+`[legacy]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[action type]
+`[rune random box]`
+0	30000	
+[/action type]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

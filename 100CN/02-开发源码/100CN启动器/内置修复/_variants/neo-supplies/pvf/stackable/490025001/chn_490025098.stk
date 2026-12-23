@@ -1,0 +1,85 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025098>`}	
+[explain]
+{8=`<13::chn_explain_490025098>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025098>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[swordman]`
+`[fighter]`
+`[gunner]`
+`[mage]`
+`[priest]`
+`[at gunner]`
+`[thief]`
+`[at fighter]`
+`[at mage]`
+`[at swordman]`
+`[knight]`
+`[demonic lancer]`
+`[at priest]`
+`[gun blader]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash.img`
+1323	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[maximum level]
+100	
+[expiration date]
+`2022-04-21 06:00:00`
+
+[action type]
+`[class change]`
+
+[/action type]
+
+[action usable place]
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+
+[action usable server type]
+`[general server]`
+
+[/action usable server type]
+
+[stack limit]
+1	
+[item category]
+`event`
+
+[/item category]
+
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+
+[need material]
+490024517	330	
+[/need material]
+

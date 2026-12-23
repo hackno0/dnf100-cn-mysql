@@ -1,0 +1,50 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490020718>`}	
+[explain]
+{8=`<13::chn_explain_490020718>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490020718>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_event.img`
+108	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`CLOTH_TOUCH`
+
+[expiration date]
+`2021-04-22 06:00:00`
+
+[booster info]
+
+[stackable]
+1	490020727	1000	1	
+[/stackable]
+
+[/booster info]
+
+[item category]
+`event`
+
+[/item category]
+

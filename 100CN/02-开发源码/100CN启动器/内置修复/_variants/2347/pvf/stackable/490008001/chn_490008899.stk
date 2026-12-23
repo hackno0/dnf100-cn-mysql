@@ -1,0 +1,69 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490008899>`}	
+[explain]
+{8=`<13::chn_explain_490008899>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490008899>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+60000	
+[icon]
+`Item/stackable/consumption.img`
+2081	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/stackable/cash.img`
+778	
+[stackable type]
+`[expert town potion]`
+0	
+[move wav]
+`POTION_TOUCH`
+
+[expiration date]
+`2018-08-02 06:00:00`
+
+[stack limit]
+1000	
+[cooltime group]
+11	
+[effect maintenance]
+1	1	1	0	
+[cooltime maintenance]
+1	1	1	
+[stat change duration]
+60000	`myself`
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+

@@ -1,0 +1,40 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710894>`}	
+[explain]
+{8=`<13::chn_explain_490710894>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710894>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+843	
+[icon mark]
+`Item/IconMark_cn.img`
+275	
+[stackable type]
+`[etc]`
+1	
+[move wav]
+`PAPER_TOUCH`
+
+
+[stack limit]
+1000	
+[equipment amplify reinforcement ticket]
+10	30	`fixed`
+-1	

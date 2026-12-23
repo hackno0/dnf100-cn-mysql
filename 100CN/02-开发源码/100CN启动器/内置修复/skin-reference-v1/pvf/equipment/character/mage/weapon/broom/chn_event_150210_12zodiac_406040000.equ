@@ -1,0 +1,217 @@
+#PVF_File
+
+[name]
+{8=`<3::name_106040098>`}	
+[basic explain]
+{8=`<3::basic_explain_106040098>`}	
+[detail explain]
+{8=`<3::detail_explain_106040098>`}	
+[flavor text]
+{8=`<3::flavor_text_106040098>`}	
+[grade]
+77	
+[rarity]
+6	
+[usable job]
+`[mage]`
+`[at mage]`
+`[creator mage]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+72	
+[magical attack]
+54	
+[attack speed]
+60	
+[move speed]
+30	
+[anti evil]
+653	
+[price]
+138600	
+[repair price]
+110880	
+[value]
+110880	
+[creation rate]
+0	
+[equipment physical attack]
+777	684	
+[equipment magical attack]
+854	752	
+[separate attack]
+467	307	
+[icon]
+`item/new_equipment/01_weapon/mage/broom/broom.img`
+97	
+[field image]
+`Item/field_weapon.img`
+10	
+[equipment type]
+`[weapon]`
+24	
+[animation job]
+`[mage]`
+
+[variation]
+41	0	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[creator mage]`
+
+[variation]
+41	0	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[at mage]`
+
+[variation]
+41	0	
+[layer variation]
+2150	`at_brooma`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`at_broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[sub type]
+4	
+[move wav]
+`BROOM_TOUCH`
+
+[durability]
+45	
+[weight]
+2500	
+[item group name]
+`broom`
+
+[cool time]
+10000	
+[required skill]
+91	
+[if]
+
+[attack success]
+1	
+[cooltime]
+10000	
+[/if]
+
+[then]
+
+[target]
+`enemy`
+-1	
+[duration]
+10000	
+[stat]
+`all elemental resistance`
+`+`
+-10	
+[/then]
+
+[if]
+
+[skill]
+`mage`
+95	
+[/skill]
+
+[attack success]
+1	
+[cooltime]
+10000	
+[/if]
+
+[then]
+
+[target]
+`enemy`
+-1	
+[probability]
+30	
+[duration]
+5000	
+[active status]
+`bleeding`
+77	7500	
+[/then]
+
+[if]
+
+[time]
+2000	1	0	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+5000	
+[add absolute damage buff]
+-1	`all`
+`%`
+10	
+[appendage control]
+`add condition add absolute damage`
+`string`
+3	`-1`
+`target active status`
+`bleeding`
+
+[/then]
+
+[emancipate]
+
+[input]
+10088409	36	
+[/input]
+
+[output]
+406040008	1	
+[/output]
+
+[emancipate type]
+6	
+[/emancipate]
+
+[impossible contents]
+`disjoint`
+
+[/impossible contents]
+

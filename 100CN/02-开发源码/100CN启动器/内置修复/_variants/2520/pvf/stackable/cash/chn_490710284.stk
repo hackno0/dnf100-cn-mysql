@@ -1,0 +1,68 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710284>`}	
+[explain]
+{8=`<13::chn_explain_490710284>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710284>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash.img`
+1001	
+[icon mark]
+`Item/IconMark_cn.img`
+125	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[stack limit]
+1000	
+[booster info]
+
+[cera]
+1	490700021	1000	7	
+[/cera]
+
+[cera]
+1	490700028	1000	7	
+[/cera]
+
+[cera]
+1	490700031	1000	7	
+[/cera]
+
+[cera]
+1	490700034	1000	7	
+[/cera]
+
+[/booster info]
+
+[hide booster info]
+1	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

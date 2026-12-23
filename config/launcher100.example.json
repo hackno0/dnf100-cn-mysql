@@ -1,0 +1,11 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "channelPort": 7001,
+    "gamePort": 10019
+  },
+  "client": {
+    "gameVersion": 100,
+    "executablePath": "DNF.exe"
+  }
+}

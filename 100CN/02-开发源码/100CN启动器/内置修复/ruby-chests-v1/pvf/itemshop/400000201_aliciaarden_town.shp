@@ -1,0 +1,17 @@
+#PVF_File
+
+[NPC]
+385
+[type]
+`[weapon shop]`
+
+[sell info]
+
+[item list]
+10312271	10312272	10312273	10312274	10319996
+[/item list]
+
+[/sell info]
+
+[message]
+`红玉匣  仅可领取本周已获得的宝箱，每个账号每周最多领取5个。`

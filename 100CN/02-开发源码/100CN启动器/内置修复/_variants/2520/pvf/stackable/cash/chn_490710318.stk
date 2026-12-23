@@ -1,0 +1,71 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710318>`}	
+[explain]
+{8=`<13::chn_explain_490710318>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710318>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_event.img`
+104	
+[field image]
+`Item/FieldImage.img`
+22	
+[stackable type]
+`[etc]`
+0	
+[move wav]
+`SCRAP_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[action type]
+`[fixed probability kaleido]`
+80	99	
+[/action type]
+
+[unused rarity]
+7	
+[/unused rarity]
+
+[check usable itemlevel]
+1	100	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[usable equip type]
+`[weapon]`
+`[coat]`
+`[pants]`
+`[shoulder]`
+`[waist]`
+`[shoes]`
+`[amulet]`
+`[ring]`
+`[wrist]`
+`[support]`
+`[magic stone]`
+`[earring]`
+
+[/usable equip type]
+

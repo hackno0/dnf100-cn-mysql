@@ -1,0 +1,64 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022039>`}	
+[explain]
+{8=`<13::chn_explain_490022039>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022039>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_cn.img`
+1887	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+28	
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`CLOTH_TOUCH`
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[action type]
+`[event action]`
+2557	2	5	
+[/action type]
+
+[use action packet]
+1	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+

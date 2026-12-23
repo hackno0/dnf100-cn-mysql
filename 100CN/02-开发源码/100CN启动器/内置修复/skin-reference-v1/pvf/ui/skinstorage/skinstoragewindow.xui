@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<ROOT ScriptVer="1.0">
+
+    <TOOL ToolVer="1.0.0.1" />
+
+    <POPUPWINDOW AlignOffset="VECTOR:4, 16" AnchorType="NUM:8" GrayLine="NUM:0" GuideLinkIndex="NUM:0" HAlign="STR:LEFT" IsShowCloseButton="BOOL:true" IsShowTitleBar="BOOL:true" IsSortLeftTopWindow="BOOL:false" LeftTopDrawOrder="NUM:0" Size="VECTOR:785, 562" TailPos="NUM:0" TileOffset_="VECTOR:11, 11" TileSize="VECTOR:12, 13" TileStartingFrame="NUM:97" TileType="NUM:0" TitleAccessoryType="NUM:0" TitleStrStartPos="NUM:0" TitleString="STR:皮肤仓库" UserImagePackName="STR:Interface/WindowCommon.img" VAlign="STR:TOP" />
+
+    <CONTROL>
+
+        <CNUIControlImage ID="STR:imgBg" ImagePack="STR:Interface2/SkinStorage/SkinStorage.img" Pos="VECTOR:-5, 4" Size="VECTOR:777, 542" imageAutoResize="BOOL:false" imageIndex="NUM:0">
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/SkinStorage/Animation/TopLightEffect_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:aniTopLightEffect" Pos="VECTOR:33, 0" Size="VECTOR:325, 354" />
+
+            <IControl ID="STR:ctrlPreview" Size="VECTOR:777, 542">
+
+                <IControl ID="STR:ctrlPvpFrame" Pos="VECTOR:173, 7" Size="VECTOR:150, 29" />
+
+                <IControl ID="STR:ctrlCharacter" Pos="VECTOR:205, 340" Size="VECTOR:10, 10" />
+
+                <CNUIControlAnimationForRDAR AnimationPath="STR:UI/SkinStorage/Animation/Pre_Monster_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:aniMonster" Pos="VECTOR:277, 228" Size="VECTOR:110, 35" />
+
+                <IControl ID="STR:ctrlEmoticon" Pos="VECTOR:295, 395" Size="VECTOR:105, 112">
+
+                    <CNUIControlImage ID="STR:imgEmptyEmoticon" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:105, 112" imageAutoResize="BOOL:false" imageIndex="NUM:1" />
+
+                    <CNUIControlImage ID="STR:imgEmoticon" ImagePack="STR:Interface2/InstantEmoticon/Emoticon/Reva.img" ImageXScale="NUM:0.500" ImageYScale="NUM:0.500" Pos="VECTOR:15, 15" Size="VECTOR:75, 75" imageAutoResize="BOOL:false" imageIndex="NUM:0" />
+
+                    <IControl ID="STR:Key" Pos="VECTOR:0, 41" Size="VECTOR:105, 106" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlPartyFrame" Pos="VECTOR:11, 13" Size="VECTOR:131, 29" />
+
+                <IControl ID="STR:ctrlDamageFont" Pos="VECTOR:200, 120" Size="VECTOR:10, 10" />
+
+                <IControl ID="STR:ctrlWeaponSkin" Pos="VECTOR:161, 198" Size="VECTOR:90, 150" />
+
+                <IControl ID="STR:ctrlCutScene" Pos="VECTOR:1, 304" Size="VECTOR:290, 237" />
+
+                <IControl ID="STR:ctrlEmoticonBtn" Pos="VECTOR:295, 395" Size="VECTOR:105, 112">
+
+                    <IControl ID="STR:ctrlTooltipPos" IsVisible="BOOL:false" Pos="VECTOR:-170, 27" Size="VECTOR:170, 42" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlPartyFrameBtn" Pos="VECTOR:11, 13" Size="VECTOR:131, 29">
+
+                    <IControl ID="STR:ctrlTooltipPos" IsVisible="BOOL:false" Pos="VECTOR:50, 10" Size="VECTOR:170, 42" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlDamageFontBtn" Pos="VECTOR:16, 45" Size="VECTOR:378, 148">
+
+                    <IControl ID="STR:ctrlTooltipPos" IsVisible="BOOL:false" Pos="VECTOR:84, -47" Size="VECTOR:170, 42" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlCutSceneBtn" Pos="VECTOR:1, 304" Size="VECTOR:290, 237">
+
+                    <IControl ID="STR:ctrlTooltipPos" IsVisible="BOOL:false" Pos="VECTOR:2, -44" Size="VECTOR:170, 42" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlWeaponSkinBtn" Pos="VECTOR:161, 198" Size="VECTOR:90, 106">
+
+                    <IControl ID="STR:ctrlTooltipPos" Pos="VECTOR:-10, -47" Size="VECTOR:170, 42" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlPvpFrameBtn" Pos="VECTOR:173, 7" Size="VECTOR:150, 29">
+
+                    <IControl ID="STR:ctrlTooltipPos" IsEnable="BOOL:false" IsVisible="BOOL:false" Pos="VECTOR:46, 11" Size="VECTOR:170, 42" />
+
+                </IControl>
+
+            </IControl>
+
+            <IControl ID="STR:ctrlSetEmoticon" Pos="VECTOR:51, 9" Size="VECTOR:0, 0">
+
+                <IControl ID="STR:ctrlEquipEmoticon00" Pos="VECTOR:100, 0" Size="VECTOR:105, 112">
+
+                    <CNUIControlImage ID="STR:imgGlow" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:105, 112" imageAutoResize="BOOL:false" imageIndex="NUM:2" />
+
+                    <CNUIControlImage ID="STR:imgBg" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:105, 112" imageAutoResize="BOOL:false" imageIndex="NUM:1" />
+
+                    <CNUIControlImage ID="STR:imgEmoticon" ImagePack="STR:Interface2/InstantEmoticon/Emoticon/Reva.img" ImageXScale="NUM:0.500" ImageYScale="NUM:0.500" Pos="VECTOR:15, 15" Size="VECTOR:75, 75" imageAutoResize="BOOL:false" imageIndex="NUM:0" />
+
+                    <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:11" DownImg="NUM:11" ID="STR:btnClose" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" OverImg="NUM:10" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:76, 13" Size="VECTOR:16, 16" UpImg="NUM:9" patternImgPack="STR:Interface/windowcommon.img" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlEquipEmoticon01" Pos="VECTOR:211, 94" Size="VECTOR:112, 105">
+
+                    <CNUIControlImage ID="STR:imgGlow" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:112, 105" imageAutoResize="BOOL:false" imageIndex="NUM:4" />
+
+                    <CNUIControlImage ID="STR:imgBg" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:112, 105" imageAutoResize="BOOL:false" imageIndex="NUM:3" />
+
+                    <CNUIControlImage ID="STR:imgEmoticon" ImagePack="STR:Interface2/InstantEmoticon/Emoticon/Reva.img" ImageXScale="NUM:0.500" ImageYScale="NUM:0.500" Pos="VECTOR:23, 16" Size="VECTOR:75, 75" imageAutoResize="BOOL:false" imageIndex="NUM:1" />
+
+                    <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:11" DownImg="NUM:11" ID="STR:btnClose" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" OverImg="NUM:10" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:84, 14" Size="VECTOR:16, 16" UpImg="NUM:9" patternImgPack="STR:Interface/windowcommon.img" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlEquipEmoticon02" Pos="VECTOR:100, 184" Size="VECTOR:105, 112">
+
+                    <CNUIControlImage ID="STR:imgGlow" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:105, 112" imageAutoResize="BOOL:false" imageIndex="NUM:6" />
+
+                    <CNUIControlImage ID="STR:imgBg" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:105, 112" imageAutoResize="BOOL:false" imageIndex="NUM:5" />
+
+                    <CNUIControlImage ID="STR:imgEmoticon" ImagePack="STR:Interface2/InstantEmoticon/Emoticon/Reva.img" ImageXScale="NUM:0.500" ImageYScale="NUM:0.500" Pos="VECTOR:15, 21" Size="VECTOR:75, 75" imageAutoResize="BOOL:false" imageIndex="NUM:2" />
+
+                    <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:11" DownImg="NUM:11" ID="STR:btnClose" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" OverImg="NUM:10" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:76, 19" Size="VECTOR:16, 16" UpImg="NUM:9" patternImgPack="STR:Interface/windowcommon.img" />
+
+                </IControl>
+
+                <IControl ID="STR:ctrlEquipEmoticon03" Pos="VECTOR:-20, 94" Size="VECTOR:112, 105">
+
+                    <CNUIControlImage ID="STR:imgGlow" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:112, 105" imageAutoResize="BOOL:false" imageIndex="NUM:8" />
+
+                    <CNUIControlImage ID="STR:imgBg" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Size="VECTOR:112, 105" imageAutoResize="BOOL:false" imageIndex="NUM:7" />
+
+                    <CNUIControlImage ID="STR:imgEmoticon" ImagePack="STR:Interface2/InstantEmoticon/Emoticon/Reva.img" ImageXScale="NUM:0.500" ImageYScale="NUM:0.500" Pos="VECTOR:16, 16" Size="VECTOR:75, 75" imageAutoResize="BOOL:false" imageIndex="NUM:2" />
+
+                    <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:11" DownImg="NUM:11" ID="STR:btnClose" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" OverImg="NUM:10" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:77, 14" Size="VECTOR:16, 16" UpImg="NUM:9" patternImgPack="STR:Interface/windowcommon.img" />
+
+                </IControl>
+
+                <CNUIControlImage ID="STR:imgKeyArrow" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Pos="VECTOR:88, 108" Size="VECTOR:88, 78" imageAutoResize="BOOL:false" imageIndex="NUM:13" />
+
+                <CNUIControlImage ID="STR:imgKeyLarge" ImagePack="STR:Interface2/SkinStorage/Preview/Preview.img" Pos="VECTOR:116, 134" Size="VECTOR:72, 28" imageAutoResize="BOOL:false" imageIndex="NUM:15" />
+
+            </IControl>
+
+        </CNUIControlImage>
+
+        <IControl ID="STR:CtrlContent" Pos="VECTOR:392, 13" Size="VECTOR:380, 532">
+
+            <CNUIControlImage ImagePack="STR:Interface2/SkinStorage/SkinStorage.img" Size="VECTOR:380, 532" imageAutoResize="BOOL:false" imageIndex="NUM:5" />
+
+            <IControl ID="STR:ctrlTab00" Pos="VECTOR:12, 0" Size="VECTOR:60, 70">
+
+                <UIContainer ID="STR:xuiTab" ModifiyValue="NUM:-1" Pos="VECTOR:0, 71" Size="VECTOR:356, 449" UIPath="STR:UI/SkinStorage/Tab/TabSummary.xui" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:2" DownImg="NUM:2" ID="STR:btnTab" ImagePack="STR:Interface2/SkinStorage/Tab/Tab_Summary.img" OverImg="NUM:1" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Size="VECTOR:72, 71" UpImg="NUM:0" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:aniNewTab" ImagePack="STR:Interface/windowcommon.img" IsVisible="BOOL:false" Pos="VECTOR:51, 8" Size="VECTOR:9, 9" imageAutoResize="BOOL:false" imageIndex="NUM:477" />
+
+            </IControl>
+
+            <IControl ID="STR:ctrlTab01" Pos="VECTOR:71, 1" Size="VECTOR:60, 71">
+
+                <UIContainer ID="STR:xuiTab" ModifiyValue="NUM:-1" Pos="VECTOR:-59, 71" Size="VECTOR:356, 449" UIPath="STR:UI/SkinStorage/Tab/TabPartyFrame.xui" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:2" DownImg="NUM:2" ID="STR:btnTab" ImagePack="STR:Interface2/SkinStorage/Tab/Tab_PartyFrame.img" OverImg="NUM:1" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Size="VECTOR:72, 71" UpImg="NUM:0" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:aniNewTab" ImagePack="STR:Interface/windowcommon.img" IsVisible="BOOL:false" Pos="VECTOR:48, 8" Size="VECTOR:9, 9" imageAutoResize="BOOL:false" imageIndex="NUM:477" />
+
+            </IControl>
+
+            <IControl ID="STR:ctrlTab02" Pos="VECTOR:130, 0" Size="VECTOR:60, 71">
+
+                <UIContainer ID="STR:xuiTab" ModifiyValue="NUM:-1" Pos="VECTOR:-118, 71" Size="VECTOR:356, 449" UIPath="STR:UI/SkinStorage/Tab/TabDamageFont.xui" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:2" DownImg="NUM:2" ID="STR:btnTab" ImagePack="STR:Interface2/SkinStorage/Tab/Tab_DamageFonts.img" OverImg="NUM:1" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Size="VECTOR:72, 71" UpImg="NUM:0" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:aniNewTab" ImagePack="STR:Interface/windowcommon.img" IsVisible="BOOL:false" Pos="VECTOR:48, 8" Size="VECTOR:9, 9" imageAutoResize="BOOL:false" imageIndex="NUM:477" />
+
+            </IControl>
+
+            <IControl ID="STR:ctrlTab03" Pos="VECTOR:190, 0" Size="VECTOR:60, 71">
+
+                <UIContainer ID="STR:xuiTab" ModifiyValue="NUM:-1" Pos="VECTOR:-178, 71" Size="VECTOR:356, 449" UIPath="STR:UI/SkinStorage/Tab/TabSkillCutscene.xui" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:2" DownImg="NUM:2" ID="STR:btnTab" ImagePack="STR:Interface2/SkinStorage/Tab/Tab_CutScene.img" OverImg="NUM:1" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:1, 0" Size="VECTOR:72, 71" UpImg="NUM:0" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:aniNewTab" ImagePack="STR:Interface/windowcommon.img" IsVisible="BOOL:false" Pos="VECTOR:48, 8" Size="VECTOR:9, 9" imageAutoResize="BOOL:false" imageIndex="NUM:477" />
+
+            </IControl>
+
+            <IControl ID="STR:ctrlTab04" Pos="VECTOR:249, 0" Size="VECTOR:60, 71">
+
+                <UIContainer ID="STR:xuiTab" ModifiyValue="NUM:-1" Pos="VECTOR:-237, 71" Size="VECTOR:356, 449" UIPath="STR:UI/SkinStorage/Tab/TabInstantEmoticon.xui" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:2" DownImg="NUM:2" ID="STR:btnTab" ImagePack="STR:Interface2/SkinStorage/Tab/Tab_InstantEmoticon.img" OverImg="NUM:1" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Size="VECTOR:72, 71" UpImg="NUM:0" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:aniNewTab" ImagePack="STR:Interface/windowcommon.img" IsVisible="BOOL:false" Pos="VECTOR:48, 8" Size="VECTOR:9, 9" imageAutoResize="BOOL:false" imageIndex="NUM:477" />
+
+            </IControl>
+
+            <IControl ID="STR:ctrlTab05" Pos="VECTOR:308, 0" Size="VECTOR:60, 71">
+
+                <UIContainer ID="STR:xuiTab" ModifiyValue="NUM:-1" Pos="VECTOR:-296, 71" Size="VECTOR:356, 449" UIPath="STR:UI/SkinStorage/Tab/TabWeaponSkin.xui" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:2" DownImg="NUM:2" ID="STR:btnTab" ImagePack="STR:Interface2/SkinStorage/Tab/Tab_WeaponLook.img" OverImg="NUM:1" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Size="VECTOR:60, 71" UpImg="NUM:0" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:aniNewTab" ImagePack="STR:Interface/windowcommon.img" IsVisible="BOOL:false" Pos="VECTOR:48, 8" Size="VECTOR:9, 9" imageAutoResize="BOOL:false" imageIndex="NUM:477" />
+
+            </IControl>
+
+        </IControl>
+
+        <IControl ID="STR:CtrlTooltip" IsVisible="BOOL:false" Pos="VECTOR:790, 4" Size="VECTOR:170, 42">
+
+            <CNBoardImage BoardDrawType="STR:SCALE" BottomImgIndex="NUM:394" CenterImgIndex="NUM:391" HeightUnit="NUM:30" ID="STR:board" ImagePack="STR:Interface/windowcommon.img" LeftBottomImgIndex="NUM:393" LeftImgIndex="NUM:390" LeftTopImgIndex="NUM:387" Pos="VECTOR:5, 5" RightBottomIndex="NUM:395" RightImgIndex="NUM:392" RightTopImgIndex="NUM:389" Size="VECTOR:160, 34" TopImgIndex="NUM:388" WidthUnit="NUM:30">
+
+                <CNUIControlText ID="STR:txtName" Pos="VECTOR:6, 5" Size="VECTOR:150, 11" TextColor="COLOR:198, 159, 78" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:true" isSortToEachLine="BOOL:true" lineGap="NUM:0" lineNum="NUM:2" sortType="NUM:0" string="STR:SKIN NAME" stringLenth="NUM:150" />
+
+                <CNUIControlText ID="STR:txtExplain" Pos="VECTOR:6, 18" Size="VECTOR:150, 11" TextColor="COLOR:164, 116, 1" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:true" isSortToEachLine="BOOL:true" lineGap="NUM:0" lineNum="NUM:2" sortType="NUM:0" string="STR:SKIN EXPLAIN" stringLenth="NUM:150" />
+
+            </CNBoardImage>
+
+        </IControl>
+
+        <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:239" DownImg="NUM:240" ID="STR:btnHelp" ImagePack="STR:Interface/windowcommon.img" OverImg="NUM:240" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:752, 7" Size="VECTOR:16, 16" UpImg="NUM:239" patternImgPack="STR:Interface/windowcommon.img" />
+
+        <CNBoardImage BoardDrawType="STR:SCALE" BottomImgIndex="NUM:394" CenterImgIndex="NUM:391" HeightUnit="NUM:30" ID="STR:tooltipHelp" ImagePack="STR:Interface/windowcommon.img" IsEnable="BOOL:false" IsVisible="BOOL:false" LeftBottomImgIndex="NUM:393" LeftImgIndex="NUM:390" LeftTopImgIndex="NUM:387" Pos="VECTOR:499, 5" RightBottomIndex="NUM:395" RightImgIndex="NUM:392" RightTopImgIndex="NUM:389" Size="VECTOR:250, 70" TopImgIndex="NUM:388" WidthUnit="NUM:30">
+
+            <CNUIControlText ID="STR:textHelp1" Pos="VECTOR:10, 9" Size="VECTOR:230, 11" TextColor="COLOR:198, 159, 78" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:true" isSortToEachLine="BOOL:true" lineGap="NUM:0" lineNum="NUM:2" sortType="NUM:0" string="STR:[表情] : 账号内所有角色均可使用。" stringLenth="NUM:230" />
+
+            <CNUIControlText ID="STR:textHelp2" Pos="VECTOR:10, 39" Size="VECTOR:230, 11" TextColor="COLOR:198, 159, 78" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:true" isSortToEachLine="BOOL:true" lineGap="NUM:0" lineNum="NUM:2" sortType="NUM:0" string="STR:[武器外观] : 只显示当前角色可以使用的外观。" stringLenth="NUM:230" />
+
+        </CNBoardImage>
+
+    </CONTROL>
+
+</ROOT>
+

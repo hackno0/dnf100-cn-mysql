@@ -1,0 +1,54 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026030>`}	
+[explain]
+{8=`<13::chn_explain_490026030>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026030>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_event.img`
+212	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/field_material.img`
+143	
+[stackable type]
+`[legacy]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[action type]
+`[rune random box]`
+0	5	
+[/action type]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+

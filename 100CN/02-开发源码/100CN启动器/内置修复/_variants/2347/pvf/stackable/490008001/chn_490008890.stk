@@ -1,0 +1,65 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490008890>`}	
+[explain]
+{8=`<13::chn_explain_490008890>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490008890>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+60000	
+[icon]
+`Item/stackable/consumption.img`
+5	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`FOOD_TOUCH`
+
+[expiration date]
+`2018-08-02 06:00:00`
+
+[stack limit]
+1000	
+[stat change]
+`+`
+50	`move speed`
+`+`
+50	`attack speed`
+`+`
+50	`cast speed`
+
+[/stat change]
+
+[stat change duration]
+60000	`myself`
+
+[item category]
+`event`
+
+[/item category]
+
+[impossible contents]
+`ban redeemitem`
+`gift`
+
+[/impossible contents]
+

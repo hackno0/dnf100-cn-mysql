@@ -1,0 +1,144 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025859>`}	
+[explain]
+{8=`<13::chn_explain_490025859>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025859>`}	
+[grade]
+1	
+[rarity]
+7	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/eventlist_cn.img`
+327	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[additional effect ani]
+`equipment/character/Effect/100Lv_mythology.ani`
+
+[set disjoint instance type]
+
+[set epic exchange instance type]
+
+[booster category num]
+2	3	5	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[equipment]
+100050897	1	100050898	1	100050899	1	100050900	1	100050901	1	100050902	1	100050903	1	100050904	1	100050905	1	100050906	1	100050907	1	100050908	1	100050909	1	100050910	1	100050911	1	100050912	1	100050913	1	100050914	1	100050915	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	1	
+[equipment]
+100060770	1	100060771	1	100060772	1	100060773	1	100060774	1	100060775	1	100060776	1	100060777	1	100060778	1	100060779	1	100060780	1	100060781	1	100060782	1	100060783	1	100060784	1	100060785	1	100060786	1	100060787	1	100060788	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	2	
+[equipment]
+100070711	1	100070712	1	100070713	1	100070714	1	100070715	1	100070716	1	100070717	1	100070718	1	100070719	1	100070720	1	100070721	1	100070722	1	100070723	1	100070724	1	100070725	1	100070726	1	100070727	1	100070728	1	100070729	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	3	
+[equipment]
+100080734	1	100080735	1	100080736	1	100080737	1	100080738	1	100080739	1	100080740	1	100080741	1	100080742	1	100080743	1	100080744	1	100080745	1	100080746	1	100080747	1	100080748	1	100080749	1	100080750	1	100080751	1	100080752	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	4	
+[equipment]
+100090536	1	100090537	1	100090538	1	100090539	1	100090540	1	100090541	1	100090542	1	100090543	1	100090544	1	100090545	1	100090546	1	100090547	1	100090548	1	100090549	1	100090550	1	100090551	1	100090552	1	100090553	1	100090554	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[equipment]
+100312842	1	100312843	1	100312844	1	100312845	1	100312846	1	100312847	1	100312848	1	100312849	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	1	
+[/booster select category]
+
+[booster select category]
+1	2	
+[/booster select category]
+
+[booster select category]
+1	3	
+[/booster select category]
+
+[booster select category]
+1	4	
+[/booster select category]
+
+[booster select category]
+2	0	
+[equipment]
+100390337	1	100390338	1	100390339	1	100390340	1	100390341	1	100390342	1	100390343	1	100390336	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	1	
+[/booster select category]
+
+[booster select category]
+2	2	
+[/booster select category]
+
+[booster select category]
+2	3	
+[/booster select category]
+
+[booster select category]
+2	4	
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_7>`}	{8=`<13::booster_category_61>`}	{8=`<13::booster_category_armlet>`}	{8=`<13::booster_category_89>`}	{8=`<13::booster_category_defaulttext_17>`}	{8=`<13::booster_category_22>`}	{8=`<13::booster_category_23>`}	{8=`<13::booster_category_24>`}	{8=`<13::booster_category_25>`}	{8=`<13::booster_category_26>`}	{8=`<13::booster_category_armlet>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_89>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	
+[/booster category name]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	

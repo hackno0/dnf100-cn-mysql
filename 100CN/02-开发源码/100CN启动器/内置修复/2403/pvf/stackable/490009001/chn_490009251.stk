@@ -1,0 +1,34 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490009251>`}	
+[explain]
+{8=`<13::chn_explain_490009251>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490009251>`}	
+[grade]
+1	
+[rarity]
+1	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/material_cn.img`
+299	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`FOOD_TOUCH`
+

@@ -1,0 +1,3223 @@
+{
+  "Certificate": 490705043,
+  "Package": 490705044,
+  "WeeklyClaimLimit": 3,
+  "GoldenRatio": 2,
+  "Missions": [
+    {
+      "Id": 1,
+      "Required": 2,
+      "Exp": 200,
+      "Type": 0,
+      "Name": "<20::chn_battle_pass_misson_0>",
+      "Param": -1
+    },
+    {
+      "Id": 2,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 11,
+      "Name": "<20::chn_battle_pass_misson_11>",
+      "Param": -1
+    },
+    {
+      "Id": 3,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 60,
+      "Name": "<20::chn_battle_pass_misson_adventure>",
+      "Param": -1
+    },
+    {
+      "Id": 4,
+      "Required": 20,
+      "Exp": 200,
+      "Type": 1,
+      "Name": "<20::chn_battle_pass_misson_1>",
+      "Param": -1
+    },
+    {
+      "Id": 5,
+      "Required": 2,
+      "Exp": 200,
+      "Type": 5,
+      "Name": "<20::chn_battle_pass_misson_5>",
+      "Param": -1
+    },
+    {
+      "Id": 6,
+      "Required": 2,
+      "Exp": 200,
+      "Type": 6,
+      "Name": "<20::chn_battle_pass_misson_6>",
+      "Param": -1
+    },
+    {
+      "Id": 7,
+      "Required": 30,
+      "Exp": 200,
+      "Type": 3,
+      "Name": "<20::chn_battle_pass_misson_3>",
+      "Param": -1
+    },
+    {
+      "Id": 8,
+      "Required": 3,
+      "Exp": 200,
+      "Type": 17,
+      "Name": "<20::chn_battle_pass_misson_17>",
+      "Param": -1
+    },
+    {
+      "Id": 9,
+      "Required": 5,
+      "Exp": 200,
+      "Type": 2,
+      "Name": "<20::chn_battle_pass_misson_2>",
+      "Param": -1
+    },
+    {
+      "Id": 10,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 13,
+      "Name": "<20::chn_battle_pass_misson_13>",
+      "Param": -1
+    },
+    {
+      "Id": 11,
+      "Required": 5,
+      "Exp": 200,
+      "Type": 15,
+      "Name": "<20::chn_battle_pass_misson_15>",
+      "Param": 3037
+    },
+    {
+      "Id": 12,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 18,
+      "Name": "<20::chn_battle_pass_misson_18>",
+      "Param": -1
+    },
+    {
+      "Id": 13,
+      "Required": 3,
+      "Exp": 200,
+      "Type": 8,
+      "Name": "<20::chn_battle_pass_misson_8_95>",
+      "Param": 95
+    },
+    {
+      "Id": 14,
+      "Required": 150,
+      "Exp": 200,
+      "Type": 9,
+      "Name": "<20::chn_battle_pass_misson_9>",
+      "Param": -1
+    },
+    {
+      "Id": 15,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 52,
+      "Name": "<20::chn_battle_pass_misson_53>",
+      "Param": -1
+    },
+    {
+      "Id": 16,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 59,
+      "Name": "<20::chn_battle_pass_misson_60>",
+      "Param": -1
+    },
+    {
+      "Id": 17,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 16,
+      "Name": "<20::chn_battle_pass_misson_16>",
+      "Param": -1
+    },
+    {
+      "Id": 18,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 22,
+      "Name": "<20::chn_battle_pass_misson_22>",
+      "Param": 1
+    },
+    {
+      "Id": 19,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 10,
+      "Name": "<20::chn_battle_pass_misson_10>",
+      "Param": 8
+    },
+    {
+      "Id": 20,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 19,
+      "Name": "<20::chn_battle_pass_misson_19>",
+      "Param": -1
+    },
+    {
+      "Id": 21,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 38,
+      "Name": "<20::chn_battle_pass_misson_38>",
+      "Param": -1
+    },
+    {
+      "Id": 22,
+      "Required": 1,
+      "Exp": 200,
+      "Type": 46,
+      "Name": "<20::chn_battle_pass_misson_46>",
+      "Param": -1
+    },
+    {
+      "Id": 23,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 30,
+      "Name": "<20::chn_battle_pass_misson_30>",
+      "Param": -1
+    },
+    {
+      "Id": 24,
+      "Required": 300,
+      "Exp": 4500,
+      "Type": 43,
+      "Name": "<20::chn_battle_pass_misson_43>",
+      "Param": -1
+    },
+    {
+      "Id": 25,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 68,
+      "Name": "<20::chn_battle_pass_misson_weeklymission_new>",
+      "Param": -1
+    },
+    {
+      "Id": 26,
+      "Required": 2,
+      "Exp": 4500,
+      "Type": 65,
+      "Name": "<20::chn_battle_pass_misson_aeterna_boss>",
+      "Param": -1
+    },
+    {
+      "Id": 27,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 56,
+      "Name": "<20::chn_battle_pass_misson_56>",
+      "Param": -1
+    },
+    {
+      "Id": 28,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 63,
+      "Name": "<20::chn_battle_pass_misson_mountain>",
+      "Param": -1
+    },
+    {
+      "Id": 29,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 59,
+      "Name": "<20::chn_battle_pass_misson_60>",
+      "Param": -1
+    },
+    {
+      "Id": 30,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_8_96>",
+      "Param": 96
+    },
+    {
+      "Id": 31,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 46,
+      "Name": "<20::chn_battle_pass_misson_46>",
+      "Param": -1
+    },
+    {
+      "Id": 32,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 6,
+      "Name": "<20::chn_battle_pass_misson_6>",
+      "Param": -1
+    },
+    {
+      "Id": 33,
+      "Required": 10,
+      "Exp": 4500,
+      "Type": 8,
+      "Name": "<20::chn_battle_pass_misson_8_95>",
+      "Param": 95
+    },
+    {
+      "Id": 34,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 51,
+      "Name": "<20::chn_battle_pass_misson_55>",
+      "Param": 400000096
+    },
+    {
+      "Id": 35,
+      "Required": 15,
+      "Exp": 4500,
+      "Type": 52,
+      "Name": "<20::chn_battle_pass_misson_53>",
+      "Param": -1
+    },
+    {
+      "Id": 36,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 18,
+      "Name": "<20::chn_battle_pass_misson_18>",
+      "Param": -1
+    },
+    {
+      "Id": 37,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 62,
+      "Name": "<20::chn_battle_pass_misson_aeterna_product>",
+      "Param": -1
+    },
+    {
+      "Id": 38,
+      "Required": 9,
+      "Exp": 4500,
+      "Type": 17,
+      "Name": "<20::chn_battle_pass_misson_17>",
+      "Param": -1
+    },
+    {
+      "Id": 39,
+      "Required": 5,
+      "Exp": 4500,
+      "Type": 15,
+      "Name": "<20::chn_battle_pass_misson_15>",
+      "Param": 3037
+    },
+    {
+      "Id": 40,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 19,
+      "Name": "<20::chn_battle_pass_misson_19>",
+      "Param": -1
+    },
+    {
+      "Id": 41,
+      "Required": 2,
+      "Exp": 4500,
+      "Type": 27,
+      "Name": "<20::chn_battle_pass_misson_27>",
+      "Param": -1
+    },
+    {
+      "Id": 75,
+      "Required": 1,
+      "Exp": 4500,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_Purgatory_Reward>",
+      "Param": 109
+    },
+    {
+      "Id": 78,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 8,
+      "Name": "<20::chn_battle_pass_misson_8_93>",
+      "Param": 93
+    },
+    {
+      "Id": 85,
+      "Required": 3,
+      "Exp": 4500,
+      "Type": 69,
+      "Name": "<20::chn_battle_pass_misson_s8_01>",
+      "Param": -1
+    },
+    {
+      "Id": 42,
+      "Required": 1,
+      "Exp": 1000,
+      "Type": 61,
+      "Name": "<20::chn_battle_pass_aeterna_level_50>",
+      "Param": 50
+    },
+    {
+      "Id": 43,
+      "Required": 1,
+      "Exp": 2000,
+      "Type": 61,
+      "Name": "<20::chn_battle_pass_aeterna_level_60>",
+      "Param": 60
+    },
+    {
+      "Id": 44,
+      "Required": 10,
+      "Exp": 1000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_aeterna_bonus>",
+      "Param": 118
+    },
+    {
+      "Id": 45,
+      "Required": 30,
+      "Exp": 3000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_aeterna_bonus>",
+      "Param": 118
+    },
+    {
+      "Id": 46,
+      "Required": 50,
+      "Exp": 4000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_aeterna_bonus>",
+      "Param": 118
+    },
+    {
+      "Id": 47,
+      "Required": 3,
+      "Exp": 2000,
+      "Type": 63,
+      "Name": "<20::chn_battle_pass_misson_mountain>",
+      "Param": -1
+    },
+    {
+      "Id": 48,
+      "Required": 12,
+      "Exp": 6000,
+      "Type": 63,
+      "Name": "<20::chn_battle_pass_misson_mountain>",
+      "Param": -1
+    },
+    {
+      "Id": 49,
+      "Required": 3,
+      "Exp": 4000,
+      "Type": 66,
+      "Name": "<20::chn_battle_pass_misson_siroco_challenge>",
+      "Param": 0
+    },
+    {
+      "Id": 50,
+      "Required": 15,
+      "Exp": 6000,
+      "Type": 66,
+      "Name": "<20::chn_battle_pass_misson_siroco_challenge>",
+      "Param": 0
+    },
+    {
+      "Id": 51,
+      "Required": 30,
+      "Exp": 2000,
+      "Type": 59,
+      "Name": "<20::chn_battle_pass_misson_60>",
+      "Param": -1
+    },
+    {
+      "Id": 52,
+      "Required": 60,
+      "Exp": 4000,
+      "Type": 59,
+      "Name": "<20::chn_battle_pass_misson_60>",
+      "Param": -1
+    },
+    {
+      "Id": 53,
+      "Required": 15,
+      "Exp": 1000,
+      "Type": 38,
+      "Name": "<20::chn_battle_pass_misson_38>",
+      "Param": -1
+    },
+    {
+      "Id": 54,
+      "Required": 30,
+      "Exp": 2000,
+      "Type": 38,
+      "Name": "<20::chn_battle_pass_misson_38>",
+      "Param": -1
+    },
+    {
+      "Id": 55,
+      "Required": 15,
+      "Exp": 1000,
+      "Type": 16,
+      "Name": "<20::chn_battle_pass_misson_16>",
+      "Param": -1
+    },
+    {
+      "Id": 56,
+      "Required": 30,
+      "Exp": 2000,
+      "Type": 16,
+      "Name": "<20::chn_battle_pass_misson_16>",
+      "Param": -1
+    },
+    {
+      "Id": 57,
+      "Required": 200,
+      "Exp": 1000,
+      "Type": 8,
+      "Name": "<20::chn_battle_pass_misson_8_95>",
+      "Param": 95
+    },
+    {
+      "Id": 58,
+      "Required": 400,
+      "Exp": 2000,
+      "Type": 8,
+      "Name": "<20::chn_battle_pass_misson_8_95>",
+      "Param": 95
+    },
+    {
+      "Id": 59,
+      "Required": 7,
+      "Exp": 2000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_8_96>",
+      "Param": 96
+    },
+    {
+      "Id": 60,
+      "Required": 15,
+      "Exp": 4000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_8_96>",
+      "Param": 96
+    },
+    {
+      "Id": 61,
+      "Required": 8,
+      "Exp": 2000,
+      "Type": 41,
+      "Name": "<20::chn_battle_pass_misson_41>",
+      "Param": -1
+    },
+    {
+      "Id": 62,
+      "Required": 8,
+      "Exp": 2000,
+      "Type": 42,
+      "Name": "<20::chn_battle_pass_misson_42>",
+      "Param": -1
+    },
+    {
+      "Id": 63,
+      "Required": 2,
+      "Exp": 800,
+      "Type": 20,
+      "Name": "<20::chn_battle_pass_misson_20_3>",
+      "Param": 2
+    },
+    {
+      "Id": 64,
+      "Required": 5,
+      "Exp": 2000,
+      "Type": 20,
+      "Name": "<20::chn_battle_pass_misson_20_3>",
+      "Param": 2
+    },
+    {
+      "Id": 65,
+      "Required": 5,
+      "Exp": 1000,
+      "Type": 49,
+      "Name": "<20::chn_battle_pass_misson_49>",
+      "Param": -1
+    },
+    {
+      "Id": 66,
+      "Required": 10,
+      "Exp": 1000,
+      "Type": 49,
+      "Name": "<20::chn_battle_pass_misson_49>",
+      "Param": -1
+    },
+    {
+      "Id": 67,
+      "Required": 80,
+      "Exp": 2000,
+      "Type": 52,
+      "Name": "<20::chn_battle_pass_misson_53>",
+      "Param": -1
+    },
+    {
+      "Id": 68,
+      "Required": 150,
+      "Exp": 4000,
+      "Type": 52,
+      "Name": "<20::chn_battle_pass_misson_53>",
+      "Param": -1
+    },
+    {
+      "Id": 69,
+      "Required": 10,
+      "Exp": 4000,
+      "Type": 51,
+      "Name": "<20::chn_battle_pass_misson_55>",
+      "Param": 400000096
+    },
+    {
+      "Id": 70,
+      "Required": 25,
+      "Exp": 6000,
+      "Type": 51,
+      "Name": "<20::chn_battle_pass_misson_55>",
+      "Param": 400000096
+    },
+    {
+      "Id": 71,
+      "Required": 200,
+      "Exp": 4000,
+      "Type": 36,
+      "Name": "<20::chn_battle_pass_misson_36_0>",
+      "Param": 0
+    },
+    {
+      "Id": 72,
+      "Required": 350,
+      "Exp": 6000,
+      "Type": 36,
+      "Name": "<20::chn_battle_pass_misson_36_0>",
+      "Param": 0
+    },
+    {
+      "Id": 73,
+      "Required": 9,
+      "Exp": 4000,
+      "Type": 36,
+      "Name": "<20::chn_battle_pass_misson_36_1>",
+      "Param": 1
+    },
+    {
+      "Id": 74,
+      "Required": 24,
+      "Exp": 6000,
+      "Type": 36,
+      "Name": "<20::chn_battle_pass_misson_36_1>",
+      "Param": 1
+    },
+    {
+      "Id": 76,
+      "Required": 1,
+      "Exp": 2000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_Purgatory_Reward>",
+      "Param": 109
+    },
+    {
+      "Id": 77,
+      "Required": 5,
+      "Exp": 6000,
+      "Type": 57,
+      "Name": "<20::chn_battle_pass_misson_Purgatory_Reward>",
+      "Param": 109
+    },
+    {
+      "Id": 79,
+      "Required": 2,
+      "Exp": 1000,
+      "Type": 67,
+      "Name": "<20::chn_battle_pass_misson_ozma_raid>",
+      "Param": 0
+    },
+    {
+      "Id": 80,
+      "Required": 10,
+      "Exp": 4000,
+      "Type": 67,
+      "Name": "<20::chn_battle_pass_misson_ozma_raid>",
+      "Param": 0
+    },
+    {
+      "Id": 81,
+      "Required": 5,
+      "Exp": 2000,
+      "Type": 68,
+      "Name": "<20::chn_battle_pass_misson_weeklymission_new>",
+      "Param": -1
+    },
+    {
+      "Id": 82,
+      "Required": 10,
+      "Exp": 6000,
+      "Type": 68,
+      "Name": "<20::chn_battle_pass_misson_weeklymission_new>",
+      "Param": -1
+    },
+    {
+      "Id": 83,
+      "Required": 3000,
+      "Exp": 1000,
+      "Type": 43,
+      "Name": "<20::chn_battle_pass_misson_43>",
+      "Param": -1
+    },
+    {
+      "Id": 84,
+      "Required": 12000,
+      "Exp": 3000,
+      "Type": 43,
+      "Name": "<20::chn_battle_pass_misson_43>",
+      "Param": -1
+    },
+    {
+      "Id": 86,
+      "Required": 20,
+      "Exp": 3000,
+      "Type": 69,
+      "Name": "<20::chn_battle_pass_misson_s8_01>",
+      "Param": -1
+    },
+    {
+      "Id": 87,
+      "Required": 50,
+      "Exp": 6000,
+      "Type": 69,
+      "Name": "<20::chn_battle_pass_misson_s8_01>",
+      "Param": -1
+    },
+    {
+      "Id": 88,
+      "Required": 100,
+      "Exp": 2000,
+      "Type": 36,
+      "Name": "<20::chn_battle_pass_misson_36_0>",
+      "Param": 0
+    },
+    {
+      "Id": 89,
+      "Required": 15,
+      "Exp": 4000,
+      "Type": 36,
+      "Name": "<20::chn_battle_pass_misson_36_1>",
+      "Param": 1
+    }
+  ],
+  "Daily": [
+    [
+      1,
+      2,
+      3,
+      4,
+      8,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      10,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      11,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      12,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      13,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      14,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      15,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      9,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      15,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      12,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      10,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      13,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      11,
+      8
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      8,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      9,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      15,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      13,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      14,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      12,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      10,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      13,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      8,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      13,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      11,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      13,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      12,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      9,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      15,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      10,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      13,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      8,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      11,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      13,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      13,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      14,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      12,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      9,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      15,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      14,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      8,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      15,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      10,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      11,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      13,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      12,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      14,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      13,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      15,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      9,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      14,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      13,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      8,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      15,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      12,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      11,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      15,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      8,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      13,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      11,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      14,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      12,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      11,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      9,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      13,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      8,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      12,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      14,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      11,
+      8
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      14,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      15,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      10,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      8,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      14,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      12,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      11,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      8,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      8,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      10,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      11,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      12,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      14,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      15,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      10,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      8,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      14,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      12,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      11,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      8,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      13,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      11,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      14,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      12,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      11,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      9,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      13,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      12,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      11,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      10,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      8,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      13,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      11,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      13,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      12,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      9,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      8,
+      16
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      9,
+      17
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      10,
+      18
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      11,
+      19
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      12,
+      20
+    ],
+    [
+      1,
+      2,
+      3,
+      6,
+      13,
+      21
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      14,
+      11
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      8,
+      16
+    ]
+  ],
+  "Weekly": [
+    [
+      85,
+      32,
+      33,
+      35,
+      28,
+      78
+    ],
+    [
+      85,
+      24,
+      32,
+      35,
+      28,
+      38
+    ],
+    [
+      85,
+      32,
+      35,
+      25,
+      75,
+      40
+    ],
+    [
+      85,
+      23,
+      33,
+      35,
+      28,
+      75
+    ],
+    [
+      85,
+      24,
+      33,
+      25,
+      75,
+      78
+    ],
+    [
+      85,
+      32,
+      33,
+      30,
+      75,
+      38
+    ],
+    [
+      85,
+      23,
+      35,
+      25,
+      28,
+      30
+    ],
+    [
+      85,
+      24,
+      25,
+      35,
+      75,
+      78
+    ],
+    [
+      85,
+      32,
+      35,
+      28,
+      40,
+      38
+    ],
+    [
+      85,
+      33,
+      35,
+      30,
+      75,
+      40
+    ],
+    [
+      85,
+      24,
+      25,
+      33,
+      28,
+      30
+    ],
+    [
+      85,
+      32,
+      35,
+      25,
+      28,
+      38
+    ],
+    [
+      85,
+      25,
+      35,
+      30,
+      75,
+      40
+    ],
+    [
+      23,
+      33,
+      35,
+      28,
+      30,
+      78
+    ],
+    [
+      24,
+      35,
+      25,
+      75,
+      28,
+      38
+    ],
+    [
+      32,
+      33,
+      35,
+      30,
+      75,
+      40
+    ],
+    [
+      24,
+      25,
+      33,
+      28,
+      30,
+      38
+    ],
+    [
+      32,
+      33,
+      35,
+      30,
+      75,
+      40
+    ]
+  ],
+  "Seasonal": [
+    86,
+    87,
+    49,
+    50,
+    79,
+    80,
+    47,
+    48,
+    76,
+    77,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    83,
+    84,
+    61,
+    62,
+    67,
+    68,
+    81,
+    82,
+    88,
+    71,
+    72,
+    73,
+    89,
+    74
+  ],
+  "Rewards": {
+    "1": [
+      {
+        "Item": 490710279,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "2": [
+      {
+        "Item": 490710279,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "3": [
+      {
+        "Item": 2660671,
+        "Count": 3,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "4": [
+      {
+        "Item": 2660671,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "5": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 3,
+        "Track": 1
+      },
+      {
+        "Item": 490710284,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "6": [
+      {
+        "Item": 490710280,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710296,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "7": [
+      {
+        "Item": 490710280,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "8": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "9": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "10": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710318,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710281,
+        "Count": 4,
+        "Track": 1
+      }
+    ],
+    "11": [
+      {
+        "Item": 490710279,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "12": [
+      {
+        "Item": 490710279,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "13": [
+      {
+        "Item": 2660671,
+        "Count": 3,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "14": [
+      {
+        "Item": 2660671,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "15": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 3,
+        "Track": 1
+      },
+      {
+        "Item": 490710315,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "16": [
+      {
+        "Item": 490710280,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710296,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "17": [
+      {
+        "Item": 490710280,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "18": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "19": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "20": [
+      {
+        "Item": 490710286,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710287,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710356,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "21": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "22": [
+      {
+        "Item": 490710319,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "23": [
+      {
+        "Item": 2660671,
+        "Count": 3,
+        "Track": 0
+      },
+      {
+        "Item": 490710296,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "24": [
+      {
+        "Item": 2660671,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "25": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710318,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710300,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "26": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "27": [
+      {
+        "Item": 490710319,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "28": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 1
+      }
+    ],
+    "29": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "30": [
+      {
+        "Item": 490710308,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710312,
+        "Count": 2,
+        "Track": 1
+      },
+      {
+        "Item": 490703887,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710356,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "31": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "32": [
+      {
+        "Item": 490710319,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "33": [
+      {
+        "Item": 2660671,
+        "Count": 3,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 1
+      }
+    ],
+    "34": [
+      {
+        "Item": 2660671,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "35": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710318,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710356,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "36": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "37": [
+      {
+        "Item": 490710319,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "38": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 1
+      }
+    ],
+    "39": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "40": [
+      {
+        "Item": 490710283,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710296,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710356,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "41": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "42": [
+      {
+        "Item": 490710325,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "43": [
+      {
+        "Item": 490703929,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 1
+      }
+    ],
+    "44": [
+      {
+        "Item": 490703929,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "45": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710356,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710318,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710362,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "46": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "47": [
+      {
+        "Item": 490710325,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "48": [
+      {
+        "Item": 490703931,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 1
+      }
+    ],
+    "49": [
+      {
+        "Item": 490703931,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "50": [
+      {
+        "Item": 2660834,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710297,
+        "Count": 3,
+        "Track": 0
+      },
+      {
+        "Item": 490710353,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710306,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710304,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710360,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "51": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "52": [
+      {
+        "Item": 490710325,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "53": [
+      {
+        "Item": 490703929,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710296,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "54": [
+      {
+        "Item": 490703929,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "55": [
+      {
+        "Item": 490710291,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710291,
+        "Count": 3,
+        "Track": 1
+      },
+      {
+        "Item": 490704427,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "56": [
+      {
+        "Item": 490710281,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710290,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "57": [
+      {
+        "Item": 490710325,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "58": [
+      {
+        "Item": 490703931,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710356,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "59": [
+      {
+        "Item": 490703931,
+        "Count": 5,
+        "Track": 1
+      }
+    ],
+    "60": [
+      {
+        "Item": 490710326,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 899,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710297,
+        "Count": 3,
+        "Track": 0
+      },
+      {
+        "Item": 490710285,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490704493,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 2660834,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710358,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "61": [
+      {
+        "Item": 490710295,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "62": [
+      {
+        "Item": 490710295,
+        "Count": 4,
+        "Track": 1
+      }
+    ],
+    "63": [
+      {
+        "Item": 490710298,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 4,
+        "Track": 1
+      }
+    ],
+    "64": [
+      {
+        "Item": 490710298,
+        "Count": 3,
+        "Track": 1
+      }
+    ],
+    "65": [
+      {
+        "Item": 490710293,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710294,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "66": [
+      {
+        "Item": 490710299,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710320,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "67": [
+      {
+        "Item": 490710299,
+        "Count": 3,
+        "Track": 1
+      }
+    ],
+    "68": [
+      {
+        "Item": 21,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 4,
+        "Track": 1
+      }
+    ],
+    "69": [
+      {
+        "Item": 21,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "70": [
+      {
+        "Item": 490710322,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710300,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710323,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710303,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710301,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710302,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "71": [
+      {
+        "Item": 490710295,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710320,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "72": [
+      {
+        "Item": 490710295,
+        "Count": 4,
+        "Track": 1
+      }
+    ],
+    "73": [
+      {
+        "Item": 490710298,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710356,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "74": [
+      {
+        "Item": 490710298,
+        "Count": 3,
+        "Track": 1
+      }
+    ],
+    "75": [
+      {
+        "Item": 490710309,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710312,
+        "Count": 2,
+        "Track": 1
+      },
+      {
+        "Item": 490710357,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710359,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "76": [
+      {
+        "Item": 490710299,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710320,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "77": [
+      {
+        "Item": 490710299,
+        "Count": 3,
+        "Track": 1
+      }
+    ],
+    "78": [
+      {
+        "Item": 21,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710296,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "79": [
+      {
+        "Item": 21,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "80": [
+      {
+        "Item": 490710312,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710317,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710313,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710321,
+        "Count": 3,
+        "Track": 1
+      },
+      {
+        "Item": 490710324,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "81": [
+      {
+        "Item": 490703929,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710322,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "82": [
+      {
+        "Item": 490710361,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "83": [
+      {
+        "Item": 490710307,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710281,
+        "Count": 4,
+        "Track": 1
+      }
+    ],
+    "84": [
+      {
+        "Item": 490710294,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "85": [
+      {
+        "Item": 490706389,
+        "Count": 5,
+        "Track": 0
+      },
+      {
+        "Item": 490706389,
+        "Count": 10,
+        "Track": 1
+      },
+      {
+        "Item": 490706394,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "86": [
+      {
+        "Item": 490703931,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710305,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "87": [
+      {
+        "Item": 490710300,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "88": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710318,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "89": [
+      {
+        "Item": 490700411,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "90": [
+      {
+        "Item": 899,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 2660834,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490704046,
+        "Count": 2,
+        "Track": 1
+      },
+      {
+        "Item": 490710334,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 2660452,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "91": [
+      {
+        "Item": 490703929,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710316,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "92": [
+      {
+        "Item": 490706388,
+        "Count": 3,
+        "Track": 1
+      }
+    ],
+    "93": [
+      {
+        "Item": 490710307,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490706389,
+        "Count": 10,
+        "Track": 1
+      }
+    ],
+    "94": [
+      {
+        "Item": 490710335,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "95": [
+      {
+        "Item": 490710310,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710313,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490706390,
+        "Count": 2,
+        "Track": 1
+      },
+      {
+        "Item": 490710327,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "96": [
+      {
+        "Item": 490703931,
+        "Count": 2,
+        "Track": 0
+      },
+      {
+        "Item": 490710311,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "97": [
+      {
+        "Item": 490706388,
+        "Count": 3,
+        "Track": 1
+      }
+    ],
+    "98": [
+      {
+        "Item": 15,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710350,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "99": [
+      {
+        "Item": 490710314,
+        "Count": 1,
+        "Track": 1
+      }
+    ],
+    "100": [
+      {
+        "Item": 490706388,
+        "Count": 1,
+        "Track": 0
+      },
+      {
+        "Item": 490710354,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710355,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710357,
+        "Count": 1,
+        "Track": 1
+      },
+      {
+        "Item": 490710349,
+        "Count": 1,
+        "Track": 1
+      }
+    ]
+  },
+  "Exp": {
+    "1": 1000,
+    "2": 1000,
+    "3": 1000,
+    "4": 1000,
+    "5": 1000,
+    "6": 1000,
+    "7": 1000,
+    "8": 1000,
+    "9": 1000,
+    "10": 1000,
+    "11": 1000,
+    "12": 1000,
+    "13": 1000,
+    "14": 1000,
+    "15": 1500,
+    "16": 1500,
+    "17": 1500,
+    "18": 1500,
+    "19": 1500,
+    "20": 1500,
+    "21": 1500,
+    "22": 1500,
+    "23": 1500,
+    "24": 1500,
+    "25": 2000,
+    "26": 2000,
+    "27": 2000,
+    "28": 2000,
+    "29": 2000,
+    "30": 2000,
+    "31": 2000,
+    "32": 2000,
+    "33": 2000,
+    "34": 2000,
+    "35": 2500,
+    "36": 2500,
+    "37": 2500,
+    "38": 2500,
+    "39": 2500,
+    "40": 2500,
+    "41": 2500,
+    "42": 2500,
+    "43": 2500,
+    "44": 2500,
+    "45": 3000,
+    "46": 3000,
+    "47": 3000,
+    "48": 3000,
+    "49": 3000,
+    "50": 3500,
+    "51": 3500,
+    "52": 3500,
+    "53": 3500,
+    "54": 3500,
+    "55": 4000,
+    "56": 4000,
+    "57": 4000,
+    "58": 4000,
+    "59": 4000,
+    "60": 4500,
+    "61": 4500,
+    "62": 4500,
+    "63": 4500,
+    "64": 4500,
+    "65": 5000,
+    "66": 5000,
+    "67": 5000,
+    "68": 5000,
+    "69": 5000,
+    "70": 6000,
+    "71": 6000,
+    "72": 6000,
+    "73": 6000,
+    "74": 6000,
+    "75": 7000,
+    "76": 7000,
+    "77": 7000,
+    "78": 7000,
+    "79": 7000,
+    "80": 8000,
+    "81": 8000,
+    "82": 8000,
+    "83": 8000,
+    "84": 8000,
+    "85": 9000,
+    "86": 9000,
+    "87": 9000,
+    "88": 9000,
+    "89": 9000,
+    "90": 9000,
+    "91": 9500,
+    "92": 9500,
+    "93": 9500,
+    "94": 9500,
+    "95": 9500,
+    "96": 10000,
+    "97": 10000,
+    "98": 10000,
+    "99": 10000,
+    "100": 0
+  },
+  "CeraConsumptionPercent": 50
+}

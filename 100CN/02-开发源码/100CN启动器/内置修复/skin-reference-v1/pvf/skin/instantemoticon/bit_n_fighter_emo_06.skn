@@ -1,0 +1,28 @@
+#PVF_File
+
+[type]
+`instant emoticon`
+
+[name]
+{8=`<30::cn100_10131_name>`}
+
+[title]
+{8=`<30::cn100_10131_title>`}
+
+[explain]
+{8=`<30::10125_explain>`}	
+[category]
+{8=`<30::10125_category>`}	
+[icon]
+`Item/stackable/consumption_event.img`
+345
+
+[string data]
+`Interface2/InstantEmoticon/Emoticon/LegendOfBits_Emotion.img`
+
+[/string data]
+
+[int data]
+6	
+[/int data]
+

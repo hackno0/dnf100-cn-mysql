@@ -1,0 +1,11 @@
+﻿job	编号	技能	TP页	SP页	自动加点表数字出现次数	前置	核对	路径
+0	226	强化 - 鬼影闪	1	0	0	60 1	现行技能树	skill/swordman/ghoststepslashex.skl
+2	401	强化 - 超频 : 压制	1	0	2	358 1	现行技能树	skill/gunner/suppressex.skl
+7	135	强化 - 瞬影连环踢	1	0	2	82 1	现行技能树	skill/atfighter/randomkickex.skl
+9	142	强化 - 暗影斩	1	0	2	5 1	现行技能树	skill/demonicswordman/darkslashexp.skl
+12	212	强化 - 盾击	5	0	6	4 1	现行技能树	skill/knight/shieldstarkex.skl
+7	158	强化 - 念气环绕 : 袭	0	0	0	111 10	本版未列出，保留原样	skill/atfighter/spiralnenshootex.skl
+8	235	强化 - 魔球连射	0	0	0	25 10	本版未列出，保留原样	skill/atmage/multishotex.skl
+11	234	强化 - 唤魔 : 蛇腹剑	0	0	0	31 10	本版未列出，保留原样	skill/atswordman/calldaimusex.skl
+12	218	强化 - 剑盾猛攻	0	0	0	20 10	本版未列出，保留原样	skill/knight/shieldrushex.skl
+11	39	强化 - 蛇腹剑	1	0	2	37 1	现行技能树	skill/atswordman/snakeswordex.skl

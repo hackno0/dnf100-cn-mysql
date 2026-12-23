@@ -1,0 +1,23 @@
+#PVF_File
+
+[LOOP]
+1	
+[SHADOW]
+0	
+[FRAME MAX]
+1	
+[IMAGE PATH]
+`Map/Town/01_Seria_Room/seria_add40.img`
+
+[/IMAGE PATH]
+
+[FRAME000]
+
+[IMAGE EX]
+0	0	
+[IMAGE POS]
+0	0
+[IMAGE RATE]
+-1.0	1
+[DELAY]
+120	

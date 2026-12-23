@@ -1,0 +1,76 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026070>`}	
+[explain]
+{8=`<13::chn_explain_490026070>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026070>`}	
+[grade]
+1	
+[rarity]
+4	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[price]
+0	
+[icon]
+`Item/stackable/eventlist_cn.img`
+326	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/field_consumption.img`
+1	
+[additional effect ani]
+`equipment/character/Effect/Fiendwar.ani`
+
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[action type]
+`[item change]`
+
+[/action type]
+
+[stack limit]
+1000	
+[action usable place]
+`[village]`
+
+[/action usable place]
+
+[transform restriction]
+`[metamon]`
+
+[/transform restriction]
+
+[for siroco equip change]
+
+[choice transformation input]
+100322826	100345352	100140564	100100843	100120738	100130752	100110796	100322828	100345354	100140565	100100848	100120733	100130754	100110797	100322827	100345353	100140566	100100849	100120739	100130753	100110791	100322829	100345355	100140567	100100850	100120740	100130747	100110798	100322830	100345356	100140559	100100851	100120741	100130755	100110799	
+[/choice transformation input]
+
+[choice transformation output]
+100100843	100322826	100345352	100120733	100322828	100345354	100110791	100322827	100345353	100130747	100322829	100345355	100140559	100322830	100345356	
+[/choice transformation output]
+
+[dont draw trade limit icon mark]
+
+[max random option enchant]
+

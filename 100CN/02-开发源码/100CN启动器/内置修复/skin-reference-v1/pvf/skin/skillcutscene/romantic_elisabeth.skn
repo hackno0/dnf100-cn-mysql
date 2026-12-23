@@ -1,0 +1,23 @@
+#PVF_File
+
+[type]
+`skill cutscene`
+
+[name]
+{8=`<30::30064_name>`}	
+[explain]
+{8=`<30::30064_explain>`}	
+[title]
+{8=`<30::30064_title>`}	
+[icon]
+`Item/stackable/consumption_event.img`
+119	
+[animation data]
+`Event/171102_dating_simulation/Animation/dating_01.ani`
+
+[/animation data]
+
+[int data]
+0	0	231	
+[/int data]
+

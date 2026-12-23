@@ -1,0 +1,193 @@
+#PVF_File
+
+[name]
+{8=`<2::name_Stadium>`}
+[explain]
+{8=`<2::explain_Stadium>`}
+[cutscene image]
+`Map/CutScene/Stadium.img`
+0
+[minimap image]
+`Map/MiniMap/Act6.img`
+
+[worldmap pattern info]
+1	8	`WorldMap/SelectdungeonSlot/MetroCenter.img`
+2
+[difficulty level]
+1	1	1	1	1
+[recommend equipment]
+0	2	0	2	0	3	12	3	12	6
+[/recommend equipment]
+
+[minimum required level]
+95
+[basis level]
+135
+[pathgate object]
+6200	6201	6202	6203	6204	6205	6206	6207	6208	6209
+[maze info]
+
+[size]
+5	1
+[greed]
+`BBFFFFFFEE`
+
+[map specification]
+`map`
+0	0	312479	`map`
+1	0	312464	`map`
+2	0	312465	`map`
+3	0	312466	`boss`
+4	0	312477
+[/map specification]
+
+[start map]
+0	0
+[/start map]
+
+[boss map]
+4	0
+[/boss map]
+
+[maze info]
+
+[size]
+5	1
+[greed]
+`BBFFFFFFEE`
+
+[map specification]
+`map`
+0	0	312480	`map`
+1	0	312465	`map`
+2	0	312466	`map`
+3	0	312467	`boss`
+4	0	312478
+[/map specification]
+
+[start map]
+0	0
+[/start map]
+
+[boss map]
+4	0
+[/boss map]
+
+[maze info]
+
+[size]
+5	1
+[greed]
+`BBFFFFFFEE`
+
+[map specification]
+`map`
+0	0	312481	`map`
+1	0	312466	`map`
+2	0	312467	`map`
+3	0	312468	`boss`
+4	0	312474
+[/map specification]
+
+[start map]
+0	0
+[/start map]
+
+[boss map]
+4	0
+[/boss map]
+
+[maze info]
+
+[size]
+5	1
+[greed]
+`BBFFFFFFEE`
+
+[map specification]
+`map`
+0	0	312482	`map`
+1	0	312467	`map`
+2	0	312468	`map`
+3	0	312464	`boss`
+4	0	312475
+[/map specification]
+
+[start map]
+0	0
+[/start map]
+
+[boss map]
+4	0
+[/boss map]
+
+[maze info]
+
+[size]
+5	1
+[greed]
+`BBFFFFFFEE`
+
+[map specification]
+`map`
+0	0	312483	`map`
+1	0	312468	`map`
+2	0	312464	`map`
+3	0	312465	`boss`
+4	0	312476
+[/map specification]
+
+[start map]
+0	0
+[/start map]
+
+[boss map]
+4	0
+[/boss map]
+
+[recommend party]
+`>`
+1	`>`
+2	`>`
+2	`>`
+3	`>`
+4
+[/recommend party]
+
+[dungeon balance table]
+`Dungeon\KContents3\TheEvildomgathering\Table\TheEvildomgathering.tbl`
+
+[monsterapc diff table]
+`Dungeon\KContents3\TheEvildomgathering\Table\TheEvildomgathering_Diff.tbl`
+
+[designate dungeon difficulty]
+0
+[enable apc stackable]
+0
+[hackcheck exception in start dungeon]
+
+[limit party count]
+1
+[prohibit practice]
+1
+[disable exp]
+
+[escape hell]
+1
+[disable drop item]
+
+[no fatigue]
+
+[enter without fatigue]
+1
+[no giveup panalty]
+
+[hidden secret shop]
+
+[gold card use]
+0
+[named monster]
+109008152	109008153	109008154	109008155	109008156	109008157	109008158	109008159
+[/named monster]
+
+[hackcheck exception in start dungeon]

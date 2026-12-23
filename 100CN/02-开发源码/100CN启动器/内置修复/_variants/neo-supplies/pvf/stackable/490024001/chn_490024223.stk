@@ -1,0 +1,60 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490024223>`}	
+[explain]
+{8=`<13::chn_explain_490024223>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490024223>`}	
+[grade]
+1	
+[rarity]
+6	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[price]
+0	
+[icon]
+`Item/stackable/material_cn.img`
+379	
+[field image]
+`Item/field_material.img`
+113	
+[stackable type]
+`[getitem use action]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[expiration date]
+`2022-04-21 06:00:00`
+
+[action type]
+`[get neo dimension relic]`
+87	
+[/action type]
+
+[stack limit]
+1000	
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[item drop effect]
+1	`Common/CommonEffect/Animation/ItemdropEffect/220120_NeoDimensionOfCrack_drop_Beam.ani`
+
+[after drop effect]
+`Common/CommonEffect/Animation/ItemdropEffect/Dropafter_loop_unique.ani`
+

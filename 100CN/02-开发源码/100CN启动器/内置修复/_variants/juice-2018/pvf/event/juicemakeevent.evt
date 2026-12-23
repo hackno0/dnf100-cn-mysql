@@ -1,0 +1,39 @@
+#PVF_File
+
+[control panel]
+`2018-07-19 06:00:00`
+`2018-08-02 06:00:00`
+
+[/control panel]
+
+[juice reward items]
+300	490008897	1	`event_322_mail_title`
+`event_322_mail_msg`
+199	236	107	201	490008899	1	`event_322_mail_title`
+`event_322_mail_msg`
+187	183	47	210	490008898	1	`event_322_mail_title`
+`event_322_mail_msg`
+203	213	64	30	490008891	1	`event_322_mail_title`
+`event_322_mail_msg`
+251	100	151	21	490008892	1	`event_322_mail_title`
+`event_322_mail_msg`
+224	81	85	120	490008893	1	`event_322_mail_title`
+`event_322_mail_msg`
+252	70	50	3	490008894	1	`event_322_mail_title`
+`event_322_mail_msg`
+255	204	8	12	490008895	1	`event_322_mail_title`
+`event_322_mail_msg`
+238	185	17	102	490008896	1	`event_322_mail_title`
+`event_322_mail_msg`
+250	145	5	111	490008900	1	`event_322_mail_title`
+`event_322_1_mail_msg`
+215	180	120	
+[/juice reward items]
+
+[fruit item info]
+1	490008889	10	490008888	100	490008890	
+[/fruit item info]
+
+[make fail prop]
+0	
+[/make fail prop]

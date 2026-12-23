@@ -1,0 +1,58 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710885>`}	
+[explain]
+{8=`<13::chn_explain_490710885>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710885>`}	
+[grade]
+1	
+[rarity]
+6	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+436	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+
+[booster category num]
+0	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+490706338	1	490706339	1	490706340	1	490706341	1	490706342	1	490706343	1	490706344	1	490706345	1	490706346	1	490706347	1	490706348	1	490706349	1	490706350	1	490706351	1	490706352	1	490706353	1	490706354	1	490706355	1	490706356	1	490706357	1	490706358	1	490706359	1	490706360	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_9>`}	
+[/booster category name]
+
+[need material]
+490710872	8	
+[/need material]
+
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+

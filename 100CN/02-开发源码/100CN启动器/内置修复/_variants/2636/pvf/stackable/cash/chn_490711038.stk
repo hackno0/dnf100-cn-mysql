@@ -1,0 +1,39 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711038>`}	
+[explain]
+{8=`<13::chn_explain_490711038>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711038>`}	
+[grade]
+1	
+[rarity]
+1	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/material.img`
+452	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[action type]
+`[amplify protect equipment]`
+
+[/action type]
+
+[trade limit]
+1	`[account]`
+

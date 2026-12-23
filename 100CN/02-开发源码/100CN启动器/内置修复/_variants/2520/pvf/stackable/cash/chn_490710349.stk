@@ -1,0 +1,184 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710349>`}	
+[explain]
+{8=`<13::chn_explain_490710349>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710349>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+392	
+[icon mark]
+`Item/IconMark_cn.img`
+190	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[default select auto job and growType]
+1	
+[booster category num]
+1	16	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[avatar]
+401550235	1	3	0	401560163	1	3	0	401570127	1	3	0	401520151	1	3	0	401500203	1	3	0	401530138	1	3	0	401510172	1	3	0	401540172	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[avatar]
+412550223	1	3	0	412560147	1	3	0	412570106	1	3	0	412520143	1	3	0	412500183	1	3	0	412530128	1	3	0	412510155	1	3	0	412540159	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[avatar]
+403550206	1	3	0	403560137	1	3	0	403570106	1	3	0	403520128	1	3	0	403500176	1	3	0	403530115	1	3	0	403510150	1	3	0	403540149	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[avatar]
+402550213	1	3	0	402560139	1	3	0	402570097	1	3	0	402520134	1	3	0	402500179	1	3	0	402530118	1	3	0	402510149	1	3	0	402540152	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[avatar]
+404550206	1	3	0	404560134	1	3	0	404570103	1	3	0	404520126	1	3	0	404500174	1	3	0	404530113	1	3	0	404510147	1	3	0	404540147	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+5	0	
+[avatar]
+405550209	1	3	0	405560135	1	3	0	405570097	1	3	0	405520129	1	3	0	405500174	1	3	0	405530113	1	3	0	405510145	1	3	0	405540147	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+6	0	
+[avatar]
+407550220	1	3	0	407560150	1	3	0	407570118	1	3	0	407520141	1	3	0	407500189	1	3	0	407530128	1	3	0	407510163	1	3	0	407540162	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+7	0	
+[avatar]
+406550223	1	3	0	406560148	1	3	0	406570106	1	3	0	406520142	1	3	0	406500188	1	3	0	406530125	1	3	0	406510156	1	3	0	406540160	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+8	0	
+[avatar]
+408550201	1	3	0	408560130	1	3	0	408570103	1	3	0	408520122	1	3	0	408500175	1	3	0	408530109	1	3	0	408510143	1	3	0	408540143	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+9	0	
+[avatar]
+415550275	1	3	0	415560220	1	3	0	415570193	1	3	0	415520211	1	3	0	415500241	1	3	0	415530213	1	3	0	415510220	1	3	0	415540224	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+10	0	
+[avatar]
+409550210	1	3	0	409560138	1	3	0	409570097	1	3	0	409520131	1	3	0	409500179	1	3	0	409530115	1	3	0	409510147	1	3	0	409540113	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+11	0	
+[avatar]
+413550346	1	3	0	413560280	1	3	0	413570248	1	3	0	413520268	1	3	0	413500313	1	3	0	413530262	1	3	0	413510286	1	3	0	413540289	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+12	0	
+[avatar]
+414550296	1	3	0	414560245	1	3	0	414570225	1	3	0	414520230	1	3	0	414500269	1	3	0	414530232	1	3	0	414510252	1	3	0	414540252	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+13	0	
+[avatar]
+416550234	1	3	0	416560185	1	3	0	416570169	1	3	0	416520178	1	3	0	416500204	1	3	0	416530181	1	3	0	416510190	1	3	0	416540191	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+14	0	
+[avatar]
+401550235	1	3	0	401560163	1	3	0	401570127	1	3	0	401520151	1	3	0	401500203	1	3	0	401530138	1	3	0	401510172	1	3	0	401540172	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+15	0	
+[avatar]
+406550223	1	3	0	406560148	1	3	0	406570106	1	3	0	406520142	1	3	0	406500188	1	3	0	406530125	1	3	0	406510156	1	3	0	406540160	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_0>`}	{8=`<13::booster_category_1>`}	{8=`<13::booster_category_2>`}	{8=`<13::booster_category_4>`}	{8=`<13::booster_category_5>`}	{8=`<13::booster_category_7>`}	{8=`<13::booster_category_8>`}	{8=`<13::booster_category_10>`}	{8=`<13::booster_category_11>`}	{8=`<13::booster_category_13>`}	{8=`<13::booster_category_14>`}	{8=`<13::booster_category_15>`}	{8=`<13::booster_category_72>`}	{8=`<13::booster_category_73>`}	{8=`<13::booster_category_92>`}	{8=`<13::booster_category_19>`}	{8=`<13::booster_category_20>`}	
+[/booster category name]
+
+[stack limit]
+1000	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

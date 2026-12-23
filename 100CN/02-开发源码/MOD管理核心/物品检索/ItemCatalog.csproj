@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <DisableWinExeOutputInference>true</DisableWinExeOutputInference>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>100CN.PvfCatalog</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DebugType>embedded</DebugType>
+    <Tool>$(MSBuildThisFileDirectory)..\..\..\07-工作区工具\制作工具\工具集\PVF-Utility-60-115-重建版</Tool>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 与中文工具共用已部署的读取库和原有明文入口，不另带解析器。 -->
+    <Compile Include="$(Tool)\后台源码\PvfUtility.Backend\PlainNkpiReference.cs" Link="PlainNkpiReference.cs" />
+    <Reference Include="PvfCode.Services" HintPath="$(Tool)\后台程序\PvfCode.Services.dll" Private="false" />
+    <Reference Include="PvfCode.Models" HintPath="$(Tool)\后台程序\PvfCode.Models.dll" Private="false" />
+    <Reference Include="Pvf110.Core" HintPath="$(Tool)\后台程序\Pvf110.Core.dll" Private="false" />
+    <Reference Include="PvfCode.Dot" HintPath="$(Tool)\后台依赖\PvfCode.Dot.dll" Private="false" />
+    <Reference Include="PvfCode.LoggerBase" HintPath="$(Tool)\后台依赖\PvfCode.LoggerBase.dll" Private="false" />
+    <Reference Include="ServiceLocator" HintPath="$(Tool)\后台依赖\ServiceLocator.dll" Private="false" />
+  </ItemGroup>
+</Project>

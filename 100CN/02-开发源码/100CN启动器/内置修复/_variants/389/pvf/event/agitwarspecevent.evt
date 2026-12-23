@@ -1,0 +1,366 @@
+#PVF_File
+
+[control panel]
+`event_1702_agitwar_spec_event`
+`2022-04-12 06:00:00`
+`2022-06-16 06:00:00`
+
+[/control panel]
+
+[mail title]
+`Danjin_event_mail_title`
+
+[mail content]
+`Danjin_event_message`
+
+[spec event]
+
+[spec id bounds]
+0	8	
+[spec]
+
+[id]
+0	
+[spec kind]
+
+[account spec]
+
+[daily reset spec]
+
+[daily login]
+
+[/spec kind]
+
+[goal count]
+1	
+[reward item]
+490026073	1	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1047`
+
+[title text]
+{8=`<23::event_312_reserch_title1>`}	
+[reward text]
+{8=`<23::cn100_312_reward_00>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg1>`}	
+[unit text]
+{8=`<23::cn100_312_unit_00>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+30	
+[/spec]
+
+[spec]
+
+[id]
+1	
+[spec kind]
+
+[account spec]
+
+[proper dungeon clear spec]
+
+[daily reset spec]
+
+[/spec kind]
+
+[goal count]
+3	
+[reward item]
+490026073	1	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1049`
+
+[title text]
+{8=`<23::event_312_reserch_title2>`}	
+[reward text]
+{8=`<23::cn100_312_reward_01>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg2>`}	
+[unit text]
+{8=`<23::cn100_312_unit_01>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+30	
+[/spec]
+
+[spec]
+
+[id]
+2	
+[spec kind]
+
+[account spec]
+
+[kill monster]
+
+[daily reset spec]
+
+[/spec kind]
+
+[goal count]
+100	
+[reward item]
+490026073	1	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1046`
+
+[title text]
+{8=`<23::event_312_reserch_title3>`}	
+[reward text]
+{8=`<23::cn100_312_reward_02>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg3>`}	
+[unit text]
+{8=`<23::cn100_312_unit_02>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+30	
+[/spec]
+
+[spec]
+
+[id]
+3	
+[spec kind]
+
+[account spec]
+
+[mission complete]
+
+[daily reset spec]
+
+[/spec kind]
+
+[goal count]
+3	
+[spec id]
+0	1	2	
+[/spec id]
+
+[reward item]
+490026176	1	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1046`
+
+[title text]
+{8=`<23::event_312_reserch_title4>`}	
+[reward text]
+{8=`<23::cn100_312_reward_03>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg4>`}	
+[unit text]
+{8=`<23::cn100_312_unit_03>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+40	
+[/spec]
+
+[spec]
+
+[id]
+4	
+[spec kind]
+
+[account spec]
+
+[daily login]
+
+[/spec kind]
+
+[goal count]
+3	
+[weekly reset]
+4	
+[reward item]
+490026073	2	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1047`
+
+[title text]
+{8=`<23::event_312_reserch_title5>`}	
+[reward text]
+{8=`<23::cn100_312_reward_04>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg5>`}	
+[unit text]
+{8=`<23::cn100_312_unit_04>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+70	
+[/spec]
+
+[spec]
+
+[id]
+5	
+[spec kind]
+
+[account spec]
+
+[proper dungeon clear spec]
+
+[/spec kind]
+
+[goal count]
+20	
+[weekly reset]
+4	
+[reward item]
+490026073	2	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1049`
+
+[title text]
+{8=`<23::event_312_reserch_title6>`}	
+[reward text]
+{8=`<23::cn100_312_reward_05>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg6>`}	
+[unit text]
+{8=`<23::cn100_312_unit_05>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+70	
+[/spec]
+
+[spec]
+
+[id]
+6	
+[spec kind]
+
+[account spec]
+
+[event dungeon clear spec]
+
+[/spec kind]
+
+[goal count]
+15	
+[weekly reset]
+4	
+[custom data]
+400002101	400002102	400002103	400002104	
+[/custom data]
+
+[reward item]
+490026175	1	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1046`
+
+[title text]
+{8=`<23::event_312_reserch_title7>`}	
+[reward text]
+{8=`<23::cn100_312_reward_06>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg7>`}	
+[unit text]
+{8=`<23::cn100_312_unit_06>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+70	
+[/spec]
+
+[spec]
+
+[id]
+7	
+[spec kind]
+
+[account spec]
+
+[raid clear spec]
+
+[/spec kind]
+
+[goal count]
+2	
+[weekly reset]
+4	
+[reward item]
+490026323	1	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1046`
+
+[title text]
+{8=`<23::event_312_reserch_title8>`}	
+[reward text]
+{8=`<23::cn100_312_reward_07>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg8>`}	
+[unit text]
+{8=`<23::cn100_312_unit_07>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+120	
+[/spec]
+
+[spec]
+
+[id]
+8	
+[spec kind]
+
+[account spec]
+
+[mission complete]
+
+[/spec kind]
+
+[goal count]
+4	
+[weekly reset]
+4	
+[spec id]
+4	5	6	7	
+[/spec id]
+
+[reward item]
+490026073	4	
+[guide url]
+`http://df.nexon.com/FRM/common/ez2df/index.php?mode=view&no=1046`
+
+[title text]
+{8=`<23::event_312_reserch_title9>`}	
+[reward text]
+{8=`<23::cn100_312_reward_08>`}	
+[explain text]
+{8=`<23::event_312_abaddon_msg9>`}	
+[unit text]
+{8=`<23::cn100_312_unit_08>`}	
+[mail title]
+{8=`<23::event_312_abaddon_title>`}	
+[mail msg]
+{8=`<23::event_312_abaddon_msg>`}	
+[research power value]
+120	
+[/spec]
+
+[/spec event]
+

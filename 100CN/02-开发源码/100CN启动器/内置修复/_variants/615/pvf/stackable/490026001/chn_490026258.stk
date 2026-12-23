@@ -1,0 +1,53 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026258>`}	
+[explain]
+{8=`<13::chn_explain_490026258>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026258>`}	
+[grade]
+1	
+[rarity]
+4	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+2510	
+[icon mark]
+`item/IconMark.img`
+34	
+[field image]
+`Item/field_consumption.img`
+1	
+[stackable type]
+`[upgradable legacy]`
+1	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[fix upgrade]
+0	
+[int data]
+100100783	100	1	100100792	100	1	100100793	100	1	100110745	100	1	100110746	100	1	100110747	100	1	100120694	100	1	100120695	100	1	100120696	100	1	100130709	100	1	100130710	100	1	100130711	100	1	100140528	100	1	100140529	100	1	100100794	100	1	100110742	100	1	100120689	100	1	100130702	100	1	
+[/int data]
+
+[lottery use cost]
+0	
+[item category]
+`event`
+
+[/item category]
+

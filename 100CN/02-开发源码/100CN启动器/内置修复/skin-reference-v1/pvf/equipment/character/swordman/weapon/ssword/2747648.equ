@@ -1,0 +1,179 @@
+#PVF_File
+
+[name]
+{8=`<3::name_101000007>`}	
+[basic explain]
+{8=`<3::basic_explain_101000007>`}	
+[flavor text]
+{8=`<3::flavor_text_101000007>`}	
+[grade]
+56	
+[rarity]
+3	
+[usable job]
+`[swordman]`
+`[demonic swordman]`
+`[at swordman]`
+`[knight]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+50	
+[magical attack]
+38	
+[cast speed]
+20	
+[price]
+89600	
+[repair price]
+75264	
+[value]
+0	
+[creation rate]
+0	
+[equipment physical attack]
+490	452	
+[equipment magical attack]
+593	547	
+[separate attack]
+311	208	
+[magical critical hit]
+5	
+[skill levelup]
+`[swordman]`
+25	1	`[swordman]`
+41	1	`[swordman]`
+36	1	`[common]`
+176	2	`[swordman]`
+74	1	`[demonic swordman]`
+74	1	
+[/skill levelup]
+
+[icon]
+`Item/weapon/swordman/sswd.img`
+29	
+[field image]
+`Item/FieldImage.img`
+9	
+[equipment type]
+`[weapon]`
+23	
+[animation job]
+`[swordman]`
+
+[variation]
+1	4	
+[layer variation]
+2790	`bswdc`
+
+[equipment ani script]
+`equipment/character/swordman.lay`
+
+[layer variation]
+650	`bswdb`
+
+[equipment ani script]
+`equipment/character/swordman.lay`
+
+[animation job]
+`[demonic swordman]`
+
+[variation]
+1	4	
+[layer variation]
+2790	`bswdc`
+
+[equipment ani script]
+`equipment/character/dsswordman.lay`
+
+[layer variation]
+650	`bswdb`
+
+[equipment ani script]
+`equipment/character/dsswordman.lay`
+
+[animation job]
+`[at swordman]`
+
+[variation]
+1	4	
+[layer variation]
+2150	`at_bswda`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[layer variation]
+650	`at_bswdb`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[layer variation]
+1350	`at_bswdx`
+
+[equipment ani script]
+`equipment/character/atswordman.lay`
+
+[animation job]
+`[knight]`
+
+[variation]
+1	4	
+[layer variation]
+2050	`kn_bswda`
+
+[equipment ani script]
+`equipment/character/knight.lay`
+
+[layer variation]
+650	`kn_bswdb`
+
+[equipment ani script]
+`equipment/character/knight.lay`
+
+[layer variation]
+1350	`kn_bswdx`
+
+[equipment ani script]
+`equipment/character/knight.lay`
+
+[sub type]
+0	
+[move wav]
+`MINERALSWD_TOUCH`
+
+[durability]
+35	
+[weight]
+3100	
+[item group name]
+`ssword`
+
+[cool time]
+10000	
+[impossible contents]
+`upgrade`
+`amplify upgrade`
+`disjoint`
+`gift`
+`pollution`
+
+[/impossible contents]
+
+[possible kiri protect]
+
+[need material]
+2749980	1	
+[/need material]
+
+[item category]
+
+[/item category]
+
+[anti evil]
+416	

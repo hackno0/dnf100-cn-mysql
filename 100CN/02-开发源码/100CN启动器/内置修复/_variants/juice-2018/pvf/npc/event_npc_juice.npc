@@ -1,0 +1,49 @@
+#PVF_File
+
+[small face]
+`Map/Npc/NpcFace04.img`
+73	
+[big face]
+`Map/Npc/NpcFace03.img`
+30	
+[popup face]
+`Map/Npc/NpcFace04.img`
+73	
+[field animation]
+`Animation/event/event_npc_juice.ani`
+
+[look around]
+0	
+[role]
+`[open link event popup]`
+0	
+[/role]
+
+[click area]
+50	50	50	120	0	0	0	0	
+[name]
+{8=`<8::name_3121>`}	
+[field name]
+{8=`<8::name_3121>`}	
+[npc role data]
+`[open link event popup]`
+
+[string data]
+{8=`<8::Juice_machine_chn>`}	`juice make event machine`
+
+[/string data]
+
+[int data]
+322	61	
+[/int data]
+
+[/npc role data]
+
+[except ban name]
+
+[open visible event]
+322	
+[hide at town]
+48	59	67	68	57	83	
+[/hide at town]
+

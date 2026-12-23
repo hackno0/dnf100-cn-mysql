@@ -1,0 +1,56 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022661>`}	
+[explain]
+{8=`<13::chn_explain_490022661>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022661>`}	
+[grade]
+58	
+[rarity]
+4	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+100	
+[icon]
+`Item/stackable/consumption.img`
+1812	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[etc]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[action type]
+`[cargo transport stone]`
+4047	
+[/action type]
+
+[action usable place]
+`[seria room]`
+
+[/action usable place]
+
+[Rarity possible explain]
+0	0	0	0	1	0	0	
+[/Rarity possible explain]
+
+[item category]
+`event`
+
+[/item category]
+

@@ -1,0 +1,632 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025860>`}	
+[explain]
+{8=`<13::chn_explain_490025860>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025860>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+2669	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[set disjoint instance type]
+
+[default select auto job and growType]
+1	
+[booster category num]
+2	16	5	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[equipment]
+100401044	1	100401045	1	100401046	1	100401047	1	100401048	1	100401049	1	100401050	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	1	
+[equipment]
+100401051	1	100401052	1	100401053	1	100401054	1	100401055	1	100401056	1	100401057	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	2	
+[equipment]
+100401058	1	100401059	1	100401060	1	100401061	1	100401062	1	100401063	1	100401064	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	3	
+[equipment]
+100401065	1	100401066	1	100401067	1	100401068	1	100401069	1	100401070	1	100401071	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	4	
+[equipment]
+100401072	1	100401073	1	100401074	1	100401075	1	100401076	1	100401077	1	100401078	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[equipment]
+100401079	1	100401080	1	100401081	1	100401082	1	100401083	1	100401084	1	100401085	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	1	
+[equipment]
+100401086	1	100401087	1	100401088	1	100401089	1	100401090	1	100401091	1	100401092	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	2	
+[equipment]
+100401093	1	100401094	1	100401095	1	100401096	1	100401097	1	100401098	1	100401099	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	3	
+[equipment]
+100401100	1	100401101	1	100401102	1	100401103	1	100401104	1	100401105	1	100401106	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	4	
+[equipment]
+400400017	1	400400018	1	400400019	1	400400020	1	400400021	1	400400022	1	400400023	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[equipment]
+100401163	1	100401164	1	100401165	1	100401166	1	100401167	1	100401168	1	100401169	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	1	
+[equipment]
+100401170	1	100401171	1	100401172	1	100401173	1	100401174	1	100401175	1	100401176	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	2	
+[equipment]
+100401177	1	100401178	1	100401179	1	100401180	1	100401181	1	100401182	1	100401183	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	3	
+[equipment]
+100401184	1	100401185	1	100401186	1	100401187	1	100401188	1	100401189	1	100401190	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	4	
+[/booster select category]
+
+[booster select category]
+3	0	
+[equipment]
+100401191	1	100401192	1	100401193	1	100401194	1	100401195	1	100401196	1	100401197	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+3	1	
+[equipment]
+100401198	1	100401199	1	100401200	1	100401201	1	100401202	1	100401203	1	100401204	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+3	2	
+[equipment]
+100401205	1	100401206	1	100401207	1	100401208	1	100401209	1	100401210	1	100401211	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+3	3	
+[equipment]
+100401212	1	100401213	1	100401214	1	100401215	1	100401216	1	100401217	1	100401218	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+3	4	
+[/booster select category]
+
+[booster select category]
+4	0	
+[equipment]
+100401107	1	100401108	1	100401109	1	100401110	1	100401111	1	100401112	1	100401113	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+4	1	
+[equipment]
+100401114	1	100401115	1	100401116	1	100401117	1	100401118	1	100401119	1	100401120	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+4	2	
+[equipment]
+100401121	1	100401122	1	100401123	1	100401124	1	100401125	1	100401126	1	100401127	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+4	3	
+[equipment]
+100401128	1	100401129	1	100401130	1	100401131	1	100401132	1	100401133	1	100401134	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+4	4	
+[equipment]
+400400065	1	400400066	1	400400067	1	400400068	1	400400069	1	400400070	1	400400071	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+5	0	
+[equipment]
+100401135	1	100401136	1	100401137	1	100401138	1	100401139	1	100401140	1	100401141	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+5	1	
+[equipment]
+100401142	1	100401143	1	100401144	1	100401145	1	100401146	1	100401147	1	100401148	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+5	2	
+[equipment]
+100401149	1	100401150	1	100401151	1	100401152	1	100401153	1	100401154	1	100401155	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+5	3	
+[equipment]
+100401156	1	100401157	1	100401158	1	100401159	1	100401160	1	100401161	1	100401162	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+5	4	
+[/booster select category]
+
+[booster select category]
+6	0	
+[equipment]
+100401219	1	100401220	1	100401221	1	100401222	1	100401223	1	100401224	1	100401225	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+6	1	
+[equipment]
+100401226	1	100401227	1	100401228	1	100401229	1	100401230	1	100401231	1	100401232	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+6	2	
+[equipment]
+100401233	1	100401234	1	100401235	1	100401236	1	100401237	1	100401238	1	100401239	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+6	3	
+[equipment]
+100401240	1	100401241	1	100401242	1	100401243	1	100401244	1	100401245	1	100401246	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+6	4	
+[equipment]
+100401247	1	100401248	1	100401249	1	100401250	1	100401251	1	100401252	1	100401253	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+7	0	
+[equipment]
+100401254	1	100401255	1	100401256	1	100401257	1	100401258	1	100401259	1	100401260	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+7	1	
+[equipment]
+100401261	1	100401262	1	100401263	1	100401264	1	100401265	1	100401266	1	100401267	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+7	2	
+[equipment]
+100401268	1	100401269	1	100401270	1	100401271	1	100401272	1	100401273	1	100401274	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+7	3	
+[equipment]
+100401275	1	100401276	1	100401277	1	100401278	1	100401279	1	100401280	1	100401281	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+7	4	
+[equipment]
+100401282	1	100401283	1	100401284	1	100401285	1	100401286	1	100401287	1	100401288	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+8	0	
+[equipment]
+100401289	1	100401290	1	100401291	1	100401292	1	100401293	1	100401294	1	100401295	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+8	1	
+[equipment]
+100401296	1	100401297	1	100401298	1	100401299	1	100401300	1	100401301	1	100401302	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+8	2	
+[equipment]
+100401303	1	100401304	1	100401305	1	100401306	1	100401307	1	100401308	1	100401309	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+8	3	
+[equipment]
+100401310	1	100401311	1	100401312	1	100401313	1	100401314	1	100401315	1	100401316	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+8	4	
+[/booster select category]
+
+[booster select category]
+9	0	
+[equipment]
+100401317	1	100401318	1	100401319	1	100401320	1	100401321	1	100401322	1	100401323	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+9	1	
+[equipment]
+100401324	1	100401325	1	100401326	1	100401327	1	100401328	1	100401329	1	100401330	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+9	2	
+[equipment]
+100401331	1	100401332	1	100401333	1	100401334	1	100401335	1	100401336	1	100401337	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+9	3	
+[equipment]
+100401338	1	100401339	1	100401340	1	100401341	1	100401342	1	100401343	1	100401344	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+9	4	
+[/booster select category]
+
+[booster select category]
+10	0	
+[equipment]
+100401345	1	100401346	1	100401347	1	100401348	1	100401349	1	100401350	1	100401351	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+10	1	
+[equipment]
+100401352	1	100401353	1	100401354	1	100401355	1	100401356	1	100401357	1	100401358	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+10	2	
+[equipment]
+100401359	1	100401360	1	100401361	1	100401362	1	100401363	1	100401364	1	100401365	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+10	3	
+[equipment]
+100401366	1	100401367	1	100401368	1	100401369	1	100401370	1	100401371	1	100401372	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+10	4	
+[/booster select category]
+
+[booster select category]
+11	0	
+[equipment]
+100401443	1	100401444	1	100401445	1	100401446	1	100401447	1	100401448	1	100401449	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+11	1	
+[equipment]
+100401450	1	100401451	1	100401452	1	100401453	1	100401454	1	100401455	1	100401456	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+11	2	
+[equipment]
+100401457	1	100401458	1	100401459	1	100401460	1	100401461	1	100401462	1	100401463	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+11	3	
+[equipment]
+100401464	1	100401465	1	100401466	1	100401467	1	100401468	1	100401469	1	100401470	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+11	4	
+[/booster select category]
+
+[booster select category]
+12	0	
+[equipment]
+100401373	1	100401374	1	100401375	1	100401376	1	100401377	1	100401378	1	100401379	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+12	1	
+[equipment]
+100401380	1	100401381	1	100401382	1	100401383	1	100401384	1	100401385	1	100401386	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+12	2	
+[equipment]
+100401387	1	100401388	1	100401389	1	100401390	1	100401391	1	100401392	1	100401393	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+12	3	
+[equipment]
+100401394	1	100401395	1	100401396	1	100401397	1	100401398	1	100401399	1	100401400	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+12	4	
+[/booster select category]
+
+[booster select category]
+13	0	
+[equipment]
+100401401	1	100401402	1	100401403	1	100401404	1	100401405	1	100401406	1	100401407	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+13	1	
+[equipment]
+100401408	1	100401409	1	100401410	1	100401411	1	100401412	1	100401413	1	100401414	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+13	2	
+[equipment]
+100401415	1	100401416	1	100401417	1	100401418	1	100401419	1	100401420	1	100401421	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+13	3	
+[equipment]
+100401422	1	100401423	1	100401424	1	100401425	1	100401426	1	100401427	1	100401428	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+13	4	
+[/booster select category]
+
+[booster select category]
+14	0	
+[equipment]
+100401429	1	100401430	1	100401431	1	100401432	1	100401433	1	100401434	1	100401435	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+14	1	
+[/booster select category]
+
+[booster select category]
+14	2	
+[/booster select category]
+
+[booster select category]
+14	3	
+[/booster select category]
+
+[booster select category]
+14	4	
+[/booster select category]
+
+[booster select category]
+15	0	
+[equipment]
+100401436	1	100401437	1	100401438	1	100401439	1	100401440	1	100401441	1	100401442	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+15	1	
+[/booster select category]
+
+[booster select category]
+15	2	
+[/booster select category]
+
+[booster select category]
+15	3	
+[/booster select category]
+
+[booster select category]
+15	4	
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_0>`}	{8=`<13::booster_category_1>`}	{8=`<13::booster_category_2>`}	{8=`<13::booster_category_4>`}	{8=`<13::booster_category_5>`}	{8=`<13::booster_category_7>`}	{8=`<13::booster_category_8>`}	{8=`<13::booster_category_10>`}	{8=`<13::booster_category_11>`}	{8=`<13::booster_category_13>`}	{8=`<13::booster_category_14>`}	{8=`<13::booster_category_15>`}	{8=`<13::booster_category_72>`}	{8=`<13::booster_category_73>`}	{8=`<13::booster_category_92>`}	{8=`<13::booster_category_19>`}	{8=`<13::booster_category_20>`}	{8=`<13::booster_category_defaulttext_1>`}	{8=`<13::booster_category_0_0>`}	{8=`<13::booster_category_0_1>`}	{8=`<13::booster_category_0_2>`}	{8=`<13::booster_category_0_3>`}	{8=`<13::booster_category_0_4>`}	{8=`<13::booster_category_9_1>`}	{8=`<13::booster_category_9_3>`}	{8=`<13::booster_category_9_2>`}	{8=`<13::booster_category_9_4>`}	{8=`<13::booster_category_9_5>`}	{8=`<13::booster_category_1_0>`}	{8=`<13::booster_category_1_1>`}	{8=`<13::booster_category_1_2>`}	{8=`<13::booster_category_1_3>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_0>`}	{8=`<13::booster_category_1_1>`}	{8=`<13::booster_category_1_2>`}	{8=`<13::booster_category_1_3>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_2_0>`}	{8=`<13::booster_category_2_1>`}	{8=`<13::booster_category_2_3>`}	{8=`<13::booster_category_2_2>`}	{8=`<13::booster_category_2_6>`}	{8=`<13::booster_category_2_0>`}	{8=`<13::booster_category_2_1>`}	{8=`<13::booster_category_2_3>`}	{8=`<13::booster_category_2_2>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_6_0>`}	{8=`<13::booster_category_6_1>`}	{8=`<13::booster_category_6_2>`}	{8=`<13::booster_category_6_3>`}	{8=`<13::booster_category_6_4>`}	{8=`<13::booster_category_3_0>`}	{8=`<13::booster_category_3_2>`}	{8=`<13::booster_category_3_1>`}	{8=`<13::booster_category_3_3>`}	{8=`<13::booster_category_3_6>`}	{8=`<13::booster_category_4_0>`}	{8=`<13::booster_category_4_1>`}	{8=`<13::booster_category_4_2>`}	{8=`<13::booster_category_4_3>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_12_1>`}	{8=`<13::booster_category_12_2>`}	{8=`<13::booster_category_12_3>`}	{8=`<13::booster_category_12_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_5_0>`}	{8=`<13::booster_category_5_1>`}	{8=`<13::booster_category_5_2>`}	{8=`<13::booster_category_5_3>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_10_1>`}	{8=`<13::booster_category_10_2>`}	{8=`<13::booster_category_10_3>`}	{8=`<13::booster_category_10_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_11_1>`}	{8=`<13::booster_category_11_2>`}	{8=`<13::booster_category_11_3>`}	{8=`<13::booster_category_11_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_13_1>`}	{8=`<13::booster_category_13_2>`}	{8=`<13::booster_category_13_3>`}	{8=`<13::booster_category_13_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_7_0>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_8_0>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	{8=`<13::booster_category_1_4>`}	
+[/booster category name]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	

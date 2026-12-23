@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="../RemoteTransport/*.cs" Link="RemoteTransport/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>100CN启动器</AssemblyName>
+    <Product>100CN 典藏端 · 本地单机</Product>
+    <Version>1.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>启动器.ico</ApplicationIcon>
+    <DebugType>embedded</DebugType>
+    <ModBuildRoot>$([System.IO.Path]::GetFullPath('$(BaseIntermediateOutputPath)内置合并组件\$(Configuration)', '$(MSBuildProjectDirectory)'))</ModBuildRoot>
+    <ModBuildScript>$(MSBuildProjectDirectory)\..\MOD管理核心\PVF合并\构建合并器.ps1</ModBuildScript>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3179.45" />
+    <Compile Include="..\MOD管理核心\*.cs" Link="Mods\%(Filename)%(Extension)" />
+    <EmbeddedResource Include="活动周期.json" LogicalName="CN100.ActivityPeriods.json" />
+    <EmbeddedResource Include="..\..\03-MOD开发\作品\真宽屏\房间补边\pvf\map\common\seria_room\wide_side*.ani" LogicalName="CN100.WideRoom.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(ModBuildRoot)\CN100.ModRuntime.zip" LogicalName="CN100.ModRuntime.zip" Condition="'$(DesignTimeBuild)' != 'true'" />
+    <EmbeddedResource Include="$(ModBuildRoot)\CN100.Repairs.zip" LogicalName="CN100.Repairs.zip" Condition="'$(DesignTimeBuild)' != 'true'" />
+    <Content Include="界面\**\*" Exclude="界面\框架设置.*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- 每次构建从当前资料读写接口生成随程序发布的组件，不能沿用制作目录里的旧 ZIP。 -->
+  <Target Name="BuildEmbeddedModRuntime" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+    <Exec Command="pwsh.exe -NoProfile -NonInteractive -File &quot;$(ModBuildScript)&quot; -Intermediate &quot;$(ModBuildRoot)&quot; -Output &quot;$(ModBuildRoot)\程序&quot;" />
+    <ZipDirectory SourceDirectory="$(MSBuildProjectDirectory)\内置修复" DestinationFile="$(ModBuildRoot)\CN100.Repairs.zip" Overwrite="true" />
+  </Target>
+  <!-- WebView2 的 NuGet 包还添加了 WPF 引用，本窗口只用 WinForms。 -->
+  <Target Name="KeepWinFormsWebView" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+  <!-- 检索只使用构建时核对过的原版索引与已提交的作品。生成程序留在构建目录。 -->
+  <ItemGroup Condition="'$(DesignTimeBuild)' != 'true'">
+    <GmIndexInputs Include="$(MSBuildProjectDirectory)\内置修复\*\merge\list\*.lst;$(MSBuildProjectDirectory)\..\MOD管理核心\物品检索\*.cs;$(MSBuildProjectDirectory)\..\MOD管理核心\物品检索\*.csproj;$(MSBuildProjectDirectory)\..\MOD管理核心\物品检索\生成索引.ps1;$(MSBuildProjectDirectory)\..\..\00-文档与参考\PVF参考\Script_CN100_明文.pvf;$(MSBuildProjectDirectory)\..\..\05-原版与备份\原版资源\Script.pvf;$(MSBuildProjectDirectory)\..\..\07-工作区工具\工作区配置.json" />
+    <EmbeddedResource Include="$(ModBuildRoot)\CN100.Items.gz" LogicalName="CN100.Items.gz" />
+  </ItemGroup>
+  <Target Name="BuildGmItemCatalog" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'"
+          Inputs="@(GmIndexInputs)" Outputs="$(ModBuildRoot)\CN100.Items.gz">
+    <Exec StdOutEncoding="UTF-8" StdErrEncoding="UTF-8" Command="pwsh.exe -NoProfile -NonInteractive -File &quot;$(MSBuildProjectDirectory)\..\MOD管理核心\物品检索\生成索引.ps1&quot; -Intermediate &quot;$(ModBuildRoot)&quot;" />
+  </Target>
+</Project>

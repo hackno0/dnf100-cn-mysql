@@ -1,0 +1,57 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026087>`}	
+[explain]
+{8=`<13::chn_explain_490026087>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026087>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[icon]
+`Item/stackable/material_cn.img`
+217	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[action type]
+`[add watcher gauge]`
+10000	
+[/action type]
+
+[stack limit]
+1000	
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[action usable place]
+`[village]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>GM 管理 · 100CN 典藏端</title>
+<link rel="stylesheet" href="共用.css"><link rel="stylesheet" href="GM管理.css?v=1.0"><link rel="stylesheet" href="管理界面.css">
+<script defer src="图标.js"></script><script defer src="管理导航.js"></script><script defer src="GM管理.js?v=1.0"></script>
+<link rel="stylesheet" href="桌面.css"><link rel="stylesheet" href="内置窗口.css">
+<link rel="stylesheet" href="GM拓展.css?v=1.0"><link rel="stylesheet" href="GM控制台.css?v=1.0">
+<script defer src="内置窗口.js"></script><script defer src="GM活动.js?v=1.0"></script><script defer src="任务名称.js"></script>
+<script defer src="GM控制台.js?v=1.0"></script><script defer src="GM操作.js?v=1.0"></script>
+</head><body class="gm-page">
+<main class="gm-preview">
+<div class="hall">
+<header class="hall-nav" data-hall="gm"></header>
+<div class="chapter gm-chapter">
+<div class="chapter-top">
+  <h1>GM 管理</h1>
+  <div id="gmContext" hidden>
+    <label class="who-title" for="person" title="选择角色"><i data-i="user"></i><span>角色</span></label>
+    <select class="control" id="person" disabled><option>正在读取角色…</option></select>
+    <div id="who"></div>
+    <div class="gm-event-scope"><i data-i="server"></i><b>本机全部角色</b><span id="eventVersion"></span></div>
+    <div id="sessionScope"><i data-i="clock"></i>本次启动期间</div>
+    <button type="button" id="reloadGm" class="textlink">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 4v6h-6M4 20v-6h6M20 10a8 8 0 0 0-15-2M4 14a8 8 0 0 0 15 2"/></svg>刷新
+    </button>
+  </div>
+  <nav class="nav tabs" aria-label="GM 管理分区">
+    <a href="#mail" id="toolsLink">角色管理</a><a href="#control" id="consoleLink">GM 控制台</a>
+    <a href="#index">功能一览</a><a href="#ideas">拓展工具</a>
+  </nav>
+</div>
+<section id="index" class="pane book">
+<div class="titlerow"><div><h1>功能一览</h1><p>点名称直接打开工具，点详情查看适用条件和操作说明。</p></div>
+<label class="search"><i data-i="search"></i><input id="query" type="search" autocomplete="off" placeholder="查功能、条件或操作名" aria-label="查找功能"></label></div>
+<div id="categories" class="filters" aria-label="功能类别">
+<button data-kind="all" aria-pressed="true">全部</button><button data-kind="core">常用功能</button><button data-kind="other">管理工具</button><button data-kind="dev">开发调试</button></div>
+<div class="ruler"><span>功能</span><span>可以做什么</span><span>生效条件</span><span>查看</span></div>
+<div id="catalog"></div>
+<div class="aside flex between"><p>角色离线时本机服务可以继续运行。停服指本机服务也已退出。</p><a href="#ideas" class="btn">查看拓展工具<i data-i="arrow"></i></a></div>
+</section>
+<section id="desk" class="desk book" hidden>
+<aside class="sidebar">
+  <label class="search gm-quick"><i data-i="search"></i><input id="toolQuery" type="search" maxlength="60" autocomplete="off" placeholder="查找功能" aria-label="查找 GM 功能" aria-keyshortcuts="Control+k" aria-controls="toolResults"><kbd>Ctrl+K</kbd></label>
+  <select id="toolMenu" class="control" aria-label="切换工具"></select>
+  <nav aria-label="管理操作" id="links" class="gm-menu"></nav>
+  <nav aria-label="控制台工具" id="gcBar" class="gm-menu" hidden></nav>
+  <nav id="toolResults" class="gm-menu" aria-label="查找结果" hidden></nav>
+</aside>
+<div class="operation" id="workspace">
+  <div id="feedback" role="status" hidden></div>
+  <div id="editor"></div>
+  <aside class="review" id="review" aria-label="操作核对"></aside>
+</div>
+</section>
+<section class="pane book" id="ideas" hidden>
+<div class="titlerow"><div><h1>GM 拓展工具</h1><p>进入工具后先选角色。每次写入前都能核对内容。</p></div></div>
+<div id="ideaList"></div>
+</section>
+<div class="chapter-note"><i data-i="eye"></i>操作会改变本机存档。请核对目标，重要调整前可在「存档管理」中备份。<span id="connection" role="status">本地单机</span></div>
+</div></div>
+
+</main>
+<dialog id="pop" aria-labelledby="ptitle"><div class="dialoghead flex between"><h2 id="ptitle"></h2><button class="close" aria-label="关闭" id="cancel"><i data-i="close"></i></button></div><div class="dialogbody" id="pbody"></div></dialog>
+</body></html>

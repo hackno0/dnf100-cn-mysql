@@ -1,0 +1,54 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025697>`}	
+[explain]
+{8=`<13::chn_explain_490025697>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025697>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash.img`
+778	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[booster info]
+
+[cera]
+1	2660671	1000	10	
+[/cera]
+
+[/booster info]
+
+[item category]
+`event`
+
+[/item category]
+
+[need material]
+490025698	10	
+[/need material]
+

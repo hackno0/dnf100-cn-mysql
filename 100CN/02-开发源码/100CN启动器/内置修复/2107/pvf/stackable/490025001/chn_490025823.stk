@@ -1,0 +1,60 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025823>`}	
+[explain]
+{8=`<13::chn_explain_490025823>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025823>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+60	
+[cool time]
+1000	
+[icon]
+`Item/stackable/consumption.img`
+1356	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[etc]`
+1	
+[move wav]
+`PAPER_TOUCH`
+
+[action type]
+`[any quest clear]`
+674	649	
+[/action type]
+
+[stack limit]
+1	
+[use action packet]
+0	
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[action usable place]
+`[village]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+

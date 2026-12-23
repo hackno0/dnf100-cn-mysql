@@ -1,0 +1,41 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710947>`}	
+[explain]
+{8=`<13::chn_explain_490710947>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710947>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/material.img`
+664	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`CLOTH_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

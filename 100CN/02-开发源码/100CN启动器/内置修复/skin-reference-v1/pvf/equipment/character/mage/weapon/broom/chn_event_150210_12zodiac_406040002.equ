@@ -1,0 +1,287 @@
+#PVF_File
+
+[name]
+{8=`<3::name_106040050>`}	
+[basic explain]
+{8=`<3::basic_explain_106040050>`}	
+[detail explain]
+{8=`<3::detail_explain_106040050>`}	
+[grade]
+90	
+[rarity]
+6	
+[usable job]
+`[mage]`
+`[at mage]`
+`[creator mage]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+85	
+[magical attack]
+62	
+[attack speed]
+60	
+[move speed]
+30	
+[price]
+162000	
+[repair price]
+129600	
+[value]
+129600	
+[creation rate]
+0	
+[equipment physical attack]
+911	814	
+[equipment magical attack]
+1002	895	
+[separate attack]
+552	363	
+[icon]
+`item/new_equipment/01_weapon/mage/broom/broom.img`
+84	
+[field image]
+`Item/field_weapon.img`
+10	
+[equipment type]
+`[weapon]`
+24	
+[animation job]
+`[mage]`
+
+[variation]
+15	9	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[creator mage]`
+
+[variation]
+15	9	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[at mage]`
+
+[variation]
+15	9	
+[layer variation]
+2150	`at_brooma`
+
+[equipment ani script]
+`equipment/character/atmage.lay`
+
+[layer variation]
+200	`at_broomd`
+
+[equipment ani script]
+`equipment/character/atmage.lay`
+
+[sub type]
+4	
+[move wav]
+`BROOM_TOUCH`
+
+[durability]
+45	
+[weight]
+2500	
+[item group name]
+`broom`
+
+[cool time]
+10000	
+[anti evil]
+736	
+[if]
+
+[module]
+`[dungeon]`
+`[despair tower]`
+`[tournament dungeon]`
+`[dead tower]`
+`[war room]`
+`[blood system]`
+
+[/module]
+
+[time]
+2000	1	0	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+5000	
+[unique increase damage]
+1	`%`
+20	
+[appendage control]
+`add condition increase damage`
+`string`
+3	`1`
+`distance`
+`near`
+
+[/then]
+
+[if]
+
+[time]
+2000	1	0	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+5000	
+[add absolute damage buff]
+-1	`all`
+`%`
+15	
+[appendage control]
+`add condition add absolute damage`
+`string`
+3	`-1`
+`target active status`
+`stun`
+
+[/then]
+
+[skill data up]
+`[creator mage]`
+250	`[all]`
+`[level]`
+0	`%`
+25	`[creator mage]`
+251	`[all]`
+`[level]`
+0	`%`
+25	`[creator mage]`
+252	`[all]`
+`[level]`
+0	`%`
+25	`[creator mage]`
+253	`[all]`
+`[level]`
+0	`%`
+25	`[creator mage]`
+254	`[all]`
+`[level]`
+0	`%`
+25	
+[/skill data up]
+
+[if]
+
+[cooltime]
+10000	
+[time]
+10000	1	10000	
+[/if]
+
+[then]
+
+[target]
+`all enemy`
+-1	
+[duration]
+3000	
+[active status]
+`stun`
+90	
+[/then]
+
+[if]
+
+[cooltime]
+5000	
+[attack success]
+1	
+[/if]
+
+[then]
+
+[target]
+`all enemy`
+500	
+[duration]
+2000	
+[probability]
+5	
+[reduce probability at pvp module]
+80	
+[active status]
+`stun`
+90	
+[/then]
+
+[if]
+
+[cooltime]
+4000	
+[use skill]
+`creator mage`
+252	
+[/use skill]
+
+[/if]
+
+[then]
+
+[target]
+`all enemy`
+400	
+[duration]
+2000	
+[probability]
+20	
+[reduce probability at pvp module]
+90	
+[active status]
+`stun`
+90	
+[/then]
+
+[required skill]
+91	
+[need material]
+10002081	1000	
+[/need material]
+
+[impossible contents]
+`disjoint`
+
+[/impossible contents]
+

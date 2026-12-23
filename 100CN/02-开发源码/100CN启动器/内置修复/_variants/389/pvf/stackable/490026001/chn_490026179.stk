@@ -1,0 +1,71 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026179>`}	
+[explain]
+{8=`<13::chn_explain_490026179>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026179>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[stack limit]
+1	
+[cool time]
+1800000	
+[icon]
+`Item/stackable/consumption.img`
+434	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[unlimited waste]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[expert type]
+`[alchemist]`
+
+[cooltime group]
+13	
+[stat change duration]
+1800000	`myself`
+
+[stat change]
+`%`
+-20	`skill cool time compound`
+
+[/stat change]
+
+[APID string]
+`skill cool time compound`
+
+[/APID string]
+
+[hide stat change]
+
+[quick slot auto use item]
+1	1	
+[use effect explain]
+0	
+[hide booster info]
+1	

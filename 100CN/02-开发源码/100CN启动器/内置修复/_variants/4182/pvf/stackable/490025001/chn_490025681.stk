@@ -1,0 +1,75 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025681>`}	
+[explain]
+{8=`<13::chn_explain_490025681>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025681>`}	
+[grade]
+1	
+[rarity]
+7	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+1000	
+[icon]
+`Item/stackable/consumption_cn.img`
+893	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[etc]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[action type]
+`[mythology kaleido]`
+
+[/action type]
+
+[check usable itemlevel]
+100	100	
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[purchase limit]
+`account`
+`weekly`
+1	
+[/purchase limit]
+
+[need material]
+490025698	150	
+[/need material]
+
+[hide booster info]
+1	
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+

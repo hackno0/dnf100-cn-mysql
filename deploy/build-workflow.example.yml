@@ -1,0 +1,19 @@
+name: Build maintained source
+on: [push, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build core launcher and maintained game host
+        shell: pwsh
+        run: ./deploy/build_release.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maintained-source-build
+          path: |
+            artifacts/distribution/windows
+            artifacts/distribution/linux/core

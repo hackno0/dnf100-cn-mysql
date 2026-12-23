@@ -1,0 +1,36 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_6567>`}	
+[grade]
+`[title]`
+
+[level]
+10	10000	
+[type]
+`[equipped item]`
+
+[sub type]
+0	
+[int data]
+3	55	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+26675	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_condition_message_6567>`}	
+[string data]
+`weapon`
+
+[/string data]
+

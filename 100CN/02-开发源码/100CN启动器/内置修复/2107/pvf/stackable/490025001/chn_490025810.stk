@@ -1,0 +1,65 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025810>`}	
+[explain]
+{8=`<13::chn_explain_490025810>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025810>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+35	
+[icon]
+`Item/stackable/consumption_cn.img`
+522	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[set disjoint instance type]
+
+[booster info]
+
+[equipment]
+1	400310501	10000	1	
+[/equipment]
+
+[equipment]
+1	400300503	10000	1	
+[/equipment]
+
+[equipment]
+1	400320503	10000	1	
+[/equipment]
+
+[/booster info]
+
+[action usable place]
+`[seria room]`
+`[village]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	

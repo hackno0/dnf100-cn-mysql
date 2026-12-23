@@ -1,0 +1,49 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711035>`}	
+[explain]
+{8=`<13::chn_explain_490711035>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711035>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+325	
+[field image]
+`Item/FieldImage.img`
+24	
+[stackable type]
+`[etc]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`JEWEL_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[trade limit]
+1	`[account]`
+
+[stack limit]
+1000	
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+

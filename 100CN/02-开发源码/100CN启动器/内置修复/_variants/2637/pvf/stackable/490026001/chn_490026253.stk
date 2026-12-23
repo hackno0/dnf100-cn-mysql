@@ -1,0 +1,187 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026253>`}	
+[explain]
+{8=`<13::chn_explain_490026253>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026253>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_cn.img`
+1534	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[default select auto job and growType]
+1	
+[booster category num]
+1	16	
+[booster selection num]
+0	
+[booster select category]
+0	0	
+[avatar]
+401600072	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[avatar]
+412600271	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[avatar]
+403600061	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[avatar]
+402600062	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[avatar]
+404600062	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+5	0	
+[avatar]
+405600061	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+6	0	
+[avatar]
+407600063	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+7	0	
+[avatar]
+406600067	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+8	0	
+[avatar]
+408600063	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+9	0	
+[avatar]
+415600087	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+10	0	
+[avatar]
+409600097	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+11	0	
+[avatar]
+413600091	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+12	0	
+[avatar]
+414600085	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+13	0	
+[avatar]
+416600074	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+14	0	
+[avatar]
+401600072	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+15	0	
+[avatar]
+406600067	1	4	0	
+[/avatar]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_0>`}	{8=`<13::booster_category_1>`}	{8=`<13::booster_category_2>`}	{8=`<13::booster_category_4>`}	{8=`<13::booster_category_5>`}	{8=`<13::booster_category_7>`}	{8=`<13::booster_category_8>`}	{8=`<13::booster_category_10>`}	{8=`<13::booster_category_11>`}	{8=`<13::booster_category_13>`}	{8=`<13::booster_category_14>`}	{8=`<13::booster_category_15>`}	{8=`<13::booster_category_72>`}	{8=`<13::booster_category_73>`}	{8=`<13::booster_category_92>`}	{8=`<13::booster_category_19>`}	{8=`<13::booster_category_20>`}	
+[/booster category name]
+
+[hide booster info]
+1	
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+
+[need material]
+490026239	15	
+[/need material]
+

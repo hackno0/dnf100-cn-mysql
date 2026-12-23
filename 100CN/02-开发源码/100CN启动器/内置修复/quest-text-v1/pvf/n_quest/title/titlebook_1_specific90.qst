@@ -1,0 +1,33 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_6585>`}	
+[grade]
+`[title]`
+
+[level]
+10	10000	
+[type]
+`[seeking]`
+
+[int data]
+3033	5000	3034	5000	3035	5000	3036	5000	3262	5000	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+26693	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_condition_message_6585>`}	
+[condition data]
+1	{8=`<11::condition_data_6585>`}	2	{8=`<11::condition_data_6585_2>`}	3	{8=`<11::condition_data_6585_3>`}	4	{8=`<11::condition_data_6585_4>`}	5	{8=`<11::condition_data_6585_5>`}	
+[/condition data]
+

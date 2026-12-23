@@ -1,0 +1,157 @@
+#PVF_File
+
+[name]
+{8=`<3::name_36001>`}	
+[basic explain]
+{8=`<3::basic_explain_36001>`}	
+[grade]
+63	
+[rarity]
+4	
+[usable job]
+`[priest]`
+`[at priest]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+55	
+[physical attack]
+47	
+[magical attack]
+47	
+[attack speed]
+80	
+[add stuck]
+1	
+[anti evil]
+602	
+[need material]
+3285	1200	
+[/need material]
+
+[price]
+126000	
+[add price]
+-126000	
+[repair price]
+100800	
+[value]
+100800	
+[equipment physical attack]
+602	505	
+[equipment magical attack]
+634	532	
+[separate attack]
+397	255	
+[physical critical hit]
+2	
+[magical critical hit]
+2	
+[skill levelup]
+`[priest]`
+125	2	
+[/skill levelup]
+
+[dark attack]
+10	
+[icon]
+`Item/weapon/priest/scythe.img`
+71	
+[field image]
+`Item/field_weapon.img`
+14	
+[equipment type]
+`[weapon]`
+23	
+[animation job]
+`[priest]`
+
+[variation]
+4	3	
+[layer variation]
+200	`scythed`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`scythec`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[animation job]
+`[at priest]`
+
+[variation]
+4	3	
+[layer variation]
+2790	`at_scythec`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_scythex`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+200	`at_scythed`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[sub type]
+3	
+[move wav]
+`SCYTHE_TOUCH`
+
+[durability]
+45	
+[weight]
+2800	
+[item group name]
+`scythe`
+
+[cool time]
+10000	
+[skill data up]
+`[priest]`
+125	`[all]`
+`[level]`
+1	`+`
+4	
+[/skill data up]
+
+[if]
+
+[target death]
+1	
+[/if]
+
+[then]
+
+[target]
+`enemy`
+-1	
+[probability]
+20	
+[passive object]
+48305	0	0	20	0	0	``
+
+[/passive object]
+
+[/then]
+
+[item aura]
+`magical critical hit rate`
+`+`
+7	300	
+[/item aura]
+

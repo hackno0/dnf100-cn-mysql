@@ -1,0 +1,52 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025778>`}	
+[explain]
+{8=`<13::chn_explain_490025778>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025778>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/IconStackable.img`
+5	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`IRON_TOUCH`
+
+[expiration date]
+`2022-05-10 06:00:00`
+
+[booster info]
+
+[cera]
+1	1	1000	1	
+[/cera]
+
+[/booster info]
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[hide booster info]
+1	

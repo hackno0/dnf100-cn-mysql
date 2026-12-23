@@ -1,0 +1,185 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710902>`}	
+[explain]
+{8=`<13::chn_explain_490710902>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710902>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+750	
+[icon mark]
+`Item/IconMark_cn.img`
+163	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[default select auto job and growType]
+1	
+[booster category num]
+1	16	
+[booster selection num]
+0	
+[booster select category]
+0	0	
+[avatar]
+401550309	1	3	0	401560225	1	3	0	401570186	1	3	0	401520212	1	3	0	401500275	1	3	0	401530200	1	3	0	401510238	1	3	0	401540239	1	3	0	401580103	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[avatar]
+412550304	1	3	0	412560215	1	3	0	412570171	1	3	0	412520214	1	3	0	412500257	1	3	0	412530197	1	3	0	412510229	1	3	0	412540234	1	3	0	412580099	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[avatar]
+403550273	1	3	0	403560191	1	3	0	403570158	1	3	0	403520185	1	3	0	403500237	1	3	0	403530171	1	3	0	403510211	1	3	0	403540211	1	3	0	403580099	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[avatar]
+402550280	1	3	0	402560193	1	3	0	402570149	1	3	0	402520191	1	3	0	402500240	1	3	0	402530174	1	3	0	402510210	1	3	0	402540214	1	3	0	402580093	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[avatar]
+404550279	1	3	0	404560193	1	3	0	404570160	1	3	0	404520188	1	3	0	404500240	1	3	0	404530174	1	3	0	404510213	1	3	0	404540214	1	3	0	404580092	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+5	0	
+[avatar]
+405550277	1	3	0	405560189	1	3	0	405570149	1	3	0	405520186	1	3	0	405500235	1	3	0	405530169	1	3	0	405510206	1	3	0	405540209	1	3	0	405580095	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+6	0	
+[avatar]
+407550288	1	3	0	407560205	1	3	0	407570171	1	3	0	407520199	1	3	0	407500252	1	3	0	407530186	1	3	0	407510225	1	3	0	407540225	1	3	0	407580100	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+7	0	
+[avatar]
+406550295	1	3	0	406560204	1	3	0	406570159	1	3	0	406520200	1	3	0	406500251	1	3	0	406530182	1	3	0	406510219	1	3	0	406540224	1	3	0	406580089	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+8	0	
+[avatar]
+408550270	1	3	0	408560186	1	3	0	408570158	1	3	0	408520181	1	3	0	408500238	1	3	0	408530167	1	3	0	408510206	1	3	0	408540207	1	3	0	408580100	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+9	0	
+[avatar]
+415550344	1	3	0	415560276	1	3	0	415570247	1	3	0	415520270	1	3	0	415500304	1	3	0	415530271	1	3	0	415510283	1	3	0	415540288	1	3	0	415580120	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+10	0	
+[avatar]
+409550278	1	3	0	409560192	1	3	0	409570149	1	3	0	409520189	1	3	0	409500240	1	3	0	409530171	1	3	0	409510208	1	3	0	409540175	1	3	0	409580093	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+11	0	
+[avatar]
+413550413	1	3	0	413560334	1	3	0	413570300	1	3	0	413520326	1	3	0	413500374	1	3	0	413530318	1	3	0	413510347	1	3	0	413540351	1	3	0	413580162	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+12	0	
+[avatar]
+414550363	1	3	0	414560299	1	3	0	414570277	1	3	0	414520287	1	3	0	414500330	1	3	0	414530288	1	3	0	414510313	1	3	0	414540314	1	3	0	414580151	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+13	0	
+[avatar]
+416550301	1	3	0	416560239	1	3	0	416570222	1	3	0	416520235	1	3	0	416500265	1	3	0	416530238	1	3	0	416510251	1	3	0	416540253	1	3	0	416580123	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+14	0	
+[avatar]
+401550309	1	3	0	401560225	1	3	0	401570186	1	3	0	401520212	1	3	0	401500275	1	3	0	401530200	1	3	0	401510238	1	3	0	401540239	1	3	0	401580103	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster select category]
+15	0	
+[avatar]
+406550295	1	3	0	406560204	1	3	0	406570159	1	3	0	406520200	1	3	0	406500251	1	3	0	406530182	1	3	0	406510219	1	3	0	406540224	1	3	0	406580089	1	3	0	
+[/avatar]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_0>`}	{8=`<13::booster_category_1>`}	{8=`<13::booster_category_2>`}	{8=`<13::booster_category_4>`}	{8=`<13::booster_category_5>`}	{8=`<13::booster_category_7>`}	{8=`<13::booster_category_8>`}	{8=`<13::booster_category_10>`}	{8=`<13::booster_category_11>`}	{8=`<13::booster_category_13>`}	{8=`<13::booster_category_14>`}	{8=`<13::booster_category_15>`}	{8=`<13::booster_category_72>`}	{8=`<13::booster_category_73>`}	{8=`<13::booster_category_92>`}	{8=`<13::booster_category_19>`}	{8=`<13::booster_category_20>`}	
+[/booster category name]
+
+[need material]
+490710872	8	
+[/need material]
+
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+

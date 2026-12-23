@@ -1,0 +1,43 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_7007>`}	
+[grade]
+`[title]`
+
+[limit dungeon index]
+291100339	291100340	291100341	291100342	291100343	291100344	291100345	291100346	291100347	291100348	291100349	291100350	291100351	291100352	291100353	291100354	291100355	291100356	291100357	291100358	291100359	291100360	291100361	291100362	291100363	291100364	
+[/limit dungeon index]
+
+[check count]
+100	
+[/check count]
+
+[level]
+95	10000	
+[type]
+`[hunt monster]`
+
+[sub type]
+-1	
+[int data]
+-1	-1	-5	1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+100331744	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_fiendwar_condition_7007>`}	
+[condition data]
+0	{8=`<11::condition_data_6593>`}	
+[/condition data]
+

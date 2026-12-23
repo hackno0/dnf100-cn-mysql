@@ -1,0 +1,207 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026121>`}	
+[explain]
+{8=`<13::chn_explain_490026121>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026121>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+100	
+[icon]
+`Item/stackable/consumption.img`
+2651	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[default select auto growType]
+1	
+[booster category num]
+2	4	5	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+10615879	1	10615874	1	10615869	1	10615864	1	10615859	1	10615854	1	10615849	1	10615844	1	10615839	1	10615834	1	10615829	1	10615824	1	10615819	1	10615814	1	10615809	1	10615804	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	1	
+[stackable]
+10615877	1	10615872	1	10615867	1	10615862	1	10615857	1	10615852	1	10615847	1	10615842	1	10615837	1	10615832	1	10615827	1	10615822	1	10615817	1	10615812	1	10615807	1	10615802	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	2	
+[stackable]
+10615880	1	10615875	1	10615870	1	10615865	1	10615860	1	10615855	1	10615850	1	10615845	1	10615840	1	10615835	1	10615830	1	10615825	1	10615820	1	10615815	1	10615810	1	10615805	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	3	
+[stackable]
+10615878	1	10615873	1	10615868	1	10615863	1	10615858	1	10615853	1	10615848	1	10615843	1	10615838	1	10615833	1	10615828	1	10615823	1	10615818	1	10615813	1	10615808	1	10615803	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	4	
+[stackable]
+10615876	1	10615871	1	10615866	1	10615861	1	10615856	1	10615851	1	10615846	1	10615841	1	10615836	1	10615831	1	10615826	1	10615821	1	10615816	1	10615811	1	10615806	1	10615801	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[stackable]
+10615934	1	10615929	1	10615924	1	10615919	1	10615914	1	10615909	1	10615904	1	10615899	1	10615894	1	10615889	1	10615884	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	1	
+[stackable]
+10615932	1	10615927	1	10615922	1	10615917	1	10615912	1	10615907	1	10615902	1	10615897	1	10615892	1	10615887	1	10615882	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	2	
+[stackable]
+10615935	1	10615930	1	10615925	1	10615920	1	10615915	1	10615910	1	10615905	1	10615900	1	10615895	1	10615890	1	10615885	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	3	
+[stackable]
+10615933	1	10615928	1	10615923	1	10615918	1	10615913	1	10615908	1	10615903	1	10615898	1	10615893	1	10615888	1	10615883	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	4	
+[stackable]
+10615931	1	10615926	1	10615921	1	10615916	1	10615911	1	10615906	1	10615901	1	10615896	1	10615891	1	10615886	1	10615881	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[stackable]
+10616004	1	10615999	1	10615994	1	10615989	1	10615984	1	10615979	1	10615974	1	10615969	1	10615964	1	10615959	1	10615954	1	10615949	1	10615944	1	10615939	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	1	
+[stackable]
+10616002	1	10615997	1	10615992	1	10615987	1	10615982	1	10615977	1	10615972	1	10615967	1	10615962	1	10615957	1	10615952	1	10615947	1	10615942	1	10615937	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	2	
+[stackable]
+10616005	1	10616000	1	10615995	1	10615990	1	10615985	1	10615980	1	10615975	1	10615970	1	10615965	1	10615960	1	10615955	1	10615950	1	10615945	1	10615940	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	3	
+[stackable]
+10616003	1	10615998	1	10615993	1	10615988	1	10615983	1	10615978	1	10615973	1	10615968	1	10615963	1	10615958	1	10615953	1	10615948	1	10615943	1	10615938	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	4	
+[stackable]
+10616001	1	10615996	1	10615991	1	10615986	1	10615981	1	10615976	1	10615971	1	10615966	1	10615961	1	10615956	1	10615951	1	10615946	1	10615941	1	10615936	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[stackable]
+10616069	1	10616064	1	10616059	1	10616054	1	10616049	1	10616044	1	10616039	1	10616034	1	10616029	1	10616024	1	10616019	1	10616014	1	10616009	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	1	
+[stackable]
+10616067	1	10616062	1	10616057	1	10616052	1	10616047	1	10616042	1	10616037	1	10616032	1	10616027	1	10616022	1	10616017	1	10616012	1	10616007	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	2	
+[stackable]
+10616070	1	10616065	1	10616060	1	10616055	1	10616050	1	10616045	1	10616040	1	10616035	1	10616030	1	10616025	1	10616020	1	10616015	1	10616010	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	3	
+[stackable]
+10616068	1	10616063	1	10616058	1	10616053	1	10616048	1	10616043	1	10616038	1	10616033	1	10616028	1	10616023	1	10616018	1	10616013	1	10616008	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	4	
+[stackable]
+10616066	1	10616061	1	10616056	1	10616051	1	10616046	1	10616041	1	10616036	1	10616031	1	10616026	1	10616021	1	10616016	1	10616011	1	10616006	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_1>`}	{8=`<13::booster_category_10_1>`}	{8=`<13::booster_category_10_2>`}	{8=`<13::booster_category_10_3>`}	{8=`<13::booster_category_10_4>`}	{8=`<13::booster_category_defaulttext_7>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	
+[/booster category name]
+

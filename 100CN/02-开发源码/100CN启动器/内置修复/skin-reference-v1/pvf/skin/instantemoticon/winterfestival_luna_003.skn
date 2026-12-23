@@ -1,0 +1,27 @@
+#PVF_File
+
+[type]
+`instant emoticon`
+
+[name]
+{8=`<30::10061_name>`}	
+[title]
+{8=`<30::cn100_10063_title>`}
+
+[explain]
+{8=`<30::cn100_10063_explain>`}
+
+[category]
+{8=`<30::10061_category>`}	
+[icon]
+`Item/stackable/consumption_event.img`
+102	
+[string data]
+`Interface2/InstantEmoticon/Emoticon/2019WinterFestival_emoticon.img`
+
+[/string data]
+
+[int data]
+3	
+[/int data]
+

@@ -1,0 +1,111 @@
+#PVF_File
+
+[dungeon list]
+0	0	5420	0	0	5419	0	0	5418	0	0	5417	0	1	5416	1	0	5426	1	0	5425	1	0	5424	1	0	5423	1	1	5422	2	0	5440	2	0	5439	2	0	5438	2	0	5437	2	1	5436	4	1	100000225	4	0	100000226	4	0	100000227	4	0	100000228	4	0	100000229	6	0	100002674	6	0	100002673	6	0	100002672	6	0	100002671	6	1	100002670	
+[/dungeon list]
+
+[hidden dungeon]
+0	5421	1000	1	5427	1000	2	5441	1000	4	100000230	1000	6	100002675	1000	
+[/hidden dungeon]
+
+[party member count]
+0	1	1	1	2	1	4	1	6	1	
+[/party member count]
+
+[recruiting area]
+67	1	891	291	
+[waiting area]
+67	2	468	208	
+[limit time]
+3000	
+[incount dungeon index]
+5428	
+[movie time]
+74	
+[limit daily enter count]
+1	
+[limit weekly enter count]
+1	
+[need fatigue]
+30	
+[disconnect wait time]
+300	
+[disconnect retry item]
+10310974	
+[sword dungeon buff rate]
+15	
+[shield dungeon buff rate]
+15	
+[challenge sword dungeon buff rate]
+30	
+[challenge shield dungeon buff rate]
+30	
+[reward group data info]
+
+[reward group items]
+0	0	1	10310783	4	5000	0	1	10310783	5	5000	1	0	10310786	15	10000	2	1	10310786	1	5000	2	1	10310786	2	5000	3	0	-1	0	9372	3	1	10310788	1	500	
+[/reward group items]
+
+[reward group items]
+1	0	0	-1	0	1000	0	1	10310783	1	6300	0	0	10310785	1	2025	0	1	10311604	1	675	2	1	10310786	1	10000	
+[/reward group items]
+
+[reward group items]
+2	0	1	10310783	2	3000	0	1	10310783	3	7000	1	0	10310786	9	10000	2	1	10310786	1	10000	3	0	-1	0	9622	3	1	10310788	1	300	
+[/reward group items]
+
+[reward group items]
+3	0	1	10315231	4	5000	0	1	10315231	5	5000	1	0	10310786	15	5000	1	1	10315236	1	5000	3	0	-1	0	9372	3	1	10310788	1	500	
+[/reward group items]
+
+[reward group items]
+4	0	0	-1	0	1000	0	1	10315231	1	4500	0	0	10310785	1	3825	0	1	10311604	1	675	
+[/reward group items]
+
+[reward group items]
+6	0	1	10310783	4	5000	0	1	10310783	5	5000	1	0	10310786	15	10000	2	1	10310786	1	5000	2	1	10310786	2	5000	3	0	-1	0	9372	3	1	10310788	1	500	
+[/reward group items]
+
+[/reward group data info]
+
+[reward datas]
+
+[reward data list]
+0	0	
+[/reward data list]
+
+[reward data list]
+1	0	1	
+[/reward data list]
+
+[reward data list]
+2	2	
+[/reward data list]
+
+[reward data list]
+4	3	4	
+[/reward data list]
+
+[reward data list]
+6	0	
+[/reward data list]
+
+[/reward datas]
+
+[limit level]
+0	95	1	95	2	95	4	100	6	95	
+[/limit level]
+
+[reward preview info]
+
+[item info]
+0	10315226	10315227	490017284	
+[item info]
+1	10315228	10315229	490017284	
+[item info]
+2	10315226	10315227	490017284	
+[item info]
+4	10314857	10314859	10314856	10315228	10315229	10315230	
+[item info]
+6	10315226	10315227	490017284	
+[/reward preview info]

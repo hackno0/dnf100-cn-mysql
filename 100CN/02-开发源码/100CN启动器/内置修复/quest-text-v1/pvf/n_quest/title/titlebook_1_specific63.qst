@@ -1,0 +1,37 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_6572>`}	
+[grade]
+`[title]`
+
+[check count]
+300	
+[/check count]
+
+[level]
+10	10000	
+[type]
+`[use item]`
+
+[int data]
+24	7141	1	7146	1	7151	1	7156	1	7192	1	7629	1	7118	1	7123	1	7128	1	7133	1	7136	1	7113	1	10001199	1	10001205	1	10001204	1	10001200	1	10001203	1	10001219	1	10001206	1	10001197	1	10001201	1	10001198	1	10001202	1	10001207	1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+26680	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_condition_message_6572>`}	
+[condition data]
+0	{8=`<11::condition_data_6572>`}	
+[/condition data]
+

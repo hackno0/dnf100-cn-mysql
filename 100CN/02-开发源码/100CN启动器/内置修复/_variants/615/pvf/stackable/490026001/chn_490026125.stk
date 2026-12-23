@@ -1,0 +1,85 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026125>`}	
+[explain]
+{8=`<13::chn_explain_490026125>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026125>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+100	
+[icon]
+`Item/stackable/consumption.img`
+2651	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[booster category num]
+1	5	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+10615514	1	10615509	1	10615504	1	10615499	1	10615494	1	10615489	1	10615484	1	10615479	1	10615474	1	10615469	1	10615464	1	10615459	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[stackable]
+10615512	1	10615507	1	10615502	1	10615497	1	10615492	1	10615487	1	10615482	1	10615477	1	10615472	1	10615467	1	10615462	1	10615457	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[stackable]
+10615515	1	10615510	1	10615505	1	10615500	1	10615495	1	10615490	1	10615485	1	10615480	1	10615475	1	10615470	1	10615465	1	10615460	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[stackable]
+10615513	1	10615508	1	10615503	1	10615498	1	10615493	1	10615488	1	10615483	1	10615478	1	10615473	1	10615468	1	10615463	1	10615458	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[stackable]
+10615511	1	10615506	1	10615501	1	10615496	1	10615491	1	10615486	1	10615481	1	10615476	1	10615471	1	10615466	1	10615461	1	10615456	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_7>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	
+[/booster category name]
+

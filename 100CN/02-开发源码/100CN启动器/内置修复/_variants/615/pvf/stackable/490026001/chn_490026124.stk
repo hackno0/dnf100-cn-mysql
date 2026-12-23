@@ -1,0 +1,85 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026124>`}	
+[explain]
+{8=`<13::chn_explain_490026124>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026124>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+100	
+[icon]
+`Item/stackable/consumption.img`
+2651	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[booster category num]
+1	5	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+10615454	1	10615449	1	10615444	1	10615439	1	10615434	1	10615429	1	10615424	1	10615419	1	10615414	1	10615409	1	10615404	1	10615399	1	10615394	1	10615389	1	10615384	1	10615379	1	10615374	1	10615369	1	10615364	1	10615359	1	10615354	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[stackable]
+10615452	1	10615447	1	10615442	1	10615437	1	10615432	1	10615427	1	10615422	1	10615417	1	10615412	1	10615407	1	10615402	1	10615397	1	10615392	1	10615387	1	10615382	1	10615377	1	10615372	1	10615367	1	10615362	1	10615357	1	10615352	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[stackable]
+10615455	1	10615450	1	10615445	1	10615440	1	10615435	1	10615430	1	10615425	1	10615420	1	10615415	1	10615410	1	10615405	1	10615400	1	10615395	1	10615390	1	10615385	1	10615380	1	10615375	1	10615370	1	10615365	1	10615360	1	10615355	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[stackable]
+10615453	1	10615448	1	10615443	1	10615438	1	10615433	1	10615428	1	10615423	1	10615418	1	10615413	1	10615408	1	10615403	1	10615398	1	10615393	1	10615388	1	10615383	1	10615378	1	10615373	1	10615368	1	10615363	1	10615358	1	10615353	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[stackable]
+10615451	1	10615446	1	10615441	1	10615436	1	10615431	1	10615426	1	10615421	1	10615416	1	10615411	1	10615406	1	10615401	1	10615396	1	10615391	1	10615386	1	10615381	1	10615376	1	10615371	1	10615366	1	10615361	1	10615356	1	10615351	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_7>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	
+[/booster category name]
+

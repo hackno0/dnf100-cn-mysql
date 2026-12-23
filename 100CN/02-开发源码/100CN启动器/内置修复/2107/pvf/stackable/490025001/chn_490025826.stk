@@ -1,0 +1,65 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025826>`}	
+[explain]
+{8=`<13::chn_explain_490025826>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025826>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+75	
+[cool time]
+1000	
+[icon]
+`Item/stackable/consumption.img`
+1639	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[etc]`
+1	
+[move wav]
+`PAPER_TOUCH`
+
+[action type]
+`[second awaken clear]`
+0	1	
+[/action type]
+
+[use action packet]
+1	
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+

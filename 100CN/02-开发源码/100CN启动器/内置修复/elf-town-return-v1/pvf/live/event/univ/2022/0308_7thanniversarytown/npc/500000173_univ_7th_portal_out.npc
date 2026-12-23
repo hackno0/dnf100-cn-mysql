@@ -1,0 +1,47 @@
+#PVF_File
+
+[small face]
+`Map/Npc/NpcFace04.img`
+73	
+[big face]
+`Map/Npc/NpcFace03.img`
+30	
+[popup face]
+`Map/Npc/NpcFace04.img`
+73	
+[field animation]
+`Animation/ElfTown_Teleport_normal.ani`
+
+[look around]
+0	
+[field wav]
+`R_NPC_ARWEN_AMB`
+
+[popup wav]
+`R_NPC_ARWEN_TK`
+`R_NPC_ARWEN_FW`
+
+[field role]
+
+[name]
+{8=`<8::field_role_name_11>`}	
+[img]
+`Interface2/popup_menu/popup_icon_npc.img`
+25	
+[/field role]
+
+[role]
+`[exit town]`
+0	
+[/role]
+
+[click area]
+21	22	8	95	0	0	0	0	
+[name]
+{8=`<8::name_fairy>`}	
+[field name]
+{8=`<8::name_fairy>`}	
+[balloon message]
+{8=`<8::ballon_fairy_3>`}	5000	5000	{8=`<8::ballon_fairy_4>`}	5000	5000	{8=`<8::ballon_fairy_5>`}	5000	5000	
+[/balloon message]
+

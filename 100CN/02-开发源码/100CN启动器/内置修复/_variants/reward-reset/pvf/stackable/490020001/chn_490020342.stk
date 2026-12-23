@@ -1,0 +1,56 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490020342>`}	
+[explain]
+{8=`<13::chn_explain_490020342>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490020342>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+1629	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+30	
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`CLOTH_TOUCH`
+
+[expiration date]
+`2021-06-03 06:00:00`
+
+[action type]
+`[add dungeon special reward count]`
+100000178	2	
+[/action type]
+
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[action usable place]
+`[seria room]`
+`[village]`
+
+[/action usable place]
+

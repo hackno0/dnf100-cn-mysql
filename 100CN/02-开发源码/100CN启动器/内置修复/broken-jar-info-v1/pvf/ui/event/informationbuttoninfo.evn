@@ -1,0 +1,8059 @@
+#PVF_File
+
+[info]
+
+[id]
+0	
+[imageStartIndex]
+1	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_000>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+1	
+[imageStartIndex]
+4	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_001>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+2	
+[imageStartIndex]
+7	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_002>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+4	
+[imageStartIndex]
+13	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_004>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+5	
+[imageStartIndex]
+16	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_005>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+6	
+[imageStartIndex]
+19	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+7	
+[imageStartIndex]
+22	
+[arr visible option]
+1	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_007>`}	
+[group]
+255	
+[/info]
+
+[info]
+
+[id]
+8	
+[imageStartIndex]
+25	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+9	
+[imageStartIndex]
+31	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_009>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+10	
+[imageStartIndex]
+28	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_010>`}	
+[/info]
+
+[info]
+
+[id]
+12	
+[imageStartIndex]
+37	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+13	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_013>`}	
+[/info]
+
+[info]
+
+[id]
+14	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_013>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+15	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_013>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+16	
+[imageStartIndex]
+1	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_016>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+17	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_017>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+18	
+[imageStartIndex]
+43	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_018>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+19	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_019>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+20	
+[imageStartIndex]
+46	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_020>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+21	
+[imageStartIndex]
+46	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_021>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+25	
+[imageStartIndex]
+58	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_045>`}	
+[tooltip]
+`disable`
+{8=`<20::info_tooltip_enable_045>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+26	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_026>`}	
+[group]
+0	
+[/info]
+
+[info]
+
+[id]
+27	
+[imageStartIndex]
+79	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+28	
+[imageStartIndex]
+40	
+[group]
+0	
+[/info]
+
+[info]
+
+[id]
+29	
+[imageStartIndex]
+85	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+31	
+[imageStartIndex]
+94	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+32	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_032>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+33	
+[imageStartIndex]
+91	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_033>`}	
+[group]
+0	
+[/info]
+
+[info]
+
+[id]
+34	
+[imageStartIndex]
+97	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_034>`}	
+[tooltip]
+`disable`
+{8=`<20::info_tooltip_enable_034>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+35	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_035>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+36	
+[imageStartIndex]
+100	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_036>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+37	
+[imageStartIndex]
+106	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+38	
+[imageStartIndex]
+109	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_038>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+39	
+[imageStartIndex]
+40	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+40	
+[imageStartIndex]
+1	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+41	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_040>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+43	
+[imageStartIndex]
+46	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+44	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_044>`}	
+[group]
+0	
+[/info]
+
+[info]
+
+[id]
+45	
+[imageStartIndex]
+115	
+[tooltip]
+`enable`
+{8=`<20::starter_server_info_title>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+46	
+[imageStartIndex]
+58	
+[/info]
+
+[info]
+
+[id]
+47	
+[imageStartIndex]
+238	
+[tooltip]
+`enable`
+{8=`<20::dnf_study_event_01>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+48	
+[imageStartIndex]
+115	
+[tooltip]
+`enable`
+{8=`<20::event_server_info_title>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+49	
+[imageStartIndex]
+118	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_046>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+51	
+[imageStartIndex]
+40	
+[tooltip]
+`enable`
+{8=`<20::event_minority_tooltip_01>`}	
+[tooltip]
+`disable`
+{8=`<20::event_minority_tooltip_02>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+52	
+[imageStartIndex]
+58	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_059>`}	
+[tooltip]
+`disable`
+{8=`<20::info_tooltip_disable_059>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+53	
+[imageStartIndex]
+124	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_048>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+54	
+[imageStartIndex]
+58	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_045>`}	
+[tooltip]
+`disable`
+{8=`<20::info_tooltip_enable_045>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+55	
+[imageStartIndex]
+127	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_049>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+56	
+[imageStartIndex]
+130	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_050>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+58	
+[imageStartIndex]
+139	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_058>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+74	
+[event]
+184	
+[em]
+184	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+820	
+[tooltip]
+`enable`
+{8=`<20::SlotMachineEvent_05>`}	
+[tooltip]
+`disbale`
+{8=`<20::SlotMachineEvent_05>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+75	
+[imageStartIndex]
+187	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_check_security>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_check_security>`}	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+76	
+[event]
+106	
+[em]
+106	
+[imageStartIndex]
+190	
+[tooltip]
+`enable`
+{8=`<23::event_list_bingo_title_02>`}	
+[tooltip]
+`disbale`
+{8=`<23::event_list_bingo_title_02>`}	
+[group]
+3	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+77	
+[imageStartIndex]
+193	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_collaboration_coupon_event>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_collaboration_coupon_event>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+78	
+[imageStartIndex]
+196	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_kunoichi_level_up_event>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_kunoichi_level_up_event>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+79	
+[imageStartIndex]
+199	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_9th_year_minigame_event>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_9th_year_minigame_event>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+80	
+[imageStartIndex]
+205	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_pcroom_attdend_event>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_pcroom_attdend_event>`}	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+81	
+[imageStartIndex]
+229	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_crack_of_dimension_01>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_crack_of_dimension_01>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+82	
+[imageStartIndex]
+223	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_daily_challenge_00>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_daily_challenge_00>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+83	
+[imageStartIndex]
+226	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_daily_challenge_01>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_daily_challenge_01>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+85	
+[imageStartIndex]
+214	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_payback_event>`}	
+[tooltip]
+`disbale`
+{8=`<20::info_tooltip_payback_event>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+86	
+[imageStartIndex]
+232	
+[tooltip]
+`enable`
+{8=`<20::unique_rental_event>`}	
+[tooltip]
+`disbale`
+{8=`<20::unique_rental_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+92	
+[imageStartIndex]
+544	
+[em]
+221	
+[tooltip]
+`enable`
+{8=`<20::14th_Birth_day_event_name>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+94	
+[imageStartIndex]
+193	
+[tooltip]
+`enable`
+{8=`<20::weekend_bonus_gift_ui_text00>`}	
+[em]
+239	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+95	
+[imageStartIndex]
+262	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+98	
+[imageStartIndex]
+271	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+99	
+[imageStartIndex]
+280	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+100	
+[imageStartIndex]
+46	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_053>`}	
+[em]
+262	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+101	
+[imageStartIndex]
+283	
+[tooltip]
+`enable`
+{8=`<20::callagetest_event_infobutton_title>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+102	
+[imageStartIndex]
+43	
+[tooltip]
+`enable`
+{8=`<20::callagetest_event_infobutton_title>`}	
+[em]
+285	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+103	
+[imageStartIndex]
+295	
+[tooltip]
+`enable`
+{8=`<20::changecharacer_event_infobutton_title>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+105	
+[imageStartIndex]
+58	
+[tooltip]
+`enable`
+{8=`<20::at_mage_show_time>`}	
+[em]
+292	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+106	
+[event]
+290	
+[link popupwindow type]
+`event gift window`
+0	0	
+[imageStartIndex]
+304	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+111	
+[event]
+309	
+[link popupwindow type]
+`egg watch event window`
+0	0	
+[imageStartIndex]
+319	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_111>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+112	
+[event]
+308	
+[em]
+308	
+[link popupwindow type]
+`weekly attendance`
+0	0	
+[imageStartIndex]
+403	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+115	
+[imageStartIndex]
+328	
+[tooltip]
+`enable`
+{8=`<20::stackable_use_111>`}	
+[link popupwindow type]
+`stackable item use alram`
+0	0	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+117	
+[event]
+-2	
+[em]
+314	
+[imageStartIndex]
+193	
+[tooltip]
+`enable`
+``
+
+[link popupwindow type]
+`weekend time point`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+118	
+[imageStartIndex]
+331	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+119	
+[em]
+315	
+[imageStartIndex]
+334	
+[tooltip]
+`enable`
+``
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+120	
+[event]
+-2	
+[em]
+317	
+[imageStartIndex]
+337	
+[tooltip]
+`enable`
+``
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+121	
+[event]
+321	
+[em]
+321	
+[imageStartIndex]
+346	
+[tooltip]
+`enable`
+``
+
+[link popupwindow type]
+`random upgrade event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+123	
+[event]
+323	
+[em]
+323	
+[imageStartIndex]
+262	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+125	
+[event]
+327	
+[em]
+327	
+[imageStartIndex]
+364	
+[link popupwindow type]
+`card pick event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+126	
+[imageStartIndex]
+340	
+[tooltip]
+`enable`
+{8=`<20::mission_open>`}	
+[/info]
+
+[info]
+
+[id]
+127	
+[imageStartIndex]
+343	
+[tooltip]
+`enable`
+{8=`<20::mission_clear>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+128	
+[imageStartIndex]
+340	
+[tooltip]
+`enable`
+{8=`<20::mission_new>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+130	
+[imageStartIndex]
+58	
+[em]
+331	
+[event]
+-2	
+[link popupwindow type]
+`attendance daily event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+134	
+[imageStartIndex]
+28	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_010>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+137	
+[imageStartIndex]
+379	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_137>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+138	
+[imageStartIndex]
+265	
+[em]
+340	
+[event]
+-2	
+[tooltip]
+`enable`
+``
+
+[link popupwindow type]
+`target user levelup event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+140	
+[imageStartIndex]
+385	
+[event]
+345	
+[em]
+345	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+141	
+[event]
+343	
+[em]
+343	
+[imageStartIndex]
+394	
+[link popupwindow type]
+`refill TOG`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+142	
+[event]
+346	
+[em]
+346	
+[imageStartIndex]
+391	
+[link popupwindow type]
+`april fools day attendance`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+143	
+[imageStartIndex]
+388	
+[event]
+4122	
+[em]
+4122	
+[link popupwindow type]
+`Keep Calm And Rodeo`
+0	10000	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+144	
+[imageStartIndex]
+397	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_144>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+145	
+[imageStartIndex]
+325	
+[event]
+350	
+[em]
+350	
+[link popupwindow type]
+`hell party dungeon event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+146	
+[imageStartIndex]
+400	
+[event]
+351	
+[em]
+351	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+147	
+[imageStartIndex]
+409	
+[event]
+356	
+[em]
+356	
+[link popupwindow type]
+`Sing Miku`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+148	
+[imageStartIndex]
+406	
+[event]
+355	
+[em]
+355	
+[link popupwindow type]
+`mentoring event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+150	
+[imageStartIndex]
+418	
+[event]
+364	
+[em]
+364	
+[link popupwindow type]
+`quiz participate event`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+153	
+[imageStartIndex]
+433	
+[tooltip]
+`enable`
+{8=`<20::account_friend_information01>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+155	
+[event]
+405	
+[em]
+405	
+[imageStartIndex]
+436	
+[link popupwindow type]
+`fishing event window`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+156	
+[event]
+368	
+[em]
+368	
+[imageStartIndex]
+265	
+[link popupwindow type]
+`jrun event reward`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+157	
+[event]
+368	
+[em]
+368	
+[imageStartIndex]
+265	
+[link popupwindow type]
+`jrun event calendar`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+158	
+[event]
+851	
+[em]
+851	
+[imageStartIndex]
+445	
+[link popupwindow type]
+`levelup booster course event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+160	
+[event]
+-2	
+[em]
+369	
+[imageStartIndex]
+262	
+[link popupwindow type]
+`proper dungeon point`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+161	
+[event]
+407	
+[em]
+407	
+[imageStartIndex]
+454	
+[link popupwindow type]
+`lost socks`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+162	
+[imageStartIndex]
+457	
+[tooltip]
+`enable`
+{8=`<20::TowerOfDazzlement18>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+163	
+[event]
+370	
+[em]
+370	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+283	
+[link popupwindow type]
+`matryoshka`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1133	
+[event]
+2391	
+[em]
+2391	
+[imageStartIndex]
+448	
+[link popupwindow type]
+`detective dungeon window`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1134	
+[event]
+2390	
+[em]
+2390	
+[imageStartIndex]
+451	
+[link popupwindow type]
+`arad detective office window`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+164	
+[event]
+371	
+[em]
+371	
+[imageStartIndex]
+463	
+[link popupwindow type]
+`buff card event window`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+169	
+[event]
+372	
+[em]
+372	
+[imageStartIndex]
+265	
+[link popupwindow type]
+`grow character event window`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+170	
+[event]
+373	
+[em]
+373	
+[imageStartIndex]
+478	
+[link popupwindow type]
+`winter festival`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+173	
+[imageStartIndex]
+226	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_60>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+174	
+[event]
+375	
+[em]
+375	
+[imageStartIndex]
+460	
+[link popupwindow type]
+`item save event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+177	
+[imageStartIndex]
+508	
+[event]
+416	
+[em]
+416	
+[link popupwindow type]
+`rezero attendance event window`
+0	0	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+175	
+[event]
+376	
+[em]
+376	
+[imageStartIndex]
+493	
+[link popupwindow type]
+`rock paper scissors dungeon event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+178	
+[event]
+379	
+[em]
+379	
+[imageStartIndex]
+514	
+[link popupwindow type]
+`harlem ball event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+180	
+[imageStartIndex]
+319	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+184	
+[imageStartIndex]
+535	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+187	
+[imageStartIndex]
+526	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_61>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+188	
+[imageStartIndex]
+4	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_001>`}	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+189	
+[event]
+381	
+[em]
+381	
+[imageStartIndex]
+550	
+[arr visible option]
+1	
+[link popupwindow type]
+`arad royal rumble event`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+190	
+[event]
+430	
+[em]
+430	
+[imageStartIndex]
+553	
+[arr visible option]
+1	
+[link popupwindow type]
+`arad royal rumble pcroom promotion`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+191	
+[event]
+382	
+[em]
+382	
+[imageStartIndex]
+55	
+[arr visible option]
+1	
+[link popupwindow type]
+`arad royal rumble event ranking`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_382>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+192	
+[event]
+383	
+[em]
+383	
+[imageStartIndex]
+559	
+[link popupwindow type]
+`hangeulday event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+193	
+[event]
+384	
+[em]
+384	
+[imageStartIndex]
+562	
+[link popupwindow type]
+`imperial calendar 2019`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+194	
+[event]
+434	
+[em]
+434	
+[imageStartIndex]
+238	
+[link popupwindow type]
+`college test 2019`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+198	
+[imageStartIndex]
+568	
+[tooltip]
+`enable`
+{8=`<20::DMarket_PassedIn_noti>`}	
+[tooltip]
+`disable`
+{8=`<20::DMarket_PassedIn_noti_disable>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+199	
+[event]
+455	
+[em]
+455	
+[imageStartIndex]
+601	
+[link popupwindow type]
+`avatar market promotion`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+200	
+[imageStartIndex]
+583	
+[tooltip]
+`enable`
+{8=`<20::CurseOfBloodyfruitinfo00>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+201	
+[event]
+389	
+[em]
+389	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+805	
+[link popupwindow type]
+`research life power event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+210	
+[event]
+438	
+[em]
+438	
+[imageStartIndex]
+628	
+[link popupwindow type]
+`five day attendance event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+211	
+[event]
+439	
+[em]
+439	
+[imageStartIndex]
+238	
+[link popupwindow type]
+`how much event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+207	
+[imageStartIndex]
+625	
+[tooltip]
+`enable`
+{8=`<20::WorldBossInfoBtnTooltip_enable>`}	
+[tooltip]
+`disable`
+{8=`<20::WorldBossInfoBtnTooltip_disable>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+212	
+[event]
+398	
+[em]
+398	
+[imageStartIndex]
+637	
+[link popupwindow type]
+`bitbit8bit event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+213	
+[event]
+440	
+[em]
+440	
+[imageStartIndex]
+634	
+[link popupwindow type]
+`mr colt diary event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+242	
+[event]
+-2	
+[imageStartIndex]
+787	
+[link popupwindow type]
+`new character pass window`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::NewCharPass_Title>`}	
+[tooltip]
+`disable`
+{8=`<20::NewCharPass_Title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+24	
+[imageStartIndex]
+36	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_024>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+30	
+[imageStartIndex]
+88	
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+42	
+[imageStartIndex]
+112	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_041>`}	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+60	
+[event]
+143	
+[em]
+143	
+[imageStartIndex]
+811	
+[link popupwindow type]
+`spec_window_ver2`
+0	0	
+[tooltip]
+`enable`
+{8=`<23::chn_event_220526_Broken_Jar_name>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+61	
+[imageStartIndex]
+148	
+[tooltip]
+`enable`
+{8=`<20::chn_event_dancing_dice>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+62	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+418	
+[tooltip]
+`enable`
+{8=`<20::chn_2017_Earning_Experience_Event>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+68	
+[imageStartIndex]
+46	
+[tooltip]
+`enable`
+{8=`<20::chn_impossible_event_ui_02>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+84	
+[imageStartIndex]
+244	
+[tooltip]
+`enable`
+{8=`<20::chn_event_2019_chunjie_att>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+88	
+[imageStartIndex]
+26	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_051>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+89	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+580	
+[tooltip]
+`enable`
+{8=`<20::chn_190404_gift_box_event>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[event]
+216	
+[em]
+216	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+91	
+[imageStartIndex]
+238	
+[tooltip]
+`enable`
+{8=`<20::chn_short_lived_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+93	
+[imageStartIndex]
+259	
+[tooltip]
+`enable`
+{8=`<20::phantomofupgrade00>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+96	
+[imageStartIndex]
+265	
+[tooltip]
+`enable`
+{8=`<20::chn_levelup_event_ui_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+97	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+592	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+104	
+[imageStartIndex]
+265	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[tooltip]
+`enable`
+{8=`<20::chn_decision_and_decision>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+114	
+[event]
+310	
+[img countryCode]
+`chn`
+
+[em]
+310	
+[tooltip]
+`enable`
+{8=`<20::event_master_road_title>`}	
+[imageStartIndex]
+451	
+[link popupwindow type]
+`dungeon and driver`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+124	
+[event]
+322	
+[em]
+322	
+[imageStartIndex]
+649	
+[link popupwindow type]
+`juice make event machine`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+132	
+[imageStartIndex]
+370	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+135	
+[event]
+336	
+[em]
+336	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+496	
+[link popupwindow type]
+`seria song window`
+0	0	
+[visible button module]
+`[room list]`
+`[dungeon]`
+
+[/visible button module]
+
+[enable button module]
+`[room list]`
+`[dungeon]`
+
+[/enable button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+152	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+193	
+[event]
+366	
+[em]
+366	
+[link popupwindow type]
+`pick or pass event`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+251	
+[event]
+617	
+[em]
+617	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+817	
+[link popupwindow type]
+`legend of bits window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+166	
+[event]
+410	
+[em]
+410	
+[imageStartIndex]
+466	
+[link popupwindow type]
+`fifth_change_week1`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+167	
+[event]
+367	
+[em]
+367	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+668	
+[link popupwindow type]
+`time attendance`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+168	
+[event]
+-2	
+[imageStartIndex]
+427	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+172	
+[event]
+374	
+[em]
+374	
+[imageStartIndex]
+535	
+[link popupwindow type]
+`proper mission`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+179	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+10	
+[event]
+2431	
+[em]
+2431	
+[link popupwindow type]
+`women day event`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+183	
+[event]
+129	
+[em]
+129	
+[imageStartIndex]
+175	
+[link popupwindow type]
+`pick machine renewal event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+186	
+[event]
+425	
+[em]
+425	
+[imageStartIndex]
+541	
+[link popupwindow type]
+`fire work event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+195	
+[event]
+385	
+[em]
+385	
+[imageStartIndex]
+574	
+[link popupwindow type]
+`challenge despair tower window`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_385>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+197	
+[event]
+387	
+[em]
+387	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+769	
+[tooltip]
+`enable`
+{8=`<20::chn_event_snowmage_gift_title>`}	
+[link popupwindow type]
+`play on attendance window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+202	
+[event]
+388	
+[em]
+388	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+148	
+[tooltip]
+`enable`
+{8=`<20::chn_event_100Lv_awaken_event_title>`}	
+[link popupwindow type]
+`next level event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+208	
+[imageStartIndex]
+121	
+[tooltip]
+`enable`
+{8=`<20::event_list_tw_131205_seabottom_title_02>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+228	
+[event]
+604	
+[em]
+604	
+[imageStartIndex]
+715	
+[link popupwindow type]
+`nano painting event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1000	
+[imageStartIndex]
+39	
+[tooltip]
+`enable`
+{8=`<20::chn_70354>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1002	
+[imageStartIndex]
+26	
+[tooltip]
+`enable`
+{8=`<20::chn_70401>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1005	
+[imageStartIndex]
+1	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1006	
+[imageStartIndex]
+1	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1007	
+[imageStartIndex]
+23	
+[tooltip]
+`enable`
+{8=`<20::chn_newpu_event>`}	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1008	
+[imageStartIndex]
+16	
+[tooltip]
+`disable`
+{8=`<20::chn_ontime_event_01>`}	
+[tooltip]
+`enable`
+{8=`<20::chn_ontime_event_02>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1009	
+[imageStartIndex]
+29	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1010	
+[imageStartIndex]
+30	
+[tooltip]
+`enable`
+{8=`<20::chn_71181>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1011	
+[imageStartIndex]
+19	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1012	
+[imageStartIndex]
+33	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1013	
+[imageStartIndex]
+10	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1014	
+[imageStartIndex]
+-1	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1015	
+[imageStartIndex]
+42	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1016	
+[imageStartIndex]
+45	
+[tooltip]
+`enable`
+{8=`<20::chn_helper_tooltip>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1017	
+[imageStartIndex]
+51	
+[tooltip]
+`enable`
+{8=`<20::chn_71248>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1018	
+[imageStartIndex]
+54	
+[tooltip]
+`enable`
+{8=`<20::chn_71249>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1019	
+[imageStartIndex]
+60	
+[tooltip]
+`enable`
+{8=`<20::chn_71247>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1024	
+[imageStartIndex]
+66	
+[tooltip]
+`enable`
+{8=`<20::chn_bingo_icon>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1027	
+[imageStartIndex]
+79	
+[tooltip]
+`enable`
+{8=`<20::chn_return_user_tooltip>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1028	
+[imageStartIndex]
+73	
+[tooltip]
+`enable`
+{8=`<20::chn_choice_of_adventurer_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1029	
+[imageStartIndex]
+76	
+[tooltip]
+`enable`
+{8=`<20::chn_85lv_attendance_tooltip>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1030	
+[imageStartIndex]
+85	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_characterdayE>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1031	
+[imageStartIndex]
+82	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_enable_RogerE>`}	
+[tooltip]
+`disable`
+{8=`<20::info_tooltip_disable_RogerE>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1032	
+[imageStartIndex]
+30	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_july>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1033	
+[imageStartIndex]
+88	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_cube>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1035	
+[imageStartIndex]
+100	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_rental_date>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1036	
+[imageStartIndex]
+91	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_mooncake>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1037	
+[imageStartIndex]
+178	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_atswordmanlvup>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1038	
+[imageStartIndex]
+85	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_thanks_to_adventurer>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1039	
+[imageStartIndex]
+343	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_luckyletter_enable>`}	
+[tooltip]
+`disable`
+{8=`<20::info_tooltip_chn_luckyletter_disable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1040	
+[imageStartIndex]
+94	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_Awaken_enable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1041	
+[imageStartIndex]
+109	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1042	
+[imageStartIndex]
+106	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_security_reward_enable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1043	
+[imageStartIndex]
+256	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_playwithfriend_enable>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1044	
+[imageStartIndex]
+26	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_rapidly_growing_up_enable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1045	
+[imageStartIndex]
+115	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_helpyou_enable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1046	
+[imageStartIndex]
+48	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1047	
+[imageStartIndex]
+112	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_friends_enable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1048	
+[imageStartIndex]
+63	
+[tooltip]
+`enable`
+{8=`<20::info_tooltip_chn_new_balace_enable>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1049	
+[imageStartIndex]
+76	
+[tooltip]
+`enable`
+{8=`<20::class_change_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1050	
+[imageStartIndex]
+76	
+[tooltip]
+`enable`
+{8=`<20::help_growth_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1051	
+[imageStartIndex]
+66	
+[tooltip]
+`enable`
+{8=`<20::event_new_bingo_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1052	
+[imageStartIndex]
+127	
+[tooltip]
+`enable`
+{8=`<20::chn_my_wedding_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1053	
+[imageStartIndex]
+133	
+[tooltip]
+`enable`
+{8=`<20::chn_send_weddingcard_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1054	
+[imageStartIndex]
+130	
+[tooltip]
+`enable`
+{8=`<20::chn_invited_wedding_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1055	
+[imageStartIndex]
+124	
+[tooltip]
+`enable`
+{8=`<20::chn_olympicevent_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1056	
+[imageStartIndex]
+19	
+[tooltip]
+`enable`
+{8=`<20::levelup_decide_00>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1057	
+[imageStartIndex]
+136	
+[tooltip]
+`enable`
+{8=`<20::chn_village_attack_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1058	
+[imageStartIndex]
+139	
+[tooltip]
+`enable`
+{8=`<20::chn_goto_dnf_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1059	
+[imageStartIndex]
+139	
+[tooltip]
+`enable`
+{8=`<20::chn_question_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1060	
+[imageStartIndex]
+145	
+[tooltip]
+`enable`
+{8=`<20::chn_dice_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1061	
+[imageStartIndex]
+151	
+[tooltip]
+`enable`
+{8=`<20::chn_event_fight_challenge>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1062	
+[imageStartIndex]
+154	
+[tooltip]
+`enable`
+{8=`<20::chn_event_pair_puzzle>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1063	
+[imageStartIndex]
+94	
+[tooltip]
+`enable`
+{8=`<20::chn_start_reservate_window_00>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1064	
+[imageStartIndex]
+160	
+[tooltip]
+`enable`
+{8=`<20::chn_bigspread_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1066	
+[imageStartIndex]
+166	
+[tooltip]
+`enable`
+{8=`<20::chn_dailybuff_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1065	
+[imageStartIndex]
+280	
+[tooltip]
+`enable`
+{8=`<20::chn_goldcoin_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1067	
+[imageStartIndex]
+169	
+[tooltip]
+`enable`
+{8=`<20::chn_2014_slot_machine_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1068	
+[imageStartIndex]
+175	
+[tooltip]
+`enable`
+{8=`<20::mage_2_awakening_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1069	
+[imageStartIndex]
+382	
+[tooltip]
+`enable`
+{8=`<20::levelup_decide_hud>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1070	
+[imageStartIndex]
+181	
+[tooltip]
+`enable`
+{8=`<20::halloween_2014_title_00>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1072	
+[imageStartIndex]
+271	
+[tooltip]
+`enable`
+{8=`<20::chn_growup_event_ui_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1073	
+[imageStartIndex]
+190	
+[tooltip]
+`enable`
+{8=`<20::chn_antoni_hud>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1074	
+[imageStartIndex]
+193	
+[tooltip]
+`enable`
+{8=`<20::chn_lucky_hud>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1075	
+[imageStartIndex]
+202	
+[tooltip]
+`enable`
+{8=`<20::burninguptitle>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1076	
+[imageStartIndex]
+316	
+[tooltip]
+`enable`
+{8=`<20::chn_anton_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1077	
+[imageStartIndex]
+196	
+[tooltip]
+`enable`
+{8=`<20::chn_anton_rental>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1078	
+[imageStartIndex]
+205	
+[tooltip]
+`enable`
+{8=`<20::chn_return_sheep_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1079	
+[imageStartIndex]
+214	
+[tooltip]
+`enable`
+{8=`<20::priest_2_awakening_levelup>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1080	
+[imageStartIndex]
+217	
+[tooltip]
+`enable`
+{8=`<20::jumping_levelbox_2015_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1081	
+[imageStartIndex]
+226	
+[tooltip]
+`enable`
+{8=`<20::chn_anton_raid_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1082	
+[imageStartIndex]
+220	
+[tooltip]
+`enable`
+{8=`<20::chn_mahjong_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1083	
+[imageStartIndex]
+436	
+[tooltip]
+`enable`
+{8=`<20::weekly_attendance_title_main>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1084	
+[imageStartIndex]
+382	
+[tooltip]
+`enable`
+{8=`<20::chn_atswordman_2wa_01_rental>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1085	
+[imageStartIndex]
+229	
+[tooltip]
+`enable`
+{8=`<20::blind_purchase_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1086	
+[imageStartIndex]
+148	
+[tooltip]
+`enable`
+{8=`<20::chn_atswordman_2wa_02_dungeon_clear>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1087	
+[imageStartIndex]
+241	
+[tooltip]
+`enable`
+{8=`<20::labor_day>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1088	
+[imageStartIndex]
+238	
+[tooltip]
+`enable`
+{8=`<20::gothloli_hud>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1089	
+[imageStartIndex]
+244	
+[tooltip]
+`enable`
+{8=`<20::where_is_son_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1090	
+[imageStartIndex]
+247	
+[tooltip]
+`enable`
+{8=`<20::chn_phoenix_hud_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1091	
+[imageStartIndex]
+253	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1092	
+[imageStartIndex]
+256	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1093	
+[imageStartIndex]
+334	
+[tooltip]
+`enable`
+{8=`<20::chn_tower_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1095	
+[imageStartIndex]
+274	
+[tooltip]
+`enable`
+{8=`<20::chn_impossible_event_ui_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1096	
+[imageStartIndex]
+283	
+[tooltip]
+`enable`
+{8=`<20::chn_diet_hud>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1097	
+[imageStartIndex]
+286	
+[tooltip]
+`enable`
+{8=`<20::chn_leave_travel_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1098	
+[event]
+2282	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+244	
+[tooltip]
+`enable`
+{8=`<20::chn_2020_national_att_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1100	
+[imageStartIndex]
+10	
+[tooltip]
+`enable`
+{8=`<20::chn_soloday_event_ui_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1101	
+[imageStartIndex]
+304	
+[tooltip]
+`enable`
+{8=`<20::chn_growth_weapon_2015_hud_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1102	
+[imageStartIndex]
+23	
+[tooltip]
+`enable`
+{8=`<20::chn_cerapoint_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1105	
+[imageStartIndex]
+325	
+[tooltip]
+`enable`
+{8=`<20::chn_f1_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1107	
+[imageStartIndex]
+184	
+[tooltip]
+`enable`
+{8=`<20::chn_everyday_bosstower_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1108	
+[imageStartIndex]
+316	
+[tooltip]
+`enable`
+{8=`<20::chn_light_lucky_lamp_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1110	
+[imageStartIndex]
+331	
+[tooltip]
+`enable`
+{8=`<20::chn_seriagift_20151217_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1111	
+[imageStartIndex]
+337	
+[tooltip]
+`enable`
+{8=`<20::chn_lethe_payments_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1112	
+[imageStartIndex]
+490	
+[tooltip]
+`enable`
+{8=`<20::chn_daily_RewardBox_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1113	
+[imageStartIndex]
+352	
+[tooltip]
+`enable`
+{8=`<20::chn_card_game_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1114	
+[imageStartIndex]
+355	
+[tooltip]
+`enable`
+{8=`<20::chn_weekend_school_event_09_HUD>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1115	
+[imageStartIndex]
+358	
+[tooltip]
+`enable`
+{8=`<20::chn_f_hellparty>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1116	
+[event]
+2341	
+[imageStartIndex]
+361	
+[tooltip]
+`enable`
+{8=`<20::chn_laundry_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1117	
+[imageStartIndex]
+364	
+[tooltip]
+`enable`
+{8=`<20::chn_guild_return_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1118	
+[imageStartIndex]
+283	
+[tooltip]
+`enable`
+{8=`<20::chn_p1_event>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1119	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+239	
+[tooltip]
+`enable`
+{8=`<20::chn_event_arad_att_check>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1121	
+[imageStartIndex]
+373	
+[tooltip]
+`enable`
+{8=`<20::chn_carrier_event>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1122	
+[imageStartIndex]
+376	
+[tooltip]
+`enable`
+{8=`<20::chn_return_event_title_2016_0519>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1123	
+[imageStartIndex]
+379	
+[tooltip]
+`enable`
+{8=`<20::chn_ai_vs_user_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1124	
+[imageStartIndex]
+391	
+[tooltip]
+`enable`
+{8=`<20::chn_TencentCommunity>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1125	
+[imageStartIndex]
+388	
+[tooltip]
+`enable`
+{8=`<20::chn_summer_event>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1126	
+[imageStartIndex]
+394	
+[tooltip]
+`enable`
+{8=`<20::chn_2016_raven_bridge_00>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1127	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+817	
+[tooltip]
+`enable`
+{8=`<20::Seria_Flower_00>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1128	
+[imageStartIndex]
+400	
+[tooltip]
+`enable`
+{8=`<20::chn_2016_lucky_adventurer>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1129	
+[imageStartIndex]
+415	
+[tooltip]
+`enable`
+{8=`<20::chn_request_of_illusion>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1130	
+[imageStartIndex]
+421	
+[tooltip]
+`enable`
+{8=`<20::chn_2017_robin_raid_Event>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1131	
+[imageStartIndex]
+445	
+[tooltip]
+`enable`
+{8=`<20::captain_ruter_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1135	
+[imageStartIndex]
+466	
+[tooltip]
+`enable`
+{8=`<20::comeon_univers>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1136	
+[imageStartIndex]
+388	
+[tooltip]
+`enable`
+{8=`<20::chn_summer_event_2017>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1137	
+[imageStartIndex]
+448	
+[tooltip]
+`enable`
+{8=`<20::chn_atpriest_2nd_event>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1138	
+[imageStartIndex]
+394	
+[tooltip]
+`enable`
+{8=`<20::chn_2016_raven_bridge_00>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1139	
+[imageStartIndex]
+505	
+[tooltip]
+`enable`
+{8=`<20::chn_Ekern_Support_180802_01>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1140	
+[imageStartIndex]
+523	
+[tooltip]
+`enable`
+{8=`<20::chn_count_down_Event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1141	
+[imageStartIndex]
+331	
+[tooltip]
+`enable`
+{8=`<20::chn_Folk_Legends_Event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1142	
+[imageStartIndex]
+331	
+[tooltip]
+`enable`
+{8=`<20::chn_weekly_gift_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1143	
+[imageStartIndex]
+559	
+[tooltip]
+`enable`
+{8=`<20::event_golden_time_delivery>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1144	
+[imageStartIndex]
+331	
+[tooltip]
+`enable`
+{8=`<20::chn_New_Year2021_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1145	
+[imageStartIndex]
+457	
+[tooltip]
+`enable`
+{8=`<20::chn_detective_dungeon>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1146	
+[imageStartIndex]
+457	
+[tooltip]
+`enable`
+{8=`<20::chn_detective_dungeon>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1147	
+[imageStartIndex]
+457	
+[tooltip]
+`enable`
+{8=`<20::chn_detective_dungeon>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1148	
+[imageStartIndex]
+457	
+[tooltip]
+`enable`
+{8=`<20::chn_detective_dungeon>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1149	
+[imageStartIndex]
+457	
+[tooltip]
+`enable`
+{8=`<20::chn_detective_dungeon>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1150	
+[imageStartIndex]
+463	
+[tooltip]
+`enable`
+{8=`<20::one_color_ball>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1152	
+[imageStartIndex]
+469	
+[tooltip]
+`enable`
+{8=`<20::chn_2018_daily>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1153	
+[imageStartIndex]
+181	
+[tooltip]
+`enable`
+{8=`<20::halloween_2017_title_00>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1154	
+[imageStartIndex]
+472	
+[tooltip]
+`enable`
+{8=`<20::dating_simulation_event_name>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1155	
+[imageStartIndex]
+478	
+[tooltip]
+`enable`
+{8=`<20::chn_event_potionology>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1156	
+[imageStartIndex]
+475	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1157	
+[imageStartIndex]
+481	
+[tooltip]
+`enable`
+{8=`<20::hit_randombox_event_title>`}	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1158	
+[imageStartIndex]
+484	
+[tooltip]
+`enable`
+{8=`<20::chn_hell_roulette_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1159	
+[imageStartIndex]
+487	
+[tooltip]
+`enable`
+{8=`<20::pvp_card_battle_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1160	
+[imageStartIndex]
+643	
+[tooltip]
+`enable`
+{8=`<20::game_smarty>`}	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1161	
+[imageStartIndex]
+343	
+[tooltip]
+`enable`
+{8=`<20::chn_2018_Hongbao_Event_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1162	
+[imageStartIndex]
+340	
+[tooltip]
+`enable`
+{8=`<20::chn_2018_Hongbao_Event_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1163	
+[imageStartIndex]
+502	
+[tooltip]
+`enable`
+{8=`<20::chn_buildup_beastsoul_hud>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1164	
+[imageStartIndex]
+499	
+[tooltip]
+`enable`
+{8=`<20::chn_wildforest_HUD_01>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1165	
+[imageStartIndex]
+508	
+[tooltip]
+`enable`
+{8=`<20::chn_event_cherryblossom_01>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1166	
+[imageStartIndex]
+484	
+[tooltip]
+`enable`
+{8=`<20::chn_hellpartyliver_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1167	
+[imageStartIndex]
+511	
+[tooltip]
+`enable`
+{8=`<20::chn_mermaidstar_live_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1168	
+[imageStartIndex]
+514	
+[tooltip]
+`enable`
+{8=`<20::lucky_of_pick_event_new_00>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1169	
+[imageStartIndex]
+517	
+[tooltip]
+`enable`
+{8=`<20::chn_pcroom_toltip_00>`}	
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1170	
+[imageStartIndex]
+520	
+[tooltip]
+`enable`
+{8=`<20::chn_twentieth_may_day_tooltip>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1171	
+[imageStartIndex]
+538	
+[tooltip]
+`enable`
+{8=`<20::chn_fiend_war_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1172	
+[imageStartIndex]
+535	
+[tooltip]
+`enable`
+{8=`<20::10th_event_box_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1174	
+[imageStartIndex]
+544	
+[tooltip]
+`enable`
+{8=`<20::chn_find_gold>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1175	
+[imageStartIndex]
+256	
+[tooltip]
+`enable`
+{8=`<20::chn_seria_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1176	
+[imageStartIndex]
+256	
+[tooltip]
+`enable`
+{8=`<20::chn_seria_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1177	
+[imageStartIndex]
+256	
+[tooltip]
+`enable`
+{8=`<20::chn_seria_event>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1178	
+[imageStartIndex]
+550	
+[tooltip]
+`enable`
+{8=`<20::chn_travel_tobi_main_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1179	
+[imageStartIndex]
+26	
+[tooltip]
+`enable`
+{8=`<20::chn_mission_raid_part_3>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1180	
+[imageStartIndex]
+553	
+[tooltip]
+`enable`
+{8=`<20::chn_SOD_title>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[link popupwindow type]
+`secret of dungeon`
+0	0	
+[event]
+2475	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1181	
+[imageStartIndex]
+30	
+[tooltip]
+`enable`
+{8=`<20::chn_SOD_ranking>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1182	
+[imageStartIndex]
+562	
+[tooltip]
+`enable`
+{8=`<20::chn_DNF_privilege_hud>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+4	
+[/info]
+
+[info]
+
+[id]
+1183	
+[imageStartIndex]
+568	
+[tooltip]
+`enable`
+{8=`<20::chn_happy_weekend_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1184	
+[imageStartIndex]
+571	
+[tooltip]
+`enable`
+{8=`<20::chn_2019_girlsday>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1185	
+[imageStartIndex]
+574	
+[tooltip]
+`enable`
+{8=`<20::chn_190307_specup>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1186	
+[event]
+2490	
+[imageStartIndex]
+586	
+[tooltip]
+`enable`
+{8=`<20::Teaching_Reward_01>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[info]
+
+[id]
+1187	
+[event]
+2498	
+[imageStartIndex]
+589	
+[tooltip]
+`enable`
+{8=`<20::chn_bamboo_forest_title>`}	
+[link popupwindow type]
+`bamboo forest`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1188	
+[event]
+2493	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+19	
+[tooltip]
+`enable`
+{8=`<20::problility_title>`}	
+[link popupwindow type]
+`random pull up`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1189	
+[imageStartIndex]
+604	
+[tooltip]
+`enable`
+{8=`<20::chn_miniminikingdom_title>`}	
+[link popupwindow type]
+`miniminikingdom investment`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1190	
+[event]
+2510	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+601	
+[tooltip]
+`enable`
+{8=`<20::seria_welcome_00>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1191	
+[event]
+2500	
+[imageStartIndex]
+427	
+[tooltip]
+`enable`
+{8=`<20::guild_promotion_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1192	
+[imageStartIndex]
+523	
+[tooltip]
+`enable`
+{8=`<20::chn_count_down_Event>`}	
+[visible button module]
+`[room list]`
+
+[visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+204	
+[event]
+392	
+[em]
+392	
+[imageStartIndex]
+238	
+[link popupwindow type]
+`daily select mission window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1193	
+[event]
+2507	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+613	
+[tooltip]
+`enable`
+{8=`<20::chn_fortune_cookie_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1194	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+616	
+[tooltip]
+`enable`
+{8=`<20::chn_User_care_system_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+1195	
+[event]
+2520	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+628	
+[tooltip]
+`enable`
+{8=`<20::chn_arad_explorer_title>`}	
+[group]
+3	
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1200	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+619	
+[tooltip]
+`enable`
+{8=`<20::chn_ReturnSystem_hud_00>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1201	
+[event]
+2531	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+112	
+[tooltip]
+`enable`
+{8=`<20::chn_ReturnSystem_hud_01>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1202	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+430	
+[tooltip]
+`enable`
+{8=`<20::chn_chunjie_att_event>`}	
+[event]
+365	
+[em]
+365	
+[link popupwindow type]
+`obstacle race window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_DPL_PVE]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1203	
+[event]
+2530	
+[em]
+2530	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+535	
+[tooltip]
+`enable`
+{8=`<20::chn_battle_pass_title>`}	
+[link popupwindow type]
+`find treasure tobi event`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1204	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+19	
+[tooltip]
+`enable`
+{8=`<20::chn_100lv_event>`}	
+[event]
+2525	
+[em]
+2525	
+[link popupwindow type]
+`congratulate max levelup`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1205	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+205	
+[tooltip]
+`enable`
+{8=`<20::chn_100lv_event>`}	
+[event]
+2529	
+[em]
+2529	
+[link popupwindow type]
+`lottery ticket event`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1206	
+[event]
+2538	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+661	
+[tooltip]
+`enable`
+{8=`<20::chn_User_care_system_title01>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1207	
+[event]
+2540	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+208	
+[tooltip]
+`enable`
+{8=`<20::chn_Lucky_pick_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1208	
+[event]
+2534	
+[em]
+2534	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+655	
+[tooltip]
+`enable`
+{8=`<20::chn_battle_pass_title>`}	
+[link popupwindow type]
+`night market event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1209	
+[event]
+2539	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+671	
+[tooltip]
+`enable`
+{8=`<20::chn_User_care_system_title02>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1210	
+[event]
+2545	
+[imageStartIndex]
+658	
+[tooltip]
+`enable`
+{8=`<20::chn_event_spike_onday>`}	
+[link popupwindow type]
+`event gift window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+217	
+[event]
+-2	
+[imageStartIndex]
+661	
+[em]
+470	
+[link popupwindow type]
+`jumping spec event calendar`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::100LvJumping_event_tooltip_enable>`}	
+[tooltip]
+`disable`
+{8=`<20::100LvJumping_event_tooltip_enable>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+218	
+[event]
+501	
+[imageStartIndex]
+664	
+[em]
+501	
+[link popupwindow type]
+`ancient dungeon event calendar`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1212	
+[event]
+2552	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+667	
+[tooltip]
+`enable`
+{8=`<20::event_boss_mission_00>`}	
+[link popupwindow type]
+`world boss induce event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1213	
+[event]
+2542	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+673	
+[tooltip]
+`enable`
+{8=`<20::chn_QQ_FRIENDSHIP_NETWORK_Title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+1	
+[/info]
+
+[info]
+
+[id]
+1214	
+[event]
+2547	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+676	
+[tooltip]
+`enable`
+{8=`<20::chn_vega_and_dabih_Title>`}	
+[link popupwindow type]
+`spend item event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+2045	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+139	
+[tooltip]
+`enable`
+{8=`<20::selection_game_1>`}	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+2061	
+[event]
+3158	
+[em]
+3158	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+646	
+[link popupwindow type]
+`tobi present`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+3017	
+[imageStartIndex]
+208	
+[tooltip]
+`enable`
+{8=`<20::chn_new_year_lucky_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+3612	
+[event]
+4152	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+610	
+[tooltip]
+`enable`
+{8=`<20::sweet_candy_shop>`}	
+[link popupwindow type]
+`valentine candy shop`
+0	0	
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+3617	
+[event]
+2465	
+[em]
+2465	
+[img countryCode]
+`univ`
+
+[imageStartIndex]
+357	
+[link popupwindow type]
+`defending minigame event`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1215	
+[event]
+2548	
+[em]
+2548	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+682	
+[link popupwindow type]
+`weekly mission system window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+1216	
+[event]
+2543	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+679	
+[tooltip]
+`enable`
+{8=`<20::chn_epic_bingo_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[/info]
+
+[info]
+
+[id]
+1217	
+[event]
+2546	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+23	
+[link popupwindow type]
+`UI/Event/chn_event_2020/201126_Cerashop_Free_Purchase/calendar.xui`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::chn_Cerashop_Freepurchase_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+5	
+[/info]
+
+[info]
+
+[id]
+1218	
+[event]
+2527	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+685	
+[tooltip]
+`enable`
+{8=`<20::chivalry_season3_title>`}	
+[link popupwindow type]
+`chivalry calendar`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1219	
+[event]
+354	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+493	
+[tooltip]
+`enable`
+{8=`<20::chn_Mage_Card_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1220	
+[event]
+2569	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+445	
+[tooltip]
+`enable`
+{8=`<20::chn_TimeOfChoice_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1221	
+[event]
+2570	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+26	
+[tooltip]
+`enable`
+{8=`<20::201112_mission_raid_event>`}	
+[link popupwindow type]
+`mission raid 2020`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1222	
+[event]
+2571	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+688	
+[tooltip]
+`enable`
+{8=`<20::chn_EpicBook_UI_00>`}	
+[visible button module]
+`[room list]`
+`[dungeon]`
+
+[/visible button module]
+
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[/info]
+
+[info]
+
+[id]
+3621	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+679	
+[event]
+4165	
+[em]
+4165	
+[link popupwindow type]
+`GuideofWisdom Simulator`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::event_GOW_simulator>`}	
+[tooltip]
+`disable`
+{8=`<20::event_GOW_simulator>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1223	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+325	
+[event]
+2573	
+[em]
+2573	
+[link popupwindow type]
+`F1 Attandance event`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::event_GOW_simulator>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+215	
+[event]
+500	
+[em]
+500	
+[imageStartIndex]
+658	
+[link popupwindow type]
+`forge of souls event calendar`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+236	
+[event]
+508	
+[em]
+508	
+[imageStartIndex]
+727	
+[link popupwindow type]
+`oracle simulation camp event window`
+0	0	
+[enable button module]
+`[room list]`
+
+[/enable button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1224	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+535	
+[event]
+2575	
+[em]
+2575	
+[link popupwindow type]
+`festival weekly connection event`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::event_GOW_simulator>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1225	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+691	
+[tooltip]
+`enable`
+{8=`<20::chn_Ilrustrea_name_02>`}	
+[/info]
+
+[info]
+
+[id]
+1226	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+253	
+[event]
+2585	
+[em]
+2585	
+[link popupwindow type]
+`wise dnf life`
+0	0	
+[tooltip]
+`enable`
+{8=`<8::chn_wisednflife_runa_role>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1227	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+334	
+[event]
+2537	
+[em]
+2537	
+[link popupwindow type]
+`ilrustrea special mission calendar`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::chn_MultiCharater_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1228	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+697	
+[event]
+2586	
+[em]
+2586	
+[link popupwindow type]
+`you again attendance`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::chn_YouComeAgian_UI_01>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+220	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+673	
+[event]
+601	
+[em]
+601	
+[link popupwindow type]
+`bit and fighter`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1229	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+700	
+[event]
+2544	
+[em]
+2544	
+[link popupwindow type]
+`pipi balloon dart`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::chn_YouComeAgian_UI_01>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1230	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+706	
+[event]
+2592	
+[em]
+2592	
+[link popupwindow type]
+`bingo cube`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::Bingocube_Ui_13>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1231	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+646	
+[event]
+2600	
+[em]
+2600	
+[link popupwindow type]
+`detection stone energy`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1232	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+709	
+[event]
+2557	
+[em]
+2557	
+[link popupwindow type]
+`flyingship story`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::FlyingShipStory_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1233	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+646	
+[event]
+2601	
+[em]
+2601	
+[link popupwindow type]
+`epic farming event window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1235	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+730	
+[event]
+2603	
+[em]
+2603	
+[link popupwindow type]
+`just login event`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1236	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+736	
+[event]
+2604	
+[em]
+2604	
+[link popupwindow type]
+`contents support`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1237	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+334	
+[event]
+2607	
+[em]
+2607	
+[link popupwindow type]
+`book of genesis boomup event`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::Book_Of_Genesis_BoomUP_00>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1238	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+739	
+[event]
+2609	
+[em]
+2609	
+[link popupwindow type]
+`epic wish calendar`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::EpicWishEvent_Name>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1239	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+748	
+[event]
+2608	
+[em]
+2608	
+[link popupwindow type]
+`surprise shop event`
+0	0	
+[/info]
+
+[info]
+
+[id]
+1241	
+[event]
+2615	
+[em]
+2615	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+682	
+[link popupwindow type]
+`weekly mission system renewal window`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+
+[/invisible button channel group]
+
+[group]
+2	
+[/info]
+
+[info]
+
+[id]
+3624	
+[event]
+4170	
+[em]
+4170	
+[img countryCode]
+`univ`
+
+[imageStartIndex]
+390	
+[tooltip]
+`enable`
+{8=`<20::EpicWishEvent_Name>`}	
+[tooltip]
+`disbale`
+{8=`<20::EpicWishEvent_Name>`}	
+[link popupwindow type]
+`AioliteMining`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1243	
+[event]
+2620	
+[em]
+2620	
+[link popupwindow type]
+`character growth pass window`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+277	
+[tooltip]
+`enable`
+{8=`<20::CharGrowthPass_Title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1242	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+757	
+[event]
+2618	
+[em]
+2618	
+[link popupwindow type]
+`cloud goods window`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::Cloud_Sales_HUD>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1244	
+[event]
+2598	
+[em]
+2598	
+[link popupwindow type]
+`epic road support window`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+760	
+[tooltip]
+`enable`
+{8=`<4::chn_EpicRoadSupport_post_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[/info]
+
+[info]
+
+[id]
+1245	
+[img countryCode]
+`chn`
+
+[tooltip]
+`enable`
+{8=`<20::ROD_UI_25>`}	
+[imageStartIndex]
+763	
+[event]
+2613	
+[em]
+2613	
+[link popupwindow type]
+`road of domination event`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1246	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+766	
+[event]
+2625	
+[em]
+2625	
+[link popupwindow type]
+`snowmage tower`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::SnowmageTower_Title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1247	
+[event]
+2567	
+[em]
+2567	
+[link popupwindow type]
+`capsule machine event window`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+775	
+[tooltip]
+`enable`
+{8=`<20::Snowmage_Capsule_Machine_Title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1248	
+[event]
+2621	
+[em]
+2621	
+[link popupwindow type]
+`collect words event window`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+772	
+[tooltip]
+`enable`
+{8=`<8::chn_newyear_collectwords>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+
+[/invisible button channel group]
+
+[group]
+3	
+[/info]
+
+[info]
+
+[id]
+1249	
+[event]
+2622	
+[em]
+2622	
+[noti check event id]
+
+[link popupwindow type]
+`stamp tour reward event`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+778	
+[tooltip]
+`enable`
+{8=`<20::chn_2022_Tiger_stamp_mail_00>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1250	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+787	
+[event]
+2599	
+[em]
+2599	
+[noti check event id]
+
+[link popupwindow type]
+`purchase package event`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::chn_2021_summerevent_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_XIAN]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1251	
+[event]
+2619	
+[em]
+2619	
+[noti check event id]
+
+[link popupwindow type]
+`crane game window`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+781	
+[tooltip]
+`enable`
+{8=`<20::crane_game_01>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1252	
+[event]
+2634	
+[em]
+2634	
+[noti check event id]
+
+[link popupwindow type]
+`battery of love event`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+790	
+[tooltip]
+`enable`
+{8=`<20::battery_of_love_title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1253	
+[event]
+2623	
+[em]
+2623	
+[noti check event id]
+
+[link popupwindow type]
+`back to the dnf window`
+0	0	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+160	
+[tooltip]
+`enable`
+{8=`<20::backtothednf>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1254	
+[event]
+2635	
+[em]
+2635	
+[noti check event id]
+
+[link popupwindow type]
+`cloud download popup`
+0	0	
+[imageStartIndex]
+793	
+[tooltip]
+`enable`
+{8=`<20::client_download_popup>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[alias id]
+`chn collection system`
+
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+814	
+[event]
+2641	
+[em]
+2641	
+[link popupwindow type]
+`collection system open`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::CollectionSystem_Title1>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1256	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+796	
+[event]
+2640	
+[em]
+2640	
+[link popupwindow type]
+`mushroom hair salon open`
+0	0	
+[tooltip]
+`enable`
+{8=`<20::MushroomHairSalon_Title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+`[CHANNEL_GROUP_OCULUS]`
+`[CHANNEL_GROUP_EVILDOM_CHALLENGE_WAR]`
+`[CHANNEL_GROUP_EVILDOM_WAR]`
+`[CHANNEL_GROUP_MT_RANGE_OF_EXILE]`
+`[CHANNEL_GROUP_TAG_TOURNAMENT]`
+`[CHANNEL_GROUP_EVILDOM_GATHERING]`
+`[CHANNEL_GROUP_WORLD_BOSS]`
+`[CHANNEL_GROUP_MIANG_DEVEL_PALACE]`
+`[CHANNEL_GROUP_ILRUSTREA]`
+`[CHANNEL_GROUP_BLACK_PURGATORY]`
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_DPL_PVE]`
+`[CHANNEL_GROUP_THE_NIGHT_OF_REVELATION]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1257	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+799	
+[event]
+2642	
+[em]
+2642	
+[link popupwindow type]
+`mushroom hair salon coupon open`
+0	0	
+[noti check event id]
+
+[tooltip]
+`enable`
+{8=`<20::MushroomHairSalon_Title>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1258	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+811	
+[event]
+2577	
+[em]
+2577	
+[link popupwindow type]
+`wagon shop of kanna`
+0	0	
+[noti check event id]
+
+[tooltip]
+`enable`
+`wagon shop of kanna`
+
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[/info]
+
+[info]
+
+[id]
+1255	
+[event]
+2630	
+[em]
+2630	
+[noti check event id]
+
+[link popupwindow type]
+`himan card collection event popup`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+808	
+[tooltip]
+`enable`
+{8=`<20::himan_title1>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1259	
+[event]
+2630	
+[em]
+2630	
+[noti check event id]
+
+[link popupwindow type]
+`himan music collection event popup`
+0	0	
+[img countryCode]
+`chn`
+
+[imageStartIndex]
+802	
+[tooltip]
+`enable`
+{8=`<20::himan_title2>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_RAID]`
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1260	
+[img countryCode]
+`univ`
+
+[imageStartIndex]
+417	
+[event]
+4182	
+[em]
+4182	
+[noti check event id]
+
+[link popupwindow type]
+`spec 7th aniv`
+0	0	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1261	
+[img countryCode]
+`univ`
+
+[imageStartIndex]
+360	
+[event]
+2638	
+[em]
+2638	
+[noti check event id]
+
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[tooltip]
+`enable`
+{8=`<20::Survey_Support_00>`}	
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+247	
+[event]
+615	
+[em]
+615	
+[link popupwindow type]
+`danjin jar shop`
+0	0	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+808	
+[tooltip]
+`enable`
+{8=`<20::danjin_jarshop_8>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+
+[info]
+
+[id]
+1262	
+[event]
+2637	
+[em]
+2637	
+[noti check event id]
+
+[link popupwindow type]
+`panda card match`
+0	0	
+[img countryCode]
+`kor`
+
+[imageStartIndex]
+364	
+[tooltip]
+`enable`
+{8=`<8::field_role_name_400001417>`}	
+[visible button module]
+`[room list]`
+
+[/visible button module]
+
+[invisible button channel group]
+`[CHANNEL_GROUP_PVP]`
+
+[/invisible button channel group]
+
+[/info]
+

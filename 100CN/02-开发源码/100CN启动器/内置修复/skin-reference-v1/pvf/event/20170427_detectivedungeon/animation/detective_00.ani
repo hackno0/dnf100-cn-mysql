@@ -1,0 +1,32 @@
+#PVF_File
+
+[SHADOW]
+0	
+[FRAME MAX]
+1	
+[IMAGE PATH]
+`Interface2/Event/20170427_DetectiveDungeon/Skillcut.img`
+
+[/IMAGE PATH]
+
+[LAYER LOCALIZE]
+
+[CHINA]
+
+[IMAGE PATH]
+`Interface2/event/20170427_DetectiveDungeon/skillcut.img`
+
+[/IMAGE PATH]
+
+[/CHINA]
+
+[/LAYER LOCALIZE]
+
+[FRAME000]
+
+[IMAGE EX]
+0	0	
+[IMAGE POS]
+0	-199	
+[DELAY]
+1500	

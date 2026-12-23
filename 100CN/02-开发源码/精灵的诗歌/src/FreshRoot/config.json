@@ -1,0 +1,16 @@
+{
+  "publicAddress": "127.0.0.1",
+  "channelPort": 7001,
+  "gamePort": 10019,
+  "gmPort": 18081,
+  "channelScriptPath": "channel_info.etc",
+  "database": {
+    "host": "127.0.0.1",
+    "port": 5432,
+    "database": "serve100",
+    "username": "serve100",
+    "password": "arad100test"
+  },
+  "maxCharactersPerAccount": 32,
+  "logPath": "log/server.log"
+}

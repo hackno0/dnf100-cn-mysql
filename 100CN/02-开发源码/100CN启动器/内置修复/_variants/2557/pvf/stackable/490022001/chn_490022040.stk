@@ -1,0 +1,64 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022040>`}	
+[explain]
+{8=`<13::chn_explain_490022040>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022040>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_cn.img`
+468	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[etc]
+490022557	1	490022558	1	490022563	1	
+[/etc]
+
+[/booster select category]
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+

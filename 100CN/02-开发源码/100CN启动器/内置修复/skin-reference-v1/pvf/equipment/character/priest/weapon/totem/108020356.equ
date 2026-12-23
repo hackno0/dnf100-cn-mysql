@@ -1,0 +1,383 @@
+#PVF_File
+
+[name]
+{8=`<3::name_108020356>`}	
+[basic explain]
+{8=`<3::basic_explain_108020356>`}	
+[flavor text]
+{8=`<3::flavor_text_108020356>`}	
+[grade]
+67	
+[rarity]
+3	
+[usable job]
+`[priest]`
+`[at priest]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[stuck]
+-1	
+[price]
+110400	
+[repair price]
+100	
+[value]
+0	
+[creation rate]
+0	
+[icon]
+`item/new_equipment/01_weapon/priest/totem/totem.img`
+143	
+[field image]
+`Item/field_weapon.img`
+13	
+[equipment type]
+`[weapon]`
+23	
+[sub type]
+2	
+[move wav]
+`TOTEM_TOUCH`
+
+[durability]
+48	
+[weight]
+3400	
+[item group name]
+`totem`
+
+[cool time]
+10000	
+[level linear ability]
+1	70	
+[grade]
+5	74	
+[repair price]
+6700	100000	
+[equipment physical attack]
+103	65	739	687	
+[equipment magical attack]
+97	61	634	589	
+[separate attack]
+56	32	419	283	
+[physical attack]
+11	74	
+[magical attack]
+0	0	
+[/level linear ability]
+
+[level section ani]
+0	`[priest]`
+
+[variation]
+24	2	
+[layer variation]
+200	`totemd`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`totemc`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[/level section ani]
+
+[level section ani]
+15	`[priest]`
+
+[variation]
+24	3	
+[layer variation]
+200	`totemd`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`totemc`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[/level section ani]
+
+[level section ani]
+30	`[priest]`
+
+[variation]
+24	4	
+[layer variation]
+200	`totemd`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`totemc`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[/level section ani]
+
+[level section ani]
+40	`[priest]`
+
+[variation]
+24	5	
+[layer variation]
+200	`totemd`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`totemc`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[/level section ani]
+
+[level section ani]
+50	`[priest]`
+
+[variation]
+24	6	
+[layer variation]
+200	`totemd`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`totemc`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[/level section ani]
+
+[level section ani]
+60	`[priest]`
+
+[variation]
+24	7	
+[layer variation]
+200	`totemd`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[layer variation]
+2790	`totemc`
+
+[equipment ani script]
+`equipment/character/priest.lay`
+
+[/level section ani]
+
+[level section ani]
+0	`[at priest]`
+
+[variation]
+24	2	
+[layer variation]
+650	`at_totemd`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+2790	`at_totemc`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_totemx`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[/level section ani]
+
+[level section ani]
+15	`[at priest]`
+
+[variation]
+24	3	
+[layer variation]
+650	`at_totemd`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+2790	`at_totemc`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_totemx`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[/level section ani]
+
+[level section ani]
+30	`[at priest]`
+
+[variation]
+24	4	
+[layer variation]
+650	`at_totemd`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+2790	`at_totemc`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_totemx`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[/level section ani]
+
+[level section ani]
+40	`[at priest]`
+
+[variation]
+24	5	
+[layer variation]
+650	`at_totemd`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+2790	`at_totemc`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_totemx`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[/level section ani]
+
+[level section ani]
+50	`[at priest]`
+
+[variation]
+24	6	
+[layer variation]
+650	`at_totemd`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+2790	`at_totemc`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_totemx`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[/level section ani]
+
+[level section ani]
+60	`[at priest]`
+
+[variation]
+24	7	
+[layer variation]
+650	`at_totemd`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+2790	`at_totemc`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[layer variation]
+1350	`at_totemx`
+
+[equipment ani script]
+`equipment/character/atpriest.lay`
+
+[/level section ani]
+
+[level section ability]
+0	
+[move speed]
+30	
+[/level section ability]
+
+[level section ability]
+30	
+[move speed]
+30	
+[physical critical hit]
+1	
+[magical critical hit]
+1	
+[/level section ability]
+
+[level section ability]
+50	
+[move speed]
+30	
+[physical critical hit]
+2	
+[magical critical hit]
+2	
+[/level section ability]
+
+[level section ability]
+70	
+[move speed]
+30	
+[physical critical hit]
+2	
+[magical critical hit]
+2	
+[all elemental attack]
+10	
+[/level section ability]
+
+[impossible contents]
+`disjoint`
+
+[/impossible contents]
+
+[anti evil]
+544	

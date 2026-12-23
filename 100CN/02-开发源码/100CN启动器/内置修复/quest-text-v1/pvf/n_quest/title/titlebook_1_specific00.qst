@@ -1,0 +1,39 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_6532>`}	
+[grade]
+`[title]`
+
+[check count]
+10000	
+[/check count]
+
+[limit showing msg]
+100	
+[level]
+10	10000	
+[type]
+`[use item]`
+
+[int data]
+1	3037	1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+26648	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_condition_message_6532>`}	
+[condition data]
+0	{8=`<11::condition_data_6532>`}	
+[/condition data]
+

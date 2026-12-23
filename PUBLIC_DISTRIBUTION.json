@@ -1,0 +1,25 @@
+{
+  "project": "100CN test distribution",
+  "repository": "hackno0/dnf100-cn-mysql",
+  "sourceDirectories": [
+    "100CN",
+    "SimpleLauncher",
+    "config",
+    "deploy",
+    "docs",
+    "tests",
+    "tools/distribution"
+  ],
+  "rootFiles": [
+    ".gitattributes",
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "MySQL备份与恢复说明.md",
+    "PUBLIC_DISTRIBUTION.json"
+  ],
+  "releaseTag": "v0.1.0-test",
+  "status": "experimental",
+  "playerDataIncluded": false,
+  "credentialsIncluded": false
+}

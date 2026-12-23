@@ -1,0 +1,189 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026268>`}	
+[explain]
+{8=`<13::chn_explain_490026268>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026268>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+100	
+[icon]
+`Item/stackable/consumption.img`
+2651	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[default select auto job and growType]
+1	
+[booster category num]
+1	16	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+490026269	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[stackable]
+490026270	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[stackable]
+490026271	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[stackable]
+490026272	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[stackable]
+490026273	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+5	0	
+[stackable]
+490026274	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+6	0	
+[stackable]
+490026275	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+7	0	
+[stackable]
+490026276	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+8	0	
+[stackable]
+490026277	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+9	0	
+[stackable]
+490026278	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+10	0	
+[stackable]
+490026279	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+11	0	
+[stackable]
+490026280	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+12	0	
+[stackable]
+490026281	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+13	0	
+[stackable]
+490026282	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+14	0	
+[stackable]
+490026283	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+15	0	
+[stackable]
+490026284	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_0>`}	{8=`<13::booster_category_1>`}	{8=`<13::booster_category_2>`}	{8=`<13::booster_category_4>`}	{8=`<13::booster_category_5>`}	{8=`<13::booster_category_7>`}	{8=`<13::booster_category_8>`}	{8=`<13::booster_category_10>`}	{8=`<13::booster_category_11>`}	{8=`<13::booster_category_13>`}	{8=`<13::booster_category_14>`}	{8=`<13::booster_category_15>`}	{8=`<13::booster_category_72>`}	{8=`<13::booster_category_73>`}	{8=`<13::booster_category_92>`}	{8=`<13::booster_category_19>`}	{8=`<13::booster_category_20>`}	
+[/booster category name]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	

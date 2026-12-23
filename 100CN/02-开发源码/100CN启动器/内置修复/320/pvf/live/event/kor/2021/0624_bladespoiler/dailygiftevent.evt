@@ -1,0 +1,18 @@
+#PVF_File
+
+[event period]
+`2021-12-09 06:00:00`
+`2037-12-31 06:00:00`
+
+[dialog text]
+{8=`<23::daily_Assult_Pre_event_text>`}	
+[gift item]
+490024725	1	`event_320_mail_title`
+`event_320_mail_msg`
+
+[daily gift]
+1	
+[dialog pos]
+-1	
+[required level]
+1	

@@ -1,0 +1,48 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711012>`}	
+[explain]
+{8=`<13::chn_explain_490711012>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711012>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+764	
+[field image]
+`Item/FieldImage.img`
+20	
+[stackable type]
+`[expert town potion]`
+0	
+[move wav]
+`POTION_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[cooltime group]
+490711012	
+[cooltime maintenance]
+1	1	1	
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+

@@ -1,0 +1,53 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490009181>`}	
+[explain]
+{8=`<13::chn_explain_490009181>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490009181>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[price]
+0	
+[value]
+0	
+[icon]
+`Item/stackable/material_cn.img`
+268	
+[icon mark]
+`Item/IconMark_cn.img`
+79	
+[field image]
+`Item/field_material_cn.img`
+68	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`FOOD_TOUCH`
+
+[expiration date]
+`2018-09-17 06:00:00`
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[need material]
+3037	10	
+[/need material]
+

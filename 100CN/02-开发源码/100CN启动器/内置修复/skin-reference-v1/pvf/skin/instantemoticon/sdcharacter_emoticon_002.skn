@@ -1,0 +1,29 @@
+#PVF_File
+
+[type]
+`instant emoticon`
+
+[name]
+{8=`<30::cn100_10091_name>`}
+
+[title]
+{8=`<30::cn100_10091_title>`}
+
+[explain]
+{8=`<30::cn100_10091_explain>`}
+
+[category]
+{8=`<30::cn100_10091_category>`}
+
+[icon]
+`Item/stackable/consumption.img`
+2428	
+[string data]
+`Interface2/InstantEmoticon/Emoticon/sd_emo.img`
+
+[/string data]
+
+[int data]
+2	
+[/int data]
+

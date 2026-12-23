@@ -1,0 +1,71 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025101>`}	
+[explain]
+{8=`<13::chn_explain_490025101>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025101>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[weight]
+10	
+[cool time]
+1000	
+[icon]
+`Item/stackable/cash.img`
+999	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+24	
+[stackable type]
+`[etc]`
+0	
+[move wav]
+`BOOK_TOUCH`
+
+[expiration date]
+`2022-04-21 06:00:00`
+
+[action type]
+`[equipment purify]`
+
+[/action type]
+
+[item category]
+`event`
+
+[/item category]
+
+[action usable place]
+`[seria room]`
+`[village]`
+`[dont use assult]`
+
+[/action usable place]
+
+[purchase limit]
+`account`
+`weekly`
+1	
+[/purchase limit]
+
+[need material]
+490024518	100	
+[/need material]
+

@@ -1,0 +1,70 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026250>`}	
+[explain]
+{8=`<13::chn_explain_490026250>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026250>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+1000	
+[icon]
+`Item/stackable/cash.img`
+885	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[town and dungeon]`
+0	
+[move wav]
+`IRON_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[action type]
+`[flag equipment upgrade]`
+0	30	
+[/action type]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[action usable place]
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[purchase limit]
+`account`
+`accumulate`
+10	
+[/purchase limit]
+
+[need material]
+490026239	4	
+[/need material]
+

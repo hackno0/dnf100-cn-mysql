@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>100CN 典藏单机版</title>
+<link rel="stylesheet" href="共用.css">
+<link rel="stylesheet" href="启动器.css">
+
+<link rel="stylesheet" href="管理界面.css">
+<script defer src="图标.js"></script>
+<link rel="stylesheet" href="桌面.css">
+<link rel="stylesheet" href="内置窗口.css">
+<link rel="stylesheet" href="日志阅读.css?v=1.0">
+<link rel="stylesheet" href="作品选择.css">
+<link rel="stylesheet" href="冒险工具.css?v=1.0">
+<script defer src="冒险工具.js?v=1.0"></script>
+<script defer src="内置窗口.js"></script>
+<script defer src="日志阅读.js?v=1.0"></script>
+<script defer src="作品选择.js"></script>
+<script defer src="管理导航.js"></script>
+<script defer src="备份页.js"></script>
+  <script defer src="MOD管理.js?v=1.0"></script>
+<script defer src="启动器.js"></script>
+</head>
+<body>
+<main class="preview">
+
+<div id="stage">
+  <section id="cinema" class="skin" aria-label="游戏首页">
+    <img class="wallpaper" src="壁纸/流放者山脉.jpg" alt="流放者山脉">
+    <div class="cine-head">
+      <div class="insignia" aria-label="100CN">
+        <svg viewBox="0 0 72 62" aria-hidden="true">
+          <path fill="currentColor" d="M36 0 43 16 36 29 29 16ZM35 61 19 33 5 29 0 19 24 26ZM37 61 53 33 67 29 72 19 48 26ZM5 11 24 16 31 29 23 22 9 18ZM67 11 48 16 41 29 49 22 63 18Z"/>
+          <path fill="none" stroke="currentColor" stroke-width="1.6" d="M36 12 46 32 36 50 26 32ZM18 10 32 6M54 10 40 6"/>
+        </svg><span>100CN</span>
+      </div>
+      <div class="server-control">
+        <div class="service" role="status" id="service"><span></span><b id="serverText">正在读取状态</b></div>
+      </div>
+      <nav aria-label="游戏工具">
+        <a href="#mods"><i data-i="box"></i>MOD 管理</a>
+        <a href="#saves"><i data-i="save"></i>存档管理</a>
+        <a href="GM管理.html#mail"><i data-i="gm"></i>GM 管理</a>
+      </nav>
+    </div>
+    <div class="cine-base">
+      <div class="signature">
+        <h1 aria-label="地下城与勇士">地下城<span>与</span>勇士</h1>
+        <div class="inscription"><span></span>典藏单机版<span></span></div>
+      </div>
+      <div class="entry-point"><div id="life" role="status" aria-live="polite">正在准备启动器</div>
+      <progress id="warmup" value="0" max="1" aria-label="游戏启动等待进度" aria-describedby="life" hidden></progress>
+      <button class="enter" id="play" aria-describedby="life" disabled><span>开始游戏</span><svg aria-hidden="true" viewBox="0 0 52 26"><path d="M1 13H48L35 3M48 13 35 23" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15 13 5-5 5 5-5 5Z" fill="currentColor"/></svg></button></div>
+    </div>
+    <div class="utilities">
+      <button id="openArt"><i data-i="view"></i>更换原画</button>
+      <div class="wide-option">
+        <button id="wideMode" type="button" role="switch" aria-checked="false" aria-label="真宽屏" aria-describedby="wideHint" disabled>
+          <span class="wide-toggle" aria-hidden="true"></span>真宽屏
+        </button>
+        <span id="wideHint" role="tooltip">16:9、16:10 扩大视野，4:3 保持原样。关闭后恢复原放大取景。下次开始游戏生效。</span>
+      </div>
+      <button id="openSettings" type="button" aria-haspopup="dialog" aria-controls="perkDialog" disabled>
+        <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>启动器设置
+      </button>
+      <button id="openTools" type="button" aria-haspopup="dialog" aria-controls="launchTools" title="启动检查、快捷助手与使用指南"><i data-i="grid"></i>冒险工具箱</button>
+      <button id="logs" aria-haspopup="dialog"><i data-i="book"></i>启动日志</button>
+      <button id="serviceLogs" aria-haspopup="dialog"><i data-i="server"></i>服务日志</button>
+    </div>
+  </section>
+</div>
+<div id="management" class="hall" hidden>
+  <header class="hall-nav" data-hall></header>
+  <section hidden id="mods" class="chapter">
+    <div class="chapter-top">
+      <h1>MOD 管理</h1>
+      <span class="counting" id="count" aria-live="polite">正在读取作品</span>
+      <div class="mod-add">
+        <button class="btn" id="applyMods" disabled hidden><i data-i="check"></i><span>立即应用</span></button>
+        <button class="gold" id="import" disabled><i data-i="plus"></i>添加 MOD</button>
+      </div>
+    </div>
+    <div id="modRecovery" hidden>
+      <span id="recoveryNote" role="alert"></span>
+      <button class="gold" id="recoverMods" disabled><i data-i="undo"></i>恢复上次操作</button>
+    </div>
+    <div class="book mod-book">
+      <div class="shelf">
+        <div class="shelf-bar">
+          <div class="tabs" id="modTabs" aria-label="按资源类型筛选">
+            <button data-kind="all" aria-pressed="true">全部</button>
+            <button data-kind="npk" aria-pressed="false">NPK</button>
+            <button data-kind="pvf" aria-pressed="false">PVF</button>
+          </div>
+          <label class="lookup"><i data-i="search"></i><input type="search" id="modFind" placeholder="搜索作品或作者" aria-label="搜索作品或作者"></label>
+        </div>
+        <div id="modList" class="mod-list" aria-label="已添加的作品"></div>
+        <div class="manage-foot">
+          <div class="bulk">
+            <button id="openMods"><i data-i="external"></i>作品目录</button>
+            <button id="refreshMods"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0 0 5M20 4v6h-6"/></svg>刷新</button>
+          </div>
+          <button id="disableAll" class="simple" disabled>全部停用</button>
+        </div>
+      </div>
+      <aside id="modInspector" class="reader" aria-label="作品详情"></aside>
+    </div>
+    <div class="chapter-note"><i data-i="shield"></i><span id="modStatus" role="status" aria-live="polite"></span></div>
+  </section>
+  <section hidden id="saves" class="chapter">
+    <div class="chapter-top">
+      <h1>存档管理</h1>
+      <span class="counting" id="slotCount"></span>
+      <button class="gold" id="newSave"><i data-i="plus"></i>立即备份</button>
+    </div>
+    <div class="book save-book">
+      <div class="shelf">
+        <div class="shelf-bar"><div id="saveTabs" class="tabs" aria-label="筛选备份">
+          <button data-filter="全部" aria-pressed="true">全部</button>
+          <button data-filter="手动">手动备份</button>
+          <button data-filter="自动">历史自动备份</button>
+        </div></div>
+        <div id="saveList" class="timeline"></div>
+        <div id="saveHint" role="status" class="manage-foot"></div>
+      </div>
+      <aside id="saveInspector" class="reader" aria-label="存档详情"></aside>
+    </div>
+    <div class="chapter-note"><i data-i="eye"></i>仅显示本机备份，暂不支持直接恢复。</div>
+  </section>
+</div>
+<output id="notice" role="status" hidden></output>
+</main>
+<!-- §2.8 / §3.6 / §5.7 首页主操作为开始游戏。工具内先看异常，再看名称、细节和时间。
+     沿用 4/8/12/16/24/32 间距、14/16/21 字号和共用的文字、金色主按钮及深色面板。 -->
+<dialog id="launchTools" aria-labelledby="toolsTitle">
+  <div class="lt-head">
+    <h2 id="toolsTitle">冒险工具箱</h2><small id="ltVersion"></small>
+    <button id="ltCenter" type="button" title="将启动器移到当前屏幕中央"><i data-i="view"></i>窗口居中</button>
+    <button class="close" type="button" aria-label="关闭工具箱" id="ltClose"><i data-i="close"></i></button>
+  </div>
+  <div class="lt-nav" role="group" aria-label="工具选择">
+    <button data-page="check" aria-pressed="true" aria-controls="ltCheck">启动检查</button>
+    <button data-page="keys" aria-pressed="false" aria-controls="ltKeys">快捷助手</button>
+    <button data-page="guide" aria-pressed="false" aria-controls="ltGuide">使用指南</button>
+  </div>
+  <section id="ltCheck" class="lt-page">
+    <div class="lt-body">
+      <div class="lt-summary"><strong id="ltResult" role="status">正在检查…</strong><time id="ltUpdated"></time></div>
+      <div id="ltRows"></div>
+    </div>
+    <div class="lt-foot">
+      <div class="lt-message" id="ltNote" role="status"></div>
+      <div class="lt-actions">
+        <button class="btn" id="ltExport" disabled>导出诊断</button>
+        <button class="btn" id="ltScan" disabled>重新检查</button>
+        <button class="btn primary" id="ltVerify" disabled>核验资源</button>
+      </div>
+    </div>
+  </section>
+  <section id="ltKeys" class="lt-page" hidden>
+    <div class="lt-body">
+      <div class="lt-summary"><strong>全角色快捷键</strong><span>按键与品质请在游戏内设置</span></div>
+      <div id="ltBindings"></div>
+    </div>
+    <div class="lt-foot">
+      <div class="lt-message" id="ltHint" role="status"></div>
+      <div class="lt-actions">
+        <button class="btn" id="ltReload" disabled>重新读取</button>
+        <button class="btn primary" id="ltSave" disabled>保存开关</button>
+      </div>
+    </div>
+  </section>
+  <section id="ltGuide" class="lt-page" hidden>
+    <div class="lt-body">
+      <article><h3>第一次进入游戏</h3><p>首页点「开始游戏」，启动器会应用已选作品和内置修复。本机服务首次就绪后等待 10 秒，随后自动打开游戏。</p></article>
+      <article><h3>调整拾取、分解和顺图</h3><p>在「快捷助手」查看按键和开关。进角色后按第一行的按键修改键位与品质。清完房间并拾取掉落后，按对应方向的顺图组合键过门。</p></article>
+      <article><h3>单独应用 MOD</h3><p>游戏和本机服务退出后，在「MOD 管理」选择作品并点「立即应用」。也可以等下次开始游戏时统一应用。若有未完成的操作，先点「恢复上次操作」。</p></article>
+      <article><h3>查找 GM 功能</h3><p>进入「GM 管理」，按 Ctrl+K 输入「点券」「未央」等关键词，按回车打开首项。修改前请核对角色和变动内容，全服设置会影响本机全部角色。</p></article>
+      <article><h3>无法启动时</h3><p>先看「启动检查」的异常项。怀疑合包或外观资源有变化时，退出游戏后点「核验资源」。要反馈问题，可导出本次检查结果。</p></article>
+    </div>
+    <div class="lt-foot"><span>查看运行记录</span><div class="lt-actions">
+      <button class="btn" data-reader="logs">启动日志</button><button class="btn" data-reader="serviceLogs">服务日志</button>
+    </div></div>
+  </section>
+</dialog>
+<dialog id="perkDialog" aria-labelledby="perkTitle" aria-describedby="perkHint">
+  <div class="dialoghead flex between">
+    <h2 id="perkTitle">启动器设置</h2>
+    <button class="close" type="button" data-close aria-label="关闭"><i data-i="close"></i></button>
+  </div>
+  <form class="dialogbody" id="perkForm">
+    <div class="perk-row flex between">
+      <label for="pcRoom">网吧特权</label>
+      <select id="pcRoom" disabled>
+        <option value="0">关闭</option>
+        <option value="3">普通</option>
+        <option value="1">传说</option>
+        <option value="2">史诗</option>
+      </select>
+    </div>
+    <div class="perk-row flex between">
+      <label for="blackDiamond">黑钻特权</label>
+      <button type="button" id="blackDiamond" class="flex" role="switch" aria-label="黑钻特权" aria-checked="false" disabled>
+        <span id="diamondState"></span><span class="wide-toggle" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p id="perkHint" role="status"></p>
+    <div class="buttons">
+      <button class="btn" type="button" data-close>取消</button>
+      <button class="btn primary" id="savePerks" type="submit" disabled>保存</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="artDialog" aria-labelledby="artTitle">
+  <div class="dialoghead flex between"><h2 id="artTitle">选择原画</h2><button class="close" data-close aria-label="关闭"><i data-i="close"></i></button></div>
+  <div class="artgrid"></div>
+  <div class="artfoot"><span>DNF 官方壁纸　1920 × 1080</span></div>
+</dialog>
+<dialog id="detail" aria-labelledby="dtitle">
+  <div class="dialoghead flex between"><h2 id="dtitle"></h2><button class="close" data-close aria-label="关闭"><i data-i="close"></i></button></div>
+  <div class="dialogbody"><p id="message"></p><div class="buttons"><button class="btn" id="cancel" data-close>取消</button><button id="ok" class="btn primary">知道了</button></div></div>
+</dialog>
+</body></html>

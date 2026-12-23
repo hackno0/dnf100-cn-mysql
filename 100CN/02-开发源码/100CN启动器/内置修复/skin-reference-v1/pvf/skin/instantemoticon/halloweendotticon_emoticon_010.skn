@@ -1,0 +1,29 @@
+#PVF_File
+
+[type]
+`instant emoticon`
+
+[name]
+{8=`<30::cn100_10117_name>`}
+
+[title]
+{8=`<30::cn100_10117_title>`}
+
+[explain]
+{8=`<30::cn100_10117_explain>`}
+
+[category]
+{8=`<30::cn100_10117_category>`}
+
+[icon]
+`Item/stackable/consumption.img`
+2428	
+[string data]
+`Interface2/InstantEmoticon/Emoticon/halloween_emo.img`
+
+[/string data]
+
+[int data]
+10	
+[/int data]
+

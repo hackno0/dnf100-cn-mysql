@@ -1,0 +1,38 @@
+#PVF_File
+
+[type]
+`damage font`
+
+[name]
+{8=`<30::42_name>`}	
+[title]
+{8=`<30::42_title>`}	
+[explain]
+{8=`<30::42_explain>`}	
+[icon]
+`Common/Etc/DamageFontSkin/DamageFont_Icon_cn.img`
+10
+
+[string data]
+`Common/Etc/DamageFontSkin/DamageFont22.img`
+
+[/string data]
+
+[int data]
+-1	0	10	20	30	40	50	60	-4	-2	-4	-4	-4	-4	-4	-4	-4	-4	
+[/int data]
+
+[animation data]
+`Common/HitEffect/Animation/DamageAniTypeNormal.ani`
+`Common/HitEffect/Animation/DamageAniTypeCri.ani`
+`Common/HitEffect/Animation/DamageAniTypeDamageOverTime.ani`
+`Common/HitEffect/Animation/DamageAniTypeNormalNotMine.ani`
+`Common/HitEffect/Animation/DamageAniTypeCriNotMine.ani`
+`Common/HitEffect/Animation/DamageAniTypeDamageOverTimeNotMine.ani`
+`Common/HitEffect/Animation/DamageAniTypeAddDamage.ani`
+`Common/HitEffect/Animation/DamageAniTypeDamageDotCri.ani`
+`Skin/DamageFont/Animation/20_Adventure/MaxDamage/001/maxdamage_nor_bubble.ani`
+`Skin/DamageFont/Animation/20_Adventure/MaxDamage/001_c/maxdamage_bubble.ani`
+
+[/animation data]
+

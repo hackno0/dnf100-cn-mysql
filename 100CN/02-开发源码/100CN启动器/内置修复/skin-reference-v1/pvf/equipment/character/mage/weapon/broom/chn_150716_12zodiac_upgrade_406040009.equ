@@ -1,0 +1,214 @@
+#PVF_File
+
+[name]
+{8=`<3::name_106040366>`}	
+[basic explain]
+{8=`<3::basic_explain_106040366>`}	
+[detail explain]
+{8=`<3::detail_explain_106040366>`}	
+[flavor text]
+{8=`<3::flavor_text_106040366>`}	
+[grade]
+90	
+[rarity]
+6	
+[usable job]
+`[mage]`
+`[at mage]`
+`[creator mage]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+85	
+[magical attack]
+62	
+[attack speed]
+60	
+[move speed]
+30	
+[price]
+162000	
+[repair price]
+129600	
+[value]
+129600	
+[creation rate]
+0	
+[equipment physical attack]
+911	814	
+[equipment magical attack]
+1002	895	
+[separate attack]
+552	363	
+[skill levelup]
+`[mage]`
+85	2	`[creator mage]`
+254	2	
+[/skill levelup]
+
+[dark attack]
+15	
+[icon]
+`item/new_equipment/01_weapon/mage/broom/broom.img`
+98	
+[field image]
+`Item/field_weapon.img`
+10	
+[equipment type]
+`[weapon]`
+24	
+[animation job]
+`[mage]`
+
+[variation]
+42	0	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[creator mage]`
+
+[variation]
+42	0	
+[layer variation]
+2790	`broomc`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[layer variation]
+200	`broomd`
+
+[equipment ani script]
+`equipment/character/mage.lay`
+
+[animation job]
+`[at mage]`
+
+[variation]
+42	0	
+[layer variation]
+2150	`at_brooma`
+
+[equipment ani script]
+`equipment/character/atmage.lay`
+
+[layer variation]
+200	`at_broomd`
+
+[equipment ani script]
+`equipment/character/atmage.lay`
+
+[sub type]
+4	
+[move wav]
+`BROOM_TOUCH`
+
+[durability]
+45	
+[weight]
+2500	
+[item group name]
+`broom`
+
+[cool time]
+10000	
+[required skill]
+91	
+[elemental property]
+`[dark element]`
+
+[/elemental property]
+
+[anti evil]
+736	
+[if]
+
+[time]
+20000	1	10000	
+[cooltime]
+20000	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+15000	
+[passive object]
+140128	0	-30	150	2	0	``
+140128	0	20	130	2	0	``
+140128	0	-5	120	2	0	``
+
+[/passive object]
+
+[/then]
+
+[if]
+
+[time]
+2000	1	0	
+[/if]
+
+[then]
+
+[target]
+`myself`
+-1	
+[equipment duration]
+5000	
+[add absolute damage buff]
+-1	`dark`
+`%`
+10	
+[appendage control]
+`add condition add absolute damage`
+`string`
+5	`-1`
+`passive object exists`
+`140128`
+`<`
+`800`
+
+[/then]
+
+[if]
+
+[attack success]
+1	
+[/if]
+
+[then]
+
+[target]
+`enemy`
+-1	
+[probability]
+2	
+[duration]
+7000	
+[active status]
+`curse`
+90	166	166	166	166	
+[/then]
+
+[impossible contents]
+`disjoint`
+
+[/impossible contents]
+

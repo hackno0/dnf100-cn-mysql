@@ -1,0 +1,430 @@
+#PVF_File
+
+[player number]
+2	8	
+[pvp start area]
+0	0	0	0	0	0	0	0	0	0	0	0	
+[dungeon]
+100002511	
+[/dungeon]
+
+[type]
+`[normal]`
+
+[greed]
+`FF FF`
+
+[tile]
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+`WatcherOfCrack/tile/Tile_0.til`
+`WatcherOfCrack/tile/Tile_1.til`
+
+[/tile]
+
+[extended tile]
+
+[extended fullview]
+
+[tile files]
+0	`WatcherOfCrack/tile/Tile_Ex_0.til`
+1	`WatcherOfCrack/tile/Tile_Ex_1.til`
+
+[/tile files]
+
+[tile map]
+0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	
+[/tile map]
+
+[/extended tile]
+
+[far sight scroll]
+80	
+[middle sight scroll]
+90	
+[background animation]
+
+[ani info]
+
+[filename]
+`WatcherOfCrack/background/Back_Far.ani`
+
+[layer]
+`[distantback]`
+
+[order]
+`[below]`
+
+[/ani info]
+
+[ani info]
+
+[filename]
+`WatcherOfCrack/object/Dust.ani`
+
+[layer]
+`[middleback]`
+
+[order]
+`[upper]`
+
+[screen pos]
+0	420	
+[/ani info]
+
+[/background animation]
+
+[pathgate pos]
+9	365	-200	90	-200	90	-253	84	
+[sound]
+`M_CRACK_OF_EVILDOM`
+`AMB_WISDOM`
+
+[/sound]
+
+[animation]
+`WatcherOfCrack/object/Tree06_r.ani`
+`[closeback]`
+419	149	0	`WatcherOfCrack/object/Tree06_r.ani`
+`[closeback]`
+676	148	0	`WatcherOfCrack/object/Tree03_r.ani`
+`[closeback]`
+-106	189	0	`WatcherOfCrack/object/Tree06.ani`
+`[closeback]`
+2430	136	0	`WatcherOfCrack/object/Tree05.ani`
+`[closeback]`
+1751	176	0	`WatcherOfCrack/object/Tree03_r.ani`
+`[closeback]`
+1993	185	0	`WatcherOfCrack/object/Rock03.ani`
+`[closeback]`
+2345	156	0	`WatcherOfCrack/object/Tree05.ani`
+`[closeback]`
+2122	191	0	`WatcherOfCrack/object/Tree04.ani`
+`[closeback]`
+2708	148	0	`WatcherOfCrack/object/Swamp01.ani`
+`[bottom]`
+2547	264	0	`WatcherOfCrack/object/Rock02.ani`
+`[closeback]`
+3126	165	0	`WatcherOfCrack/object/Rock03.ani`
+`[closeback]`
+762	171	0	`WatcherOfCrack/object/Tree03.ani`
+`[closeback]`
+2884	189	0	`WatcherOfCrack/object/Tree06.ani`
+`[normal]`
+1692	430	0	`WatcherOfCrack/object/Tree05.ani`
+`[normal]`
+299	564	0	`WatcherOfCrack/object/Tree05.ani`
+`[normal]`
+655	292	0	`WatcherOfCrack/object/Tree04.ani`
+`[closeback]`
+801	261	0	`WatcherOfCrack/object/Tree04.ani`
+`[normal]`
+1452	566	0	`WatcherOfCrack/object/Tree03.ani`
+`[closeback]`
+621	243	0	`WatcherOfCrack/object/Tree02.ani`
+`[closeback]`
+1228	175	0	`WatcherOfCrack/object/Tree01.ani`
+`[closeback]`
+2235	212	0	`WatcherOfCrack/object/Swamp05.ani`
+`[bottom]`
+272	442	0	`WatcherOfCrack/object/Swamp05.ani`
+`[bottom]`
+1483	271	0	`WatcherOfCrack/object/Swamp04.ani`
+`[bottom]`
+2522	426	0	`WatcherOfCrack/object/Swamp03.ani`
+`[bottom]`
+86	447	0	`WatcherOfCrack/object/Swamp03.ani`
+`[bottom]`
+1302	459	0	`WatcherOfCrack/object/Swamp02.ani`
+`[bottom]`
+1044	389	0	`WatcherOfCrack/object/Swamp01.ani`
+`[bottom]`
+87	300	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+645	466	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+382	374	0	`WatcherOfCrack/object/Stone_4.ani`
+`[normal]`
+681	278	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+1138	455	0	`WatcherOfCrack/object/Stone_4.ani`
+`[normal]`
+1674	473	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+2086	242	0	`WatcherOfCrack/object/Stone_4.ani`
+`[normal]`
+2265	512	0	`WatcherOfCrack/object/Stone_3.ani`
+`[bottom]`
+610	475	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+1339	331	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+2297	314	0	`WatcherOfCrack/object/Stone_4.ani`
+`[bottom]`
+2000	302	0	`WatcherOfCrack/object/Stone_2.ani`
+`[bottom]`
+3323	225	0	`WatcherOfCrack/object/Stone_2.ani`
+`[bottom]`
+2450	391	0	`WatcherOfCrack/object/Stone.ani`
+`[bottom]`
+667	325	0	`WatcherOfCrack/object/Steam_Dodge.ani`
+`[normal]`
+53	258	0	`WatcherOfCrack/object/Steam_Dodge.ani`
+`[bottom]`
+1117	342	0	`WatcherOfCrack/object/Steam_Dodge.ani`
+`[bottom]`
+2510	398	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+270	542	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+1720	419	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+1592	402	0	`WatcherOfCrack/object/Rock02.ani`
+`[closeback]`
+116	158	0	`WatcherOfCrack/background/Back_Far_Planet.ani`
+`[distantback]`
+314	-17	0	`WatcherOfCrack/background/Back_Far_Planet_Dodge.ani`
+`[distantback]`
+315	-11	0	`WatcherOfCrack/background/Back_Far_Planet_1.ani`
+`[distantback]`
+1322	31	0	`WatcherOfCrack/background/Back_Far_Planet_Dodge_1.ani`
+`[distantback]`
+1336	26	0	`WatcherOfCrack_Hidden/background/Back_Middle_Wheel.ani`
+`[distantback]`
+688	191	0	`WatcherOfCrack_Hidden/background/Back_Middle_Wheel.ani`
+`[distantback]`
+1170	-78	0	`WatcherOfCrack_Hidden/background/Back_Middle_Wheel.ani`
+`[distantback]`
+1870	146	0	`WatcherOfCrack/object/Rock01.ani`
+`[closeback]`
+272	177	0	`WatcherOfCrack/object/Rock02.ani`
+`[closeback]`
+467	217	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+1456	444	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+1593	480	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+2008	508	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+2100	536	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+2063	496	0	`WatcherOfCrack/object/Swamp05.ani`
+`[bottom]`
+2080	388	0	`WatcherOfCrack/object/Tree06.ani`
+`[normal]`
+2500	600	0	`WatcherOfCrack/object/Tree05.ani`
+`[normal]`
+2191	509	0	`WatcherOfCrack/object/Rock03.ani`
+`[closeback]`
+3301	155	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+2759	497	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+2612	546	0	`WatcherOfCrack/object/Rock02.ani`
+`[closeback]`
+2828	222	0	`WatcherOfCrack/object/Tree05.ani`
+`[closeback]`
+420	245	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+421	547	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+559	540	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+513	267	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+1354	421	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+1452	407	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+1228	430	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+1137	431	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+967	485	0	`WatcherOfCrack/object/Tree04.ani`
+`[closeback]`
+254	192	0	`WatcherOfCrack/object/Rock03.ani`
+`[closeback]`
+291	224	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+1348	486	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+1443	492	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+1490	488	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+1762	478	0	`WatcherOfCrack/object/Tree04.ani`
+`[closeback]`
+3258	172	0	`WatcherOfCrack/object/Tree04.ani`
+`[normal]`
+2853	501	0	`WatcherOfCrack/object/Tree04.ani`
+`[normal]`
+3618	562	0	`WatcherOfCrack/object/Steam_Dodge.ani`
+`[normal]`
+2510	208	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+1099	472	0	`WatcherOfCrack/object/Rock02.ani`
+`[normal]`
+1251	482	0	`WatcherOfCrack/object/Tree04.ani`
+`[normal]`
+1324	488	0	`WatcherOfCrack/object/Stone_4.ani`
+`[normal]`
+1062	242	0	`WatcherOfCrack/object/Steam_Dodge.ani`
+`[closeback]`
+3595	138	0	`WatcherOfCrack/object/Tree01.ani`
+`[closeback]`
+3416	196	0	`WatcherOfCrack/object/Swamp05.ani`
+`[bottom]`
+3065	469	0	`WatcherOfCrack/object/Swamp05.ani`
+`[bottom]`
+3492	278	0	`WatcherOfCrack/object/Rock03.ani`
+`[normal]`
+3641	499	0	`WatcherOfCrack/object/Tree02.ani`
+`[closeback]`
+3687	162	0	`WatcherOfCrack/object/Rock02.ani`
+`[closeback]`
+3693	177	0	`WatcherOfCrack/object/Rock01.ani`
+`[normal]`
+3734	490	0	`WatcherOfCrack/object/Tree02.ani`
+`[closeback]`
+1742	149	0	`WatcherOfCrack/object/Steam_Dodge.ani`
+`[normal]`
+2599	212	0	`WatcherOfCrack/object/Tree04.ani`
+`[normal]`
+3233	614	0	`WatcherOfCrack/object/Swamp05.ani`
+`[bottom]`
+3750	383	0	`WatcherOfCrack/object/Rock03.ani`
+`[closeback]`
+336	256	0	`WatcherOfCrack/object/Tree04_r.ani`
+`[closeback]`
+1381	183	0	`WatcherOfCrack/object/Tree06_r.ani`
+`[closeback]`
+1518	173	0	`WatcherOfCrack/object/Tree04_r.ani`
+`[closeback]`
+918	173	0	
+[/animation]
+
+[passive object]
+109080459	1160	300	0	109080460	2060	300	0	109003349	101	233	0	109003349	1191	455	0	109003349	1454	416	0	109003349	1777	471	0	109080453	1112	493	0	109080455	1289	280	0	109003349	529	233	0	72231	1437	723	0	109062708	3945	265	0	109062708	-240	287	0	109080461	2860	301	0	72231	3598	723	0	109003349	2616	189	0	72232	2217	64	0	109080463	47	367	0	
+[/passive object]
+
+[monster]
+109013270	1	0	2520	320	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	636	338	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	598	391	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	801	415	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	822	326	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	487	419	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	710	436	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	752	356	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	564	345	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	1752	232	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	1541	219	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	1759	306	0	1	1	`[fixed]`
+`[normal]`
+109013255	1	0	1834	304	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	1516	315	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	1824	254	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	1599	247	0	1	1	`[fixed]`
+`[normal]`
+109013254	1	0	1630	299	0	1	1	`[fixed]`
+`[normal]`
+109013272	1	0	3201	339	0	1	1	`[fixed]`
+`[boss]`
+109013264	1	0	3201	338	0	1	1	`[fixed]`
+`[normal]`
+109013264	1	0	3200	330	0	1	1	`[fixed]`
+`[normal]`
+
+[/monster]
+
+[monster specific AI]
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+`[normal]`
+
+[/monster specific AI]
+
+[monster create trigger]
+2	-1	-1	-1	-1	-1	-1	-1	-1	1	1	1	1	1	1	1	1	3	3	3	
+[/monster create trigger]
+
+[event monster position]
+219	371	0	218	373	0	218	372	0	219	370	0	
+[/event monster position]
+
+[phase shift map]
+
+[phase]
+
+[map index]
+100003504	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[/phase shift map]
+
+[arcade scroll area]
+
+[area]
+8	-208	1200	680	
+[area]
+900	-208	1200	680	
+[area]
+1800	-208	1100	680	
+[area]
+2600	-206	1100	680	
+[/arcade scroll area]
+
+[arcade scroll check type]
+`not exist enemy`
+

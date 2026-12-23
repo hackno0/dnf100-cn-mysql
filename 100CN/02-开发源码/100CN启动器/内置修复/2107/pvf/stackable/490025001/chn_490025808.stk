@@ -1,0 +1,164 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025808>`}	
+[explain]
+{8=`<13::chn_explain_490025808>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025808>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[icon]
+`Item/stackable/consumption.img`
+893	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[set disjoint instance type]
+
+[default select auto job and growType]
+1	
+[booster category num]
+1	9	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+101000878	1	101011043	1	101040605	1	101020822	1	101030909	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+102020600	1	102010698	1	102000643	1	102030592	1	102040650	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+104000673	1	104010656	1	104040666	1	104020642	1	104030658	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+106000620	1	106020689	1	106010644	1	106030721	1	106040595	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+108000616	1	108010604	1	108020516	1	108040579	1	108030629	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+5	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+109040389	1	109000581	1	109010533	1	109030508	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+6	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+101011043	1	101020822	1	101030909	1	101000878	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+7	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+114000320	1	114010301	1	114020203	1	114030203	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+8	0	
+[booster equipment upgrade]
+10	
+[booster equipment separate]
+5	
+[equipment]
+116010196	1	116020198	1	116000219	1	116030233	1	
+[/equipment]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_0>`}	{8=`<13::booster_category_69>`}	{8=`<13::booster_category_3>`}	{8=`<13::booster_category_6>`}	{8=`<13::booster_category_28>`}	{8=`<13::booster_category_12>`}	{8=`<13::booster_category_15>`}	{8=`<13::booster_category_72>`}	{8=`<13::booster_category_74>`}	{8=`<13::booster_category_92>`}	
+[/booster category name]
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	

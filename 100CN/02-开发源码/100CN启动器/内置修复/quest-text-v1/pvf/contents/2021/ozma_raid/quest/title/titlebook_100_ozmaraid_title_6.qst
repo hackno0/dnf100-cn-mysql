@@ -1,0 +1,39 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_7032>`}	
+[grade]
+`[title]`
+
+[level]
+100	10000	
+[check count]
+100	
+[/check count]
+
+[type]
+`[clear a dungeon]`
+
+[sub type]
+6	
+[int data]
+100000593	-1	100000594	-1	100000595	-1	100000596	-1	100000598	-1	100000599	-1	100000600	-1	100000601	-1	100000603	-1	100000604	-1	100000605	-1	100000606	-1	100000607	-1	100000608	-1	100000609	-1	100000610	-1	100000611	-1	100000612	-1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+100332215	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_ozma_condition_7032>`}	
+[condition data]
+0	{8=`<11::condition_data_7032>`}	
+[/condition data]
+

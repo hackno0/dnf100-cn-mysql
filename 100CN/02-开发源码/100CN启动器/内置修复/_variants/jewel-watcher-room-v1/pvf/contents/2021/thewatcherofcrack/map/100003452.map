@@ -1,0 +1,161 @@
+#PVF_File
+
+[player number]
+2	8	
+[pvp start area]
+0	0	0	0	0	0	0	0	0	0	0	0	
+[shadow type]
+`[mirror]`
+
+[dungeon]
+100002511	
+[/dungeon]
+
+[type]
+`[boss]`
+
+[greed]
+`CC CC`
+
+[tile]
+`WatcherOfCrack_Hidden/tile/Tile_4.til`
+`WatcherOfCrack_Hidden/tile/Tile_4.til`
+`WatcherOfCrack_Hidden/tile/Tile_4.til`
+`WatcherOfCrack_Hidden/tile/Tile_4.til`
+`WatcherOfCrack_Hidden/tile/Tile_4.til`
+
+[/tile]
+
+[extended tile]
+
+[tile files]
+0	`WatcherOfCrack_Hidden/tile/Tile_Ex_1.til`
+
+[/tile files]
+
+[tile map]
+0	0	0	0	0	
+[/tile map]
+
+[/extended tile]
+
+[far sight scroll]
+40	
+[middle sight scroll]
+60	
+[near sight scroll]
+120	
+[background animation]
+
+[ani info]
+
+[filename]
+`WatcherOfCrack_Hidden/background/Back_Far.ani`
+
+[layer]
+`[distantback]`
+
+[order]
+`[below]`
+
+[/ani info]
+
+[/background animation]
+
+[dungeon movable area]
+10	176	1100	300	
+[/dungeon movable area]
+
+[pathgate pos]
+-1	686	434	707	256	627	373	626	
+[transition effect]
+
+[gate]
+
+[in]
+3	
+[fade param]
+1	0	300	
+[effect param]
+
+[radial blur]
+300.0	0.0	0.0	0.0	
+[effect sound]
+`BP_WILL_REVEAL`
+
+[/gate]
+
+[/transition effect]
+
+[sound]
+`M_CRACK_OF_EVILDOM_BOSS`
+`AMB_NIGHTMARE`
+
+[/sound]
+
+[animation]
+`Animation/Tile_Particle01.ani`
+`[closeback]`
+1242	410	0	`Animation/Tile_Particle02.ani`
+`[closeback]`
+442	453	0	`Animation/Tile_Particle03.ani`
+`[closeback]`
+463	447	0	`Animation/Tile_Particle03.ani`
+`[closeback]`
+234	452	0	`Animation/Tile_Particle01.ani`
+`[middleback]`
+475	79	0	`Animation/Tile_Particle03.ani`
+`[middleback]`
+516	99	0	`Animation/light.ani`
+`[distantback]`
+962	158	0	`Animation/light.ani`
+`[distantback]`
+368	73	0	`Animation/Time_Fargear_down_L.ani`
+`[distantback]`
+676	85	0	`Animation/Time_Fargear_down_L.ani`
+`[distantback]`
+292	-37	0	`Animation/Tile_Particle02.ani`
+`[distantback]`
+361	108	0	
+[/animation]
+
+[passive object]
+109080464	546	568	0	
+[/passive object]
+
+[monster]
+109013272	1	0	777	319	0	1	1	`[fixed]`
+`[boss]`
+109013263	1	0	777	320	0	1	1	`[fixed]`
+`[normal]`
+109013263	1	0	600	330	0	1	1	`[fixed]`
+`[normal]`
+
+[/monster]
+
+[monster specific AI]
+`[normal]`
+`[normal]`
+`[normal]`
+
+[/monster specific AI]
+
+[event monster position]
+106	314	0	106	314	0	106	314	0	106	314	0	
+[/event monster position]
+
+[phase shift map]
+
+[phase]
+
+[map index]
+100003511	
+[effect]
+`SCENE TRANSITION`
+0	1	6.0	
+[time]
+2000	
+[/phase]
+
+[/phase shift map]
+

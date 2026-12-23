@@ -1,0 +1,13 @@
+﻿job	编号	技能	属性	原值	新值	依据
+4	49	狂乱锤击	Cost	[10]	[40]	skill/priest/repeatedsmash.skl
+6	122	巴拉克的盟约	Prereq	[]	[50,1,37,1]	skill/thief/sacrificialpact.skl
+14	68	双重切割	Prereq	[12,1]	[]	skill/atpriest/dualslash.skl
+4	253	毁灭强击	Active	false	true	skill/priest/doomcrush.skl
+4	298	极恶洪流	Active	false	true	skill/priest/direstream.skl
+4	299	末日福音 : 毁灭之翼	Active	false	true	skill/priest/mortalgospel.skl
+8	138	游龙惊风破	Active	false	true	skill/atmage/spiralpress.skl
+8	139	九霄风雷	Active	false	true	skill/atmage/violentstorm.skl
+4	253	毁灭强击	无色计数	缺	5	skill/priest/doomcrush.skl
+4	298	极恶洪流	无色计数	缺	7	skill/priest/direstream.skl
+8	138	游龙惊风破	无色计数	缺	3	skill/atmage/spiralpress.skl
+8	139	九霄风雷	无色计数	缺	5	skill/atmage/violentstorm.skl

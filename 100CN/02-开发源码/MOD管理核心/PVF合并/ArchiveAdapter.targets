@@ -1,0 +1,18 @@
+<Project>
+  <!-- 单独构建管理器使用的副本，工具的源码和日常入口均保持原状。 -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'PvfCode.Services'">
+    <Compile Remove="PvfCode\Services\PvfNkpi\NewNkpiArchive.cs" />
+    <Compile Include="$(PvfModArchiveSource)" Link="ModBuild/NewNkpiArchive.cs" />
+    <Compile Remove="PvfCode\Services\PvfNkpi\NewNkpiStringPool.cs" />
+    <Compile Include="$(PvfModStringPoolSource)" Link="ModBuild/NewNkpiStringPool.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\..\PvfUtility.Backend\PlainNkpiReference.cs" Link="ModBuild/PlainNkpiReference.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ArchiveAdapter.cs" Link="ModBuild/ArchiveAdapter.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)CnTextLayout.cs" Link="ModBuild/CnTextLayout.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ScriptMerge.cs" Link="ModBuild/ScriptMerge.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)StringMerge.cs" Link="ModBuild/StringMerge.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ResourceMerge.cs" Link="ModBuild/ResourceMerge.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)RuleCompiler.cs" Link="ModBuild/RuleCompiler.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ModRules.cs" Link="ModBuild/ModRules.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)..\SanctuaryRelease.cs" Link="ModBuild/SanctuaryRelease.cs" />
+  </ItemGroup>
+</Project>

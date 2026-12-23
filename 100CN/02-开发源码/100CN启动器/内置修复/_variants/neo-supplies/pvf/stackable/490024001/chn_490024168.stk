@@ -1,0 +1,57 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490024168>`}	
+[explain]
+{8=`<13::chn_explain_490024168>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490024168>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[price]
+0	
+[icon]
+`Item/stackable/material_cn.img`
+380	
+[field image]
+`Item/field_material_cn.img`
+67	
+[stackable type]
+`[getitem use action]`
+0	
+[move wav]
+`PAPER_TOUCH`
+
+[expiration date]
+`2022-04-21 06:00:00`
+
+[action type]
+`[get neo dimension relic]`
+32	
+[/action type]
+
+[stack limit]
+1000	
+[impossible contents]
+`ban redeemitem`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+
+[after drop effect]
+`Common/CommonEffect/Animation/ItemdropEffect/Dropafter_loop_rare.ani`
+

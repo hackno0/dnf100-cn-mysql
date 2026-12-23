@@ -1,0 +1,135 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025834>`}	
+[explain]
+{8=`<13::chn_explain_490025834>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025834>`}	
+[grade]
+1	
+[rarity]
+6	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_event.img`
+217	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[set disjoint instance type]
+
+[booster category num]
+2	2	5	
+[booster selection num]
+0	
+[booster select category]
+0	0	
+[equipment]
+100050887	1	100100788	1	100150758	1	100200732	1	100250750	1	100301122	1	100312832	1	100322711	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	1	
+[equipment]
+100060748	1	100110735	1	100160675	1	100210699	1	100260715	1	100301122	1	100312832	1	100322711	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	2	
+[equipment]
+100070689	1	100120681	1	100170656	1	100220656	1	100270653	1	100301122	1	100312832	1	100322711	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	3	
+[equipment]
+100080712	1	100130693	1	100180661	1	100230664	1	100280656	1	100301122	1	100312832	1	100322711	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+0	4	
+[equipment]
+100090514	1	100140509	1	100190480	1	100240487	1	100290500	1	100301122	1	100312832	1	100322711	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[equipment]
+100050888	1	100100789	1	100150759	1	100200733	1	100250751	1	400300335	1	400310334	1	400320338	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	1	
+[equipment]
+100060749	1	100110736	1	100160676	1	100210700	1	100260716	1	400300335	1	400310334	1	400320338	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	2	
+[equipment]
+100070690	1	100120682	1	100170657	1	100220657	1	100270654	1	400300335	1	400310334	1	400320338	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	3	
+[equipment]
+100080713	1	100130694	1	100180662	1	100230665	1	100280657	1	400300335	1	400310334	1	400320338	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster select category]
+1	4	
+[equipment]
+100090515	1	100140510	1	100190481	1	100240488	1	100290501	1	400300335	1	400310334	1	400320338	1	100345238	1	100353399	1	100390326	1	
+[/equipment]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_7>`}	{8=`<13::booster_category_100Lv_legendary_0>`}	{8=`<13::booster_category_100Lv_legendary_1>`}	{8=`<13::booster_category_defaulttext_16>`}	{8=`<13::booster_category_22>`}	{8=`<13::booster_category_23>`}	{8=`<13::booster_category_24>`}	{8=`<13::booster_category_25>`}	{8=`<13::booster_category_26>`}	{8=`<13::booster_category_22>`}	{8=`<13::booster_category_23>`}	{8=`<13::booster_category_24>`}	{8=`<13::booster_category_25>`}	{8=`<13::booster_category_26>`}	
+[/booster category name]
+
+[/stackable]
+
+[/booster info]
+
+[item category]
+`event`
+
+[/item category]
+
+[hide booster info]
+1	

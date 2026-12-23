@@ -1,0 +1,34 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490711014>`}	
+[explain]
+{8=`<13::chn_explain_490711014>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490711014>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+766	
+[stackable type]
+`[material]`
+1	
+[move wav]
+`BOTTLE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+

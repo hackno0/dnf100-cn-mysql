@@ -1,0 +1,69 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490008892>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490008892>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+10000	
+[icon]
+`Item/stackable/consumption.img`
+2077	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/stackable/cash.img`
+778	
+[stackable type]
+`[waste]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[expiration date]
+`2018-08-02 06:00:00`
+
+[stack limit]
+1000	
+[cooltime group]
+2	
+[hp recovery]
+`%`
+15	500	`myself`
+
+[mp recovery]
+`%`
+15	500	`myself`
+
+[active status recovery]
+`any`
+999	`myself`
+
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+

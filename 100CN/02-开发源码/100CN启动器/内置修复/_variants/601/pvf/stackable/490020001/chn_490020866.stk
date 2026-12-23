@@ -1,0 +1,63 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490020866>`}	
+[explain]
+{8=`<13::chn_explain_490020866>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490020866>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[weight]
+1	
+[icon]
+`Common/Etc/DamageFontSkin/DamageFont_Icon_cn.img`
+12	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/field_material.img`
+88	
+[stackable type]
+`[waste]`
+0	
+[move wav]
+`JEWEL_TOUCH`
+
+[expiration date]
+`2021-04-22 06:00:00`
+
+[action type]
+`[add skin storage]`
+400000034	
+[/action type]
+
+[action target]
+`[character]`
+
+[action expiration info]
+`[unlimit]`
+
+[item category]
+`event`
+
+[/item category]
+
+[action usable place]
+`[village]`
+
+[/action usable place]
+

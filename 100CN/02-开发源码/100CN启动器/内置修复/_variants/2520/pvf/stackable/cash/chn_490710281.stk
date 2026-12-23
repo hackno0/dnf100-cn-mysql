@@ -1,0 +1,34 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710281>`}	
+[explain]
+{8=`<13::chn_explain_490710281>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710281>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/material_cn.img`
+369	
+[stackable type]
+`[material]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+

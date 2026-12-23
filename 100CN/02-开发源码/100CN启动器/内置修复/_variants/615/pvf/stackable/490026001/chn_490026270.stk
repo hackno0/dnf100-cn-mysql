@@ -1,0 +1,247 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490026270>`}	
+[explain]
+{8=`<13::chn_explain_490026270>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490026270>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+100	
+[icon]
+`Item/stackable/consumption.img`
+2651	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[booster selection]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[default select auto growType]
+1	
+[booster category num]
+2	5	5	
+[booster selection num]
+1	
+[booster select category]
+0	0	
+[stackable]
+10604762	1	10604777	1	10604792	1	10604807	1	10604822	1	10604837	1	10604852	1	10604867	1	10604882	1	10604897	1	10604912	1	10604927	1	10604942	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	1	
+[stackable]
+10604756	1	10604771	1	10604786	1	10604801	1	10604816	1	10604831	1	10604846	1	10604861	1	10604876	1	10604891	1	10604906	1	10604921	1	10604936	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	2	
+[stackable]
+10604765	1	10604780	1	10604795	1	10604810	1	10604825	1	10604840	1	10604855	1	10604870	1	10604885	1	10604900	1	10604915	1	10604930	1	10604945	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	3	
+[stackable]
+10604759	1	10604774	1	10604789	1	10604804	1	10604819	1	10604834	1	10604849	1	10604864	1	10604879	1	10604894	1	10604909	1	10604924	1	10604939	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+0	4	
+[stackable]
+10604753	1	10604768	1	10604783	1	10604798	1	10604813	1	10604828	1	10604843	1	10604858	1	10604873	1	10604888	1	10604903	1	10604918	1	10604933	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	0	
+[stackable]
+10610012	1	10610027	1	10610042	1	10610057	1	10610072	1	10610087	1	10610102	1	10610117	1	10610132	1	10610147	1	10610162	1	10610177	1	10610192	1	10610207	1	10610222	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	1	
+[stackable]
+10610006	1	10610021	1	10610036	1	10610051	1	10610066	1	10610081	1	10610096	1	10610111	1	10610126	1	10610141	1	10610156	1	10610171	1	10610186	1	10610201	1	10610216	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	2	
+[stackable]
+10610015	1	10610030	1	10610045	1	10610060	1	10610075	1	10610090	1	10610105	1	10610120	1	10610135	1	10610150	1	10610165	1	10610180	1	10610195	1	10610210	1	10610225	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	3	
+[stackable]
+10610009	1	10610024	1	10610039	1	10610054	1	10610069	1	10610084	1	10610099	1	10610114	1	10610129	1	10610144	1	10610159	1	10610174	1	10610189	1	10610204	1	10610219	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+1	4	
+[stackable]
+10610003	1	10610018	1	10610033	1	10610048	1	10610063	1	10610078	1	10610093	1	10610108	1	10610123	1	10610138	1	10610153	1	10610168	1	10610183	1	10610198	1	10610213	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	0	
+[stackable]
+10610237	1	10610252	1	10610267	1	10610282	1	10610297	1	10610312	1	10610327	1	10610342	1	10610357	1	10610372	1	10610387	1	10610402	1	10610417	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	1	
+[stackable]
+10610231	1	10610246	1	10610261	1	10610276	1	10610291	1	10610306	1	10610321	1	10610336	1	10610351	1	10610366	1	10610381	1	10610396	1	10610411	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	2	
+[stackable]
+10610240	1	10610255	1	10610270	1	10610285	1	10610300	1	10610315	1	10610330	1	10610345	1	10610360	1	10610375	1	10610390	1	10610405	1	10610420	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	3	
+[stackable]
+10610234	1	10610249	1	10610264	1	10610279	1	10610294	1	10610309	1	10610324	1	10610339	1	10610354	1	10610369	1	10610384	1	10610399	1	10610414	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+2	4	
+[stackable]
+10610228	1	10610243	1	10610258	1	10610273	1	10610288	1	10610303	1	10610318	1	10610333	1	10610348	1	10610363	1	10610378	1	10610393	1	10610408	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	0	
+[stackable]
+10610432	1	10610447	1	10610462	1	10610477	1	10610492	1	10610507	1	10610522	1	10610537	1	10610552	1	10610567	1	10610582	1	10610597	1	10610612	1	10610627	1	10610642	1	10610657	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	1	
+[stackable]
+10610426	1	10610441	1	10610456	1	10610471	1	10610486	1	10610501	1	10610516	1	10610531	1	10610546	1	10610561	1	10610576	1	10610591	1	10610606	1	10610621	1	10610636	1	10610651	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	2	
+[stackable]
+10610435	1	10610450	1	10610465	1	10610480	1	10610495	1	10610510	1	10610525	1	10610540	1	10610555	1	10610570	1	10610585	1	10610600	1	10610615	1	10610630	1	10610645	1	10610660	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	3	
+[stackable]
+10610429	1	10610444	1	10610459	1	10610474	1	10610489	1	10610504	1	10610519	1	10610534	1	10610549	1	10610564	1	10610579	1	10610594	1	10610609	1	10610624	1	10610639	1	10610654	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+3	4	
+[stackable]
+10610423	1	10610438	1	10610453	1	10610468	1	10610483	1	10610498	1	10610513	1	10610528	1	10610543	1	10610558	1	10610573	1	10610588	1	10610603	1	10610618	1	10610633	1	10610648	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	0	
+[stackable]
+10616910	1	10616930	1	10616950	1	10616970	1	10616990	1	10617010	1	10617030	1	10617050	1	10617070	1	10617090	1	10617110	1	10617130	1	10617150	1	490022324	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	1	
+[stackable]
+10616902	1	10616922	1	10616942	1	10616962	1	10616982	1	10617002	1	10617022	1	10617042	1	10617062	1	10617082	1	10617102	1	10617122	1	10617142	1	490022316	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	2	
+[stackable]
+10616914	1	10616934	1	10616954	1	10616974	1	10616994	1	10617014	1	10617034	1	10617054	1	10617074	1	10617094	1	10617114	1	10617134	1	10617154	1	490022328	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	3	
+[stackable]
+10616906	1	10616926	1	10616946	1	10616966	1	10616986	1	10617006	1	10617026	1	10617046	1	10617066	1	10617086	1	10617106	1	10617126	1	10617146	1	490022320	1	
+[/stackable]
+
+[/booster select category]
+
+[booster select category]
+4	4	
+[stackable]
+10616898	1	10616918	1	10616938	1	10616958	1	10616978	1	10616998	1	10617018	1	10617038	1	10617058	1	10617078	1	10617098	1	10617118	1	10617138	1	490022312	1	
+[/stackable]
+
+[/booster select category]
+
+[booster category name]
+{8=`<13::booster_category_defaulttext_1>`}	{8=`<13::booster_category_9_1>`}	{8=`<13::booster_category_9_3>`}	{8=`<13::booster_category_9_2>`}	{8=`<13::booster_category_9_4>`}	{8=`<13::booster_category_9_5>`}	{8=`<13::booster_category_defaulttext_7>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	{8=`<13::booster_category_run_chn_01>`}	{8=`<13::booster_category_run_chn_02>`}	{8=`<13::booster_category_run_chn_03>`}	{8=`<13::booster_category_run_chn_04>`}	{8=`<13::booster_category_run_chn_05>`}	
+[/booster category name]
+

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<ROOT ScriptVer="1.0">
+
+    <TOOL ToolVer="1.0.0.1" />
+
+    <POPUPWINDOW AlignOffset="VECTOR:4, 10" AnchorType="NUM:0" GrayLine="NUM:0" GuideLinkIndex="NUM:0" HAlign="STR:LEFT" IsShowCloseButton="BOOL:true" IsShowTitleBar="BOOL:true" Size="VECTOR:484, 565" TailPos="NUM:0" TileOffset_="VECTOR:11, 11" TileSize="VECTOR:12, 13" TileStartingFrame="NUM:97" TileType="NUM:0" TitleAccessoryType="NUM:0" TitleStrStartPos="NUM:0" UserImagePackName="STR:Interface/WindowCommon.img" VAlign="STR:TOP" />
+
+    <CONTROL>
+
+        <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:1, 3" Size="VECTOR:463, 537" imageAutoResize="BOOL:false" imageIndex="NUM:0">
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:89, 40" Size="VECTOR:98, 36" imageAutoResize="BOOL:false" imageIndex="NUM:52" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:193, 40" Size="VECTOR:98, 36" imageAutoResize="BOOL:false" imageIndex="NUM:52" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:297, 40" Size="VECTOR:98, 36" imageAutoResize="BOOL:false" imageIndex="NUM:52" />
+
+            <CNUIControlText IsMouseEventIgnored="BOOL:true" Pos="VECTOR:58, 106" Size="VECTOR:347, 14" TextColor="COLOR:255, 231, 168" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:true" lineNum="NUM:1" sortType="NUM:1" string="STR:橙色槽用金苹果　红色槽用突变草莓　绿色槽用甜瓜" stringLenth="NUM:347" />
+
+            <CNUIControlImage ID="STR:choice_0" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:194, 159" Size="VECTOR:34, 34" imageAutoResize="BOOL:false" imageIndex="NUM:4">
+
+                <CNUIControlImage ID="STR:name" IsVisible="BOOL:false" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:-2, 32" Size="VECTOR:38, 12" imageAutoResize="BOOL:false" imageIndex="NUM:5" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:15" DownImg="NUM:14" ID="STR:pre" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:13" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:-7, 49" Size="VECTOR:20, 20" UpImg="NUM:12" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:19" DownImg="NUM:18" ID="STR:next" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:17" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:22, 49" Size="VECTOR:20, 20" UpImg="NUM:16" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:preview" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:-9, -2" Size="VECTOR:53, 53" imageAutoResize="BOOL:false" imageIndex="NUM:54" />
+
+            </CNUIControlImage>
+
+            <CNUIControlImage ID="STR:choice_1" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:266, 159" Size="VECTOR:34, 34" imageAutoResize="BOOL:false" imageIndex="NUM:4">
+
+                <CNUIControlImage ID="STR:name" IsVisible="BOOL:false" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:-2, 32" Size="VECTOR:38, 12" imageAutoResize="BOOL:false" imageIndex="NUM:5" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:15" DownImg="NUM:14" ID="STR:pre" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:13" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:-7, 49" Size="VECTOR:20, 20" UpImg="NUM:12" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:19" DownImg="NUM:18" ID="STR:next" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:17" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:22, 49" Size="VECTOR:20, 20" UpImg="NUM:16" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:preview" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:-9, -2" Size="VECTOR:53, 53" imageAutoResize="BOOL:false" imageIndex="NUM:54" />
+
+            </CNUIControlImage>
+
+            <CNUIControlImage ID="STR:choice_2" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:337, 159" Size="VECTOR:34, 34" imageAutoResize="BOOL:false" imageIndex="NUM:4">
+
+                <CNUIControlImage ID="STR:name" IsVisible="BOOL:false" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:-2, 32" Size="VECTOR:38, 12" imageAutoResize="BOOL:false" imageIndex="NUM:5" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:15" DownImg="NUM:14" ID="STR:pre" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:13" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:-7, 49" Size="VECTOR:20, 20" UpImg="NUM:12" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:19" DownImg="NUM:18" ID="STR:next" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:17" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:22, 49" Size="VECTOR:20, 20" UpImg="NUM:16" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlImage ID="STR:preview" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:-9, -2" Size="VECTOR:53, 53" imageAutoResize="BOOL:false" imageIndex="NUM:54" />
+
+            </CNUIControlImage>
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_ButtonEffect_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" IsEnable="BOOL:false" Pos="VECTOR:180, 198" Size="VECTOR:25, 29" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:140, 238" Size="VECTOR:80, 80" imageAutoResize="BOOL:false" imageIndex="NUM:25" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:225, 239" Size="VECTOR:82, 82" imageAutoResize="BOOL:false" imageIndex="NUM:26" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:147, 316" Size="VECTOR:40, 40" imageAutoResize="BOOL:false" imageIndex="NUM:27" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:255, 317" Size="VECTOR:40, 40" imageAutoResize="BOOL:false" imageIndex="NUM:27" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:229, 366" Size="VECTOR:16, 16" imageAutoResize="BOOL:false" imageIndex="NUM:28" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:200, 390" Size="VECTOR:30, 30" imageAutoResize="BOOL:false" imageIndex="NUM:29" />
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:250, 453" Size="VECTOR:57, 61" imageAutoResize="BOOL:false" imageIndex="NUM:53" />
+
+            <CNUIControlImage ID="STR:juice" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" ImageXScale="NUM:0.700" ImageYScale="NUM:0.700" IsEnable="BOOL:false" Pos="VECTOR:66, 361" Size="VECTOR:57, 61" imageAutoResize="BOOL:false" imageIndex="NUM:43">
+
+                <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" ImageXScale="NUM:0.700" ImageYScale="NUM:0.700" Pos="VECTOR:-5, 25" Size="VECTOR:57, 61" imageAutoResize="BOOL:false" imageIndex="NUM:53" />
+
+            </CNUIControlImage>
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:44, 459" Size="VECTOR:34, 34" imageAutoResize="BOOL:false" imageIndex="NUM:4">
+
+                <CNUIControlText ID="STR:need_1" Pos="VECTOR:-10, 50" Size="VECTOR:55, 11" TextColor="COLOR:205, 142, 100" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:1" stringLenth="NUM:55" />
+
+            </CNUIControlImage>
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:115, 459" Size="VECTOR:34, 34" imageAutoResize="BOOL:false" imageIndex="NUM:7">
+
+                <CNUIControlText ID="STR:need_10" Pos="VECTOR:-10, 50" Size="VECTOR:55, 11" TextColor="COLOR:205, 142, 100" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:1" stringLenth="NUM:55" />
+
+            </CNUIControlImage>
+
+            <CNUIControlImage ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Pos="VECTOR:185, 459" Size="VECTOR:34, 34" imageAutoResize="BOOL:false" imageIndex="NUM:10">
+
+                <CNUIControlText ID="STR:need_100" Pos="VECTOR:-10, 50" Size="VECTOR:55, 11" TextColor="COLOR:205, 142, 100" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:1" stringLenth="NUM:55" />
+
+            </CNUIControlImage>
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_Idle_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:board" IsEnable="BOOL:false" Pos="VECTOR:86, 206" Size="VECTOR:264, 149" />
+
+            <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:24" DownImg="NUM:23" ID="STR:start" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:22" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:141, 341" Size="VECTOR:154, 47" UpImg="NUM:21" patternImgPack="STR:Interface/windowcommon.img" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_ShakeOrange_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:shake_1" IsEnable="BOOL:false" Pos="VECTOR:89, 40" Size="VECTOR:26, 26" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_ShakeStrawberry_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:shake_10" IsEnable="BOOL:false" Pos="VECTOR:193, 40" Size="VECTOR:31, 31" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_ShakeMelon_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:shake_100" IsEnable="BOOL:false" Pos="VECTOR:297, 40" Size="VECTOR:27, 32" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_DropOrange_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:drop_1" IsEnable="BOOL:false" Pos="VECTOR:126, 141" Size="VECTOR:26, 108" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_DropStrawberry_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:drop_10" IsEnable="BOOL:false" Pos="VECTOR:126, 141" Size="VECTOR:26, 108" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_DropMelon_00.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:drop_100" IsEnable="BOOL:false" Pos="VECTOR:126, 141" Size="VECTOR:26, 108" />
+
+            <CNUIControlAnimationForRDAR AnimationPath="STR:UI/Event/20170615_Juice/20200528/Ani/Juice_Processing_01.ani" AnimationXScaleStr="NUM:1" AnimationYScaleStr="NUM:1" ID="STR:process" IsEnable="BOOL:false" Size="VECTOR:80, 80" />
+
+            <CNUIControlText ID="STR:have_1" Pos="VECTOR:140, 81" Size="VECTOR:30, 12" TextColor="COLOR:0, 0, 0" font="STR:system font" isBold="BOOL:true" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:1" stringLenth="NUM:30" />
+
+            <CNUIControlText ID="STR:have_10" Pos="VECTOR:237, 81" Size="VECTOR:31, 13" TextColor="COLOR:0, 0, 0" font="STR:system font" isBold="BOOL:true" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:1" stringLenth="NUM:30" />
+
+            <CNUIControlText ID="STR:have_100" Pos="VECTOR:318, 81" Size="VECTOR:27, 11" TextColor="COLOR:0, 0, 0" font="STR:system font" isBold="BOOL:true" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:1" stringLenth="NUM:30" />
+
+            <CNUIControlText Pos="VECTOR:136, 398" Size="VECTOR:10, 11" TextColor="COLOR:205, 142, 100" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:0" string="STR:x" stringLenth="NUM:10" />
+
+            <CNUIControlText ID="STR:1000" Pos="VECTOR:146, 398" Size="VECTOR:65, 12" TextColor="COLOR:205, 142, 100" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:0" stringLenth="NUM:65" />
+
+            <CNUIControlImage ID="STR:count" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" IsVisible="BOOL:false" Pos="VECTOR:115, 389" Size="VECTOR:132, 36" imageAutoResize="BOOL:false" imageIndex="NUM:57">
+
+                <CNEditNumber ID="STR:edit" Pos="VECTOR:31, 12" Size="VECTOR:38, 14" maxDisplayLength="NUM:70" strMaxLenth="NUM:10" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:61" DownImg="NUM:60" ID="STR:u1" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:59" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:12" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:77, 4" Size="VECTOR:19, 13" UpImg="NUM:58" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:65" DownImg="NUM:64" ID="STR:d1" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:63" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:12" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:77, 18" Size="VECTOR:19, 13" UpImg="NUM:62" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:69" DownImg="NUM:68" ID="STR:u10" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:67" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:12" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:99, 0" Size="VECTOR:28, 17" UpImg="NUM:66" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:73" DownImg="NUM:72" ID="STR:d10" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:71" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:12" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:99, 18" Size="VECTOR:28, 17" UpImg="NUM:70" patternImgPack="STR:Interface/windowcommon.img" />
+
+                <CNUIControlText Pos="VECTOR:21, 12" Size="VECTOR:10, 11" TextColor="COLOR:205, 142, 100" font="STR:system font" isBold="BOOL:false" isOutLine="BOOL:false" isSortToEachLine="BOOL:false" lineGap="NUM:0" lineNum="NUM:1" sortType="NUM:0" string="STR:x" stringLenth="NUM:10" />
+
+            </CNUIControlImage>
+
+            <CNUIControlImage ID="STR:guideimg" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" Size="VECTOR:463, 537" imageAutoResize="BOOL:false" imageIndex="NUM:48" />
+
+            <CNButton ButtonDrawType="STR:NORMALIMAGE" DisableImg="NUM:47" DownImg="NUM:46" ID="STR:guide" ImagePack="STR:Interface2/event/20170615_juice/20200528/Juice.img" OverImg="NUM:45" PatternImgWidth="NUM:60" PatternLeftImgIndex_Disable="NUM:181" PatternLeftImgIndex_Down="NUM:178" PatternLeftImgIndex_Over="NUM:175" PatternLeftImgIndex_Up="NUM:172" PatternMiddleImgIndex_Disable="NUM:182" PatternMiddleImgIndex_Down="NUM:179" PatternMiddleImgIndex_Over="NUM:176" PatternMiddleImgIndex_Up="NUM:173" PatternRightImgIndex_Disable="NUM:183" PatternRightImgIndex_Down="NUM:180" PatternRightImgIndex_Over="NUM:177" PatternRightImgIndex_Up="NUM:174" Pos="VECTOR:400, 50" Size="VECTOR:60, 18" UpImg="NUM:44" patternImgPack="STR:Interface/windowcommon.img" />
+
+        </CNUIControlImage>
+
+    </CONTROL>
+
+</ROOT>
+

@@ -1,0 +1,53 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490024726>`}	
+[explain]
+{8=`<13::chn_explain_490024726>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490024726>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[gunner]`
+
+[/usable job]
+
+[usable first growtype]
+5	
+[/usable first growtype]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[weight]
+1	
+[cool time]
+10000	
+[maximum level]
+99	
+[icon]
+`Item/stackable/consumption.img`
+1434	
+[icon mark]
+`Item/IconMark.img`
+34	
+[stackable type]
+`[expert town potion]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+

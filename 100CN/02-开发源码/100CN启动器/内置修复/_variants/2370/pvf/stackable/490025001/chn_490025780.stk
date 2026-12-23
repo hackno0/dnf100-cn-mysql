@@ -1,0 +1,62 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025780>`}	
+[explain]
+{8=`<13::chn_explain_490025780>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025780>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/creature/creature_etc.img`
+0	
+[icon mark]
+`Item/IconMark.img`
+34	
+[field image]
+`Item/FieldImage.img`
+6	
+[stackable type]
+`[booster]`
+0	
+[move wav]
+`BONE_TOUCH`
+
+[expiration date]
+`2022-05-10 06:00:00`
+
+[booster info]
+
+[etc]
+1	24	1000	10	
+[/etc]
+
+[/booster info]
+
+[item category]
+`event`
+
+[/item category]
+
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+
+[hide booster info]
+1	

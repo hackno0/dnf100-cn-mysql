@@ -1,0 +1,407 @@
+#PVF_File
+
+[dungeon index]
+0	100000521	2	100000526	5	100000527	6	100002663	
+[/dungeon index]
+
+[recruiting area]
+85	1	680	130	
+[waiting area]
+85	2	350	220	
+[need fatigue]
+0	30	2	30	5	30	6	30	
+[/need fatigue]
+
+[warning play time]
+0	300	2	300	5	300	6	300	
+[/warning play time]
+
+[limit play time]
+0	1500	2	1500	5	1500	6	1500	
+[/limit play time]
+
+[limit minimum member count]
+0	1	6	1	
+[/limit minimum member count]
+
+[movie time]
+80	
+[enter time]
+5	
+[disconnect wait time]
+300	
+[disconnect retry item]
+0	10319668	2	10319668	5	10319668	6	10319668	
+[/disconnect retry item]
+
+[revival time]
+0	5	80	100	130	180	6	5	80	100	130	180	
+[/revival time]
+
+[incount dungeon index]
+0	
+[damage buff name]
+311	{8=`<4::black_purgatory_damage_buff_name_01>`}	312	{8=`<4::black_purgatory_damage_buff_name_02>`}	
+[/damage buff name]
+
+[damage buff explain text]
+311	{8=`<4::black_purgatory_damage_buff_explain_01>`}	312	{8=`<4::black_purgatory_damage_buff_explain_02>`}	
+[/damage buff explain text]
+
+[damage buff flavor text]
+311	{8=`<4::black_purgatory_damage_buff_flavor_01_1>`}	311	{8=`<4::black_purgatory_damage_buff_flavor_01_2>`}	311	{8=`<4::black_purgatory_damage_buff_flavor_01_3>`}	312	{8=`<4::black_purgatory_damage_buff_flavor_02_1>`}	312	{8=`<4::black_purgatory_damage_buff_flavor_02_2>`}	312	{8=`<4::black_purgatory_damage_buff_flavor_02_3>`}	
+[/damage buff flavor text]
+
+[attack bonus damage rate]
+3	8	25	
+[monster upgrade rate]
+1	0	5	5	1	1	50	5	1	2	100	5	1	3	150	5	1	4	150	5	1	5	74	5	2	0	10	10	2	1	150	10	2	2	200	10	2	3	420	20	2	4	420	20	2	5	250	20	3	0	50	15	3	1	150	15	3	2	200	15	3	3	420	25	3	4	420	25	3	5	350	25	
+[/monster upgrade rate]
+
+[break-in monster hp decrease rate]
+90	
+[maze specific info]
+
+[normal]
+
+[maze]
+
+[break-in rate]
+8	8	5	12	27	
+[/break-in rate]
+
+[break-in map index]
+100001857	100001857	100001859	100001861	100001868	
+[/break-in map index]
+
+[dark monster map index]
+100001854	100001856	100001866	
+[/dark monster map index]
+
+[select map index for apc]
+100001857	
+[/select map index for apc]
+
+[fix map index for apc]
+100001863	
+[/fix map index for apc]
+
+[break-in monster index]
+109012108	109012125	109012120	109012125	109012108	109012120	109012100	109012085	109012104	109012116	
+[/break-in monster index]
+
+[/maze]
+
+[maze]
+
+[break-in rate]
+8	8	5	12	27	
+[/break-in rate]
+
+[break-in map index]
+100002082	100002082	100002084	100002086	100002093	
+[/break-in map index]
+
+[dark monster map index]
+100002079	100002081	100002091	
+[/dark monster map index]
+
+[select map index for apc]
+100002082	
+[/select map index for apc]
+
+[fix map index for apc]
+100002088	
+[/fix map index for apc]
+
+[break-in monster index]
+109012100	109012125	109012085	109012125	109012100	109012085	109012104	109012116	109012108	109012120	
+[/break-in monster index]
+
+[/maze]
+
+[maze]
+
+[break-in rate]
+8	8	5	12	27	
+[/break-in rate]
+
+[break-in map index]
+100002117	100002117	100002119	100002121	100002128	
+[/break-in map index]
+
+[dark monster map index]
+100002114	100002116	100002126	
+[/dark monster map index]
+
+[select map index for apc]
+100002117	
+[/select map index for apc]
+
+[fix map index for apc]
+100002123	
+[/fix map index for apc]
+
+[break-in monster index]
+109012104	109012125	109012116	109012125	109012104	109012116	109012108	109012120	109012100	109012085	
+[/break-in monster index]
+
+[/maze]
+
+[guide]
+
+[maze]
+
+[fix map index for apc]
+100003035	
+[/fix map index for apc]
+
+[/maze]
+
+[maze]
+
+[fix map index for apc]
+100003051	
+[/fix map index for apc]
+
+[/maze]
+
+[squad]
+
+[maze]
+
+[fix map index for apc]
+100003067	
+[/fix map index for apc]
+
+[/maze]
+
+[maze]
+
+[fix map index for apc]
+100003083	
+[/fix map index for apc]
+
+[/maze]
+
+[single]
+
+[maze]
+
+[break-in rate]
+8	8	5	12	27	
+[/break-in rate]
+
+[break-in map index]
+100003917	100003917	100003919	100003921	100003928	
+[/break-in map index]
+
+[dark monster map index]
+100003914	100003916	100003926	
+[/dark monster map index]
+
+[select map index for apc]
+100003917	
+[/select map index for apc]
+
+[fix map index for apc]
+100003923	
+[/fix map index for apc]
+
+[break-in monster index]
+109012770	109012125	109012772	109012125	109012770	109012772	109012766	109012761	109012769	109012771	
+[/break-in monster index]
+
+[/maze]
+
+[maze]
+
+[break-in rate]
+8	8	5	12	27	
+[/break-in rate]
+
+[break-in map index]
+100003952	100003952	100003954	100003956	100003963	
+[/break-in map index]
+
+[dark monster map index]
+100003949	100003951	100003961	
+[/dark monster map index]
+
+[select map index for apc]
+100003952	
+[/select map index for apc]
+
+[fix map index for apc]
+100003958	
+[/fix map index for apc]
+
+[break-in monster index]
+109012766	109012125	109012761	109012125	109012766	109012761	109012769	109012771	109012770	109012772	
+[/break-in monster index]
+
+[/maze]
+
+[maze]
+
+[break-in rate]
+8	8	5	12	27	
+[/break-in rate]
+
+[break-in map index]
+100003987	100003987	100003989	100003991	100003998	
+[/break-in map index]
+
+[dark monster map index]
+100003984	100003986	100003996	
+[/dark monster map index]
+
+[select map index for apc]
+100003987	
+[/select map index for apc]
+
+[fix map index for apc]
+100003993	
+[/fix map index for apc]
+
+[break-in monster index]
+109012769	109012125	109012771	109012125	109012769	109012771	109012770	109012772	109012766	109012761	
+[/break-in monster index]
+
+[/maze]
+
+[/maze specific info]
+
+[reset skill cool time]
+0	1	109069749	6	1	109069749	
+[/reset skill cool time]
+
+[boss monster index]
+0	109012093	2	109012760	5	109012760	6	109012760	
+[/boss monster index]
+
+[dark monster index]
+0	109012100	0	109012108	0	109012104	2	109012766	2	109012770	2	109012769	5	109012766	5	109012770	5	109012769	6	109012766	6	109012770	6	109012769	
+[/dark monster index]
+
+[follower monster index]
+0	109012120	0	109012085	0	109012116	2	109012772	2	109012761	2	109012771	5	109012772	5	109012761	5	109012771	6	109012772	6	109012761	6	109012771	
+[/follower monster index]
+
+[chieftain monster index]
+0	109012150	0	109012151	0	109012152	0	109012153	6	109012150	6	109012151	6	109012152	6	109012153	
+[/chieftain monster index]
+
+[named monster index]
+0	109012112	0	109012124	0	109012129	6	109012112	6	109012124	6	109012129	
+[/named monster index]
+
+[summon monster index]
+0	3	109012123	6	3	109012775	
+[/summon monster index]
+
+[apc rescue trigger monster index]
+0	109012126	2	109012126	5	109012126	6	109012126	
+[/apc rescue trigger monster index]
+
+[select map apc enter rate]
+0	109070023	6	109070023	
+[/select map apc enter rate]
+
+[fix map apc enter rate]
+0	109070020	109070026	10	2	60000	0	109070021	109070027	30	2	15000	0	109070022	109070028	30	2	15000	0	109070023	109070029	0	2	60000	0	109070024	109070030	20	1	60000	0	109070025	109070031	10	2	60000	2	109070020	109078636	10	2	60000	2	109070021	109078637	10	2	15000	2	109070022	109078638	10	2	15000	2	109070023	109078639	50	2	60000	2	109070024	109078640	10	1	60000	2	109070025	109078641	10	2	60000	5	109070020	109078636	10	2	60000	5	109070021	109078637	10	2	15000	5	109070022	109078638	10	2	15000	5	109070023	109078639	50	2	60000	5	109070024	109078640	10	1	60000	5	109070025	109078641	10	2	60000	6	109070020	109070026	10	2	60000	6	109070021	109070027	30	2	15000	6	109070022	109070028	30	2	15000	6	109070023	109070029	0	2	60000	6	109070024	109070030	20	1	60000	6	109070025	109070031	10	2	60000	
+[/fix map apc enter rate]
+
+[limit minimum member count]
+0	1	2	1	5	1	6	1	
+[/limit minimum member count]
+
+[apc type]
+
+[lilia]
+0	109070020	2	109070020	5	109070020	6	109070020	
+[/lilia]
+
+[lina]
+0	109070021	2	109070021	5	109070021	6	109070021	
+[/lina]
+
+[serah]
+0	109070022	2	109070022	5	109070022	6	109070022	
+[/serah]
+
+[zena]
+0	109070023	2	109070023	5	109070023	6	109070023	
+[/zena]
+
+[ralph]
+0	109070024	2	109070024	5	109070024	6	109070024	
+[/ralph]
+
+[ziek]
+0	109070025	2	109070025	5	109070025	6	109070025	
+[/ziek]
+
+[/apc type]
+
+[title draw]
+`UI/SpecialDungeon/BlackPurgatory/message/start/base.ani`
+`UI/SpecialDungeon/BlackPurgatory/message/success/base.ani`
+`UI/SpecialDungeon/BlackPurgatory/message/fail/base.ani`
+
+[/title draw]
+
+[specific title draw]
+0	1	109012120	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_follower_jet.ani`
+0	1	109012085	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_follower_banya.ani`
+0	1	109012116	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_follower_despero.ani`
+0	1	109012100	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_dark_berias.ani`
+0	1	109012108	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_dark_timor.ani`
+0	1	109012104	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_dark_tiamat.ani`
+0	2	109012120	`UI/SpecialDungeon/BlackPurgatory/message/die/die_follower_jet.ani`
+0	2	109012085	`UI/SpecialDungeon/BlackPurgatory/message/die/die_follower_banya.ani`
+0	2	109012116	`UI/SpecialDungeon/BlackPurgatory/message/die/die_follower_despero.ani`
+0	2	109012100	`UI/SpecialDungeon/BlackPurgatory/message/die/die_dark_berias.ani`
+0	2	109012108	`UI/SpecialDungeon/BlackPurgatory/message/die/die_dark_timor.ani`
+0	2	109012104	`UI/SpecialDungeon/BlackPurgatory/message/die/die_dark_tiamat.ani`
+6	1	109012772	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_follower_jet.ani`
+6	1	109012761	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_follower_banya.ani`
+6	1	109012771	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_follower_despero.ani`
+6	1	109012766	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_dark_berias.ani`
+6	1	109012770	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_dark_timor.ani`
+6	1	109012769	`UI/SpecialDungeon/BlackPurgatory/message/breakIn/out_dark_tiamat.ani`
+6	2	109012772	`UI/SpecialDungeon/BlackPurgatory/message/die/die_follower_jet.ani`
+6	2	109012761	`UI/SpecialDungeon/BlackPurgatory/message/die/die_follower_banya.ani`
+6	2	109012771	`UI/SpecialDungeon/BlackPurgatory/message/die/die_follower_despero.ani`
+6	2	109012766	`UI/SpecialDungeon/BlackPurgatory/message/die/die_dark_berias.ani`
+6	2	109012770	`UI/SpecialDungeon/BlackPurgatory/message/die/die_dark_timor.ani`
+6	2	109012769	`UI/SpecialDungeon/BlackPurgatory/message/die/die_dark_tiamat.ani`
+
+[/specific title draw]
+
+[movie draw]
+`Video/BlackPurgatory/BlackPurgatory_03.avi`
+
+[rescued apc viewer offset]
+0	30	10	
+[/rescued apc viewer offset]
+
+[progress info]
+0	0	1	0.0	0	1	0	0.05	0	2	0	0.1	0	3	0	0.15	0	4	0	0.2	0	1	1	0.0833	0	2	1	0.1666	0	1	2	0.0625	0	2	2	0.125	0	3	2	0.1875	0	3	1	0.25	0	5	0	0.3	0	6	0	0.35	0	7	0	0.4	0	8	0	0.45	0	6	2	0.3125	0	7	2	0.375	0	8	2	0.4375	0	8	1	0.5	0	9	1	0.675	0	10	1	0.75	0	10	0	0.78	0	11	0	0.81	0	12	0	0.84	0	13	0	0.87	0	10	2	0.7875	0	11	2	0.825	0	12	2	0.8625	0	13	1	0.9	0	14	1	1.0	2	0	0	0.0	2	1	0	0.1	2	2	0	0.2	2	3	0	0.3	2	4	0	0.4	2	5	0	0.5	2	6	0	0.6	2	7	0	0.7	2	8	0	0.8	2	9	0	0.9	2	10	0	1.0	5	0	0	0.0	5	1	0	0.1	5	2	0	0.2	5	3	0	0.3	5	4	0	0.4	5	5	0	0.5	5	6	0	0.6	5	7	0	0.7	5	8	0	0.8	5	9	0	0.9	5	10	0	1.0	6	0	1	0.0	6	1	0	0.05	6	2	0	0.1	6	3	0	0.15	6	4	0	0.2	6	1	1	0.0833	6	2	1	0.1666	6	1	2	0.0625	6	2	2	0.125	6	3	2	0.1875	6	3	1	0.25	6	5	0	0.3	6	6	0	0.35	6	7	0	0.4	6	8	0	0.45	6	6	2	0.3125	6	7	2	0.375	6	8	2	0.4375	6	8	1	0.5	6	9	1	0.675	6	10	1	0.75	6	10	0	0.78	6	11	0	0.81	6	12	0	0.84	6	13	0	0.87	6	10	2	0.7875	6	11	2	0.825	6	12	2	0.8625	6	13	1	0.9	6	14	1	1.0	
+[/progress info]
+
+[reward preview info]
+
+[item info]
+0	10314858	10314857	10320073	10319635	10319615	
+[item info]
+2	10314858	10314857	10320073	10319635	10319615	
+[item info]
+5	10314858	10314857	10320073	10319635	10319615	
+[item info]
+6	10314858	10314857	10320073	10319635	10319615	
+[/reward preview info]
+
+[remove gate animation layer if rescued apc]
+6	109072027	5	6	109072015	5	6	109072016	5	
+[/remove gate animation layer if rescued apc]

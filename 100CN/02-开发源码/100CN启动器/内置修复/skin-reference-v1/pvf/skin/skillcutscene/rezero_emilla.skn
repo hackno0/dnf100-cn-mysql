@@ -1,0 +1,23 @@
+#PVF_File
+
+[type]
+`skill cutscene`
+
+[name]
+{8=`<30::30070_name>`}	
+[explain]
+{8=`<30::30070_explain>`}	
+[title]
+{8=`<30::30070_title>`}	
+[icon]
+`Item/stackable/cash.img`
+3283	
+[animation data]
+`Event/190423_laborday/emilia.ani`
+
+[/animation data]
+
+[int data]
+0	0	231	
+[/int data]
+

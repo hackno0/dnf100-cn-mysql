@@ -1,0 +1,68 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490022060>`}	
+[explain]
+{8=`<13::chn_explain_490022060>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490022060>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+1000	
+[icon]
+`Item/stackable/cash.img`
+3254	
+[icon mark]
+`item/IconMark.img`
+34	
+[stackable type]
+`[etc]`
+1	
+[move wav]
+`PAPER_TOUCH`
+
+[expiration date]
+`2021-08-05 06:00:00`
+
+[action type]
+`[open creature skin slot]`
+
+[/action type]
+
+[use action packet]
+0	
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+
+[item category]
+`event`
+
+[/item category]
+
+[purchase limit]
+`account`
+`accumulate`
+1	
+[/purchase limit]
+
+[need material]
+490022037	100	
+[/need material]
+

@@ -1,0 +1,51 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710295>`}	
+[explain]
+{8=`<13::chn_explain_490710295>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710295>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption.img`
+1066	
+[field image]
+`Item/field_weapon.img`
+2	
+[stackable type]
+`[town and dungeon]`
+0	
+[move wav]
+`IRON_TOUCH`
+
+[expiration date]
+`2022-05-26 06:00:00`
+
+[action type]
+`[portable genuine damage upgrade upgrede]`
+
+[/action type]
+
+[check usable itemlevel]
+1	100	
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+

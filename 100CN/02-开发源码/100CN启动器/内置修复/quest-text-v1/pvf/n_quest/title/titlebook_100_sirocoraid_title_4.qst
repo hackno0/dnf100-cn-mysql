@@ -1,0 +1,39 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_8730>`}	
+[grade]
+`[title]`
+
+[check count]
+15	
+[/check count]
+
+[level]
+100	10000	
+[type]
+`[raid phase clear]`
+
+[sub type]
+0	
+[int data]
+1	6	15	1	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+100331924	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<11::titlebook_siroco_condition_8928>`}	
+[condition data]
+0	{8=`<11::condition_data_6593>`}	
+[/condition data]
+

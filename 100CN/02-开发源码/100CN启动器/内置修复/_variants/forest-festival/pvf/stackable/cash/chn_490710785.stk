@@ -1,0 +1,61 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710785>`}	
+[explain]
+{8=`<13::chn_explain_490710785>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710785>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/cash_cn_2.img`
+755	
+[icon mark]
+`Item/IconMark_cn.img`
+13	
+[stackable type]
+`[enchant waste]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[monster card id]
+490706120	
+[/monster card id]
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[force show all enchant option]
+
+[action usable place]
+`[village]`
+`[seria room]`
+
+[/action usable place]
+
+[stack limit]
+1000	
+[expert type]
+`[enchanter]`
+
+[bead limited usable item]
+400330435	400330436	
+[/bead limited usable item]
+

@@ -1,0 +1,51 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490025926>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490025926>`}	
+[grade]
+3	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[trade]`
+
+[minimum level]
+1	
+[icon]
+`Item/emblem/emblem_yellow.img`
+22	
+[field image]
+`Item/field_emblem.img`
+1	
+[stackable type]
+`[avatar emblem]`
+0	
+[move wav]
+`JEWEL_TOUCH`
+
+[enchant]
+
+[physical attack]
+15	
+[/enchant]
+
+[expiration date]
+`2022-06-16 06:00:00`
+
+[avatar emblem target type]
+`[B socket]`
+
+[/avatar emblem target type]
+
+[impossible contents]
+`cant compound`
+
+[/impossible contents]
+

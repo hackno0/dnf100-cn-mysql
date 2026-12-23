@@ -1,0 +1,49 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710852>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710852>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[free]`
+
+[minimum level]
+1	
+[weight]
+1	
+[cool time]
+10000	
+[icon]
+`Item/stackable/cash_cn_2.img`
+758	
+[field image]
+`Item/FieldImage.img`
+32	
+[stackable type]
+`[enchant waste]`
+0	
+[item group name]
+`potion`
+
+[move wav]
+`POTION_TOUCH`
+
+[monster card id]
+490708080	
+[/monster card id]
+
+
+[stack limit]
+1000	
+[expert type]
+`[enchanter]`
+

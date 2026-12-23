@@ -1,0 +1,26 @@
+#PVF_File
+
+[type]
+`instant emoticon`
+
+[name]
+{8=`<30::10073_name>`}	
+[title]
+{8=`<30::10073_title>`}	
+[explain]
+{8=`<30::10073_explain>`}	
+[category]
+{8=`<30::10073_category>`}	
+[icon]
+`Item/stackable/consumption_event.img`
+74
+
+[string data]
+`Interface2/InstantEmoticon/Emoticon/Find_Honor_Emo.img`
+
+[/string data]
+
+[int data]
+0	
+[/int data]
+

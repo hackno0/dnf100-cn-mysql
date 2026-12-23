@@ -1,0 +1,50 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710877>`}	
+[explain]
+{8=`<13::chn_explain_490710877>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710877>`}	
+[grade]
+1	
+[rarity]
+2	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[cool time]
+1000	
+[icon]
+`Item/stackable/cash.img`
+2799	
+[stackable type]
+`[town and dungeon]`
+0	
+[move wav]
+`IRON_TOUCH`
+
+
+[action type]
+`[portable amplify]`
+0	30	
+[/action type]
+
+[stack limit]
+1000	
+[check usable itemlevel]
+55	100	
+[action usable place]
+`[village]`
+`[seria room]`
+`[dont use assult]`
+
+[/action usable place]
+

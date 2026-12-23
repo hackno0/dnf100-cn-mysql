@@ -1,0 +1,31 @@
+#PVF_File
+
+[name]
+{8=`<11::CN100_titlebook_name_7018>`}	
+[grade]
+`[title]`
+
+[level]
+10	10000	
+[type]
+`[condition under clear]`
+
+[sub type]
+6	
+[int data]
+100002473	20	
+[/int data]
+
+[reward type]
+`[item]`
+
+[reward int data]
+400330337	1	
+[/reward int data]
+
+[reward selection int data]
+
+[/reward selection int data]
+
+[condition message]
+{8=`<3::tower_of_grave_equ_explain_03>`}	

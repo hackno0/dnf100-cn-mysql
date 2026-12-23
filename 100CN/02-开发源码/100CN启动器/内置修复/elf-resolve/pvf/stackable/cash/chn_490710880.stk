@@ -1,0 +1,49 @@
+#PVF_File
+
+[name]
+{8=`<13::chn_name_490710880>`}	
+[explain]
+{8=`<13::chn_explain_490710880>`}	
+[flavor text]
+{8=`<13::chn_flavor_text_490710880>`}	
+[grade]
+1	
+[rarity]
+3	
+[usable job]
+`[all]`
+
+[/usable job]
+
+[attach type]
+`[account]`
+
+[minimum level]
+1	
+[icon]
+`Item/stackable/consumption_cn.img`
+893	
+[stackable type]
+`[etc]`
+0	
+[move wav]
+`SCRAP_TOUCH`
+
+
+[action type]
+`[mythology kaleido]`
+
+[/action type]
+
+[check usable itemlevel]
+100	100	
+[impossible contents]
+`gift`
+
+[/impossible contents]
+
+[item category]
+`event`
+
+[/item category]
+

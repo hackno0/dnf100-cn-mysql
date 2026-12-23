@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>100CN.PvfMerge</AssemblyName>
+    <Version>1.2.0</Version>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Tool>$(MSBuildThisFileDirectory)..\..\..\07-工作区工具\制作工具\工具集\PVF-Utility-60-115-重建版</Tool>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="ArchiveAdapter.cs;ModRules.cs;RuleCompiler.cs;CnTextLayout.cs;ScriptMerge.cs;ResourceMerge.cs;StringMerge.cs" />
+    <ProjectReference Include="$(Tool)\后台源码\PvfCode.Services\PvfCode.Services.csproj" AdditionalProperties="CustomAfterMicrosoftCommonTargets=$(MSBuildThisFileDirectory)ArchiveAdapter.targets" />
+    <Reference Include="PvfCode.LoggerBase" HintPath="$(Tool)\后台依赖\PvfCode.LoggerBase.dll" />
+    <Reference Include="ServiceLocator" HintPath="$(Tool)\后台依赖\ServiceLocator.dll" />
+    <Content Include="$(Tool)\7z64.dll" Link="7z64.dll" CopyToPublishDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

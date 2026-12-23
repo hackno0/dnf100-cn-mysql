@@ -1,0 +1,23 @@
+#PVF_File
+
+[type]
+`skill cutscene`
+
+[name]
+{8=`<30::30024_name>`}	
+[explain]
+{8=`<30::30024_explain>`}	
+[title]
+{8=`<30::30024_title>`}	
+[icon]
+`Item/stackable/consumption.img`
+1190	
+[animation data]
+`Event/GContents/200507_AntonRaidReboot/bangg_cutscene_00.ani`
+
+[/animation data]
+
+[int data]
+0	0	231	
+[/int data]
+

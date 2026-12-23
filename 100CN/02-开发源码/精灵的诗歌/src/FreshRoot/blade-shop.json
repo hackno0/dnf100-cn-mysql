@@ -1,0 +1,530 @@
+{
+ "Comment": "刃影徽记(490022512)兑换表。价格与限购逐项来自 PVF stackable 原文 [need material] 490022512 N / [purchase limit] character weekly|accumulate N（pvf/extract2/mode2/items_stk/），不是估价。官方页另提 buff换装装备礼盒/希洛克材料/胜·深渊之鳞武器升级图纸，在已提取 stk 中没查到带徽记 need material 的对应物品，未上架，见 Gaps。EventEndUtc/AllowedTowns 为服务端配置：活动结束时间未定前留 null（不触发结束转正常）；专属城镇 town id 在 PVF town.lst 没查到（无名镇是地下城100002459），AllowedTowns 留空=不做城镇白名单，只记 DIAG。",
+ "BadgeItem": 490022512,
+ "EventActivityId": 2107,
+ "EventEndUtc": null,
+ "AllowedTowns": [],
+ "Offers": [
+  {
+   "Item": 490022754,
+   "Name": "神话变换石",
+   "Price": 250,
+   "LimitKind": "weekly",
+   "LimitCount": 1,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文;等级礼盒内含的也是此ID(490022942/943 booster etc)"
+  },
+  {
+   "Item": 490022709,
+   "Name": "神话变换石",
+   "Price": 250,
+   "LimitKind": "weekly",
+   "LimitCount": 1,
+   "Enabled": false,
+   "PriceVerified": true,
+   "Source": "stk原文同价同限购,与490022754二选一未核对,默认停用防重复上架"
+  },
+  {
+   "Item": 490022711,
+   "Name": "Lv100史诗袖珍罐",
+   "Price": 500,
+   "LimitKind": "accumulate",
+   "LimitCount": 3,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022722,
+   "Name": "刃影武器装扮礼盒",
+   "Price": 50,
+   "LimitKind": "accumulate",
+   "LimitCount": 1,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022723,
+   "Name": "纯净的黄金增幅书",
+   "Price": 250,
+   "LimitKind": "accumulate",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022740,
+   "Name": "+5 装备锻造券",
+   "Price": 200,
+   "LimitKind": "accumulate",
+   "LimitCount": 1,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022724,
+   "Name": "华丽的徽章自选礼盒",
+   "Price": 150,
+   "LimitKind": "accumulate",
+   "LimitCount": 4,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022718,
+   "Name": "特殊装备宝珠自选礼盒",
+   "Price": 150,
+   "LimitKind": "accumulate",
+   "LimitCount": 3,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022714,
+   "Name": "深渊之鳞装备自选礼盒",
+   "Price": 100,
+   "LimitKind": "none",
+   "LimitCount": 0,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文;无[purchase limit]"
+  },
+  {
+   "Item": 490022713,
+   "Name": "胜 · 深渊之鳞太刀 : [追踪术]  设计图",
+   "Price": 25,
+   "LimitKind": "weekly",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022953,
+   "Name": "紫英花瓣礼盒 (30个)",
+   "Price": 300,
+   "LimitKind": "accumulate",
+   "LimitCount": 3,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022955,
+   "Name": "黑夜残息礼盒 (40个)",
+   "Price": 300,
+   "LimitKind": "accumulate",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022738,
+   "Name": "王者契约礼包 (7天)",
+   "Price": 100,
+   "LimitKind": "accumulate",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022741,
+   "Name": "一次性增幅器",
+   "Price": 75,
+   "LimitKind": "weekly",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022742,
+   "Name": "便携式锻造炉",
+   "Price": 60,
+   "LimitKind": "weekly",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022750,
+   "Name": "魔界大战护石合成器",
+   "Price": 15,
+   "LimitKind": "weekly",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022743,
+   "Name": "一次性符文合成器",
+   "Price": 10,
+   "LimitKind": "weekly",
+   "LimitCount": 5,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022744,
+   "Name": "镶嵌栏开启装置",
+   "Price": 10,
+   "LimitKind": "accumulate",
+   "LimitCount": 8,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022732,
+   "Name": "抗疲劳秘药 (30点)",
+   "Price": 10,
+   "LimitKind": "weekly",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022733,
+   "Name": "复活币 (5个)",
+   "Price": 10,
+   "LimitKind": "weekly",
+   "LimitCount": 2,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文"
+  },
+  {
+   "Item": 490022735,
+   "Name": "刃影恢复药剂",
+   "Price": 1,
+   "LimitKind": "none",
+   "LimitCount": 0,
+   "Enabled": true,
+   "PriceVerified": true,
+   "Source": "stk原文;无[purchase limit]"
+  }
+ ],
+ "LevelRewards": [
+  {
+   "Level": 17,
+   "ClaimId": "level-17",
+   "Items": [
+    {
+     "Item": 490022926,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv17达成礼盒"
+  },
+  {
+   "Level": 20,
+   "ClaimId": "level-20",
+   "Items": [
+    {
+     "Item": 490022927,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv20达成礼盒"
+  },
+  {
+   "Level": 25,
+   "ClaimId": "level-25",
+   "Items": [
+    {
+     "Item": 490022928,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv25达成礼盒"
+  },
+  {
+   "Level": 30,
+   "ClaimId": "level-30",
+   "Items": [
+    {
+     "Item": 490022929,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv30达成礼盒"
+  },
+  {
+   "Level": 35,
+   "ClaimId": "level-35",
+   "Items": [
+    {
+     "Item": 490022930,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv35达成礼盒"
+  },
+  {
+   "Level": 40,
+   "ClaimId": "level-40",
+   "Items": [
+    {
+     "Item": 490022931,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv40达成礼盒"
+  },
+  {
+   "Level": 45,
+   "ClaimId": "level-45",
+   "Items": [
+    {
+     "Item": 490022932,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv45达成礼盒"
+  },
+  {
+   "Level": 50,
+   "ClaimId": "level-50",
+   "Items": [
+    {
+     "Item": 490022933,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv50达成礼盒"
+  },
+  {
+   "Level": 55,
+   "ClaimId": "level-55",
+   "Items": [
+    {
+     "Item": 490022934,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv55达成礼盒"
+  },
+  {
+   "Level": 60,
+   "ClaimId": "level-60",
+   "Items": [
+    {
+     "Item": 490022935,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv60达成礼盒"
+  },
+  {
+   "Level": 65,
+   "ClaimId": "level-65",
+   "Items": [
+    {
+     "Item": 490022936,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv65达成礼盒"
+  },
+  {
+   "Level": 70,
+   "ClaimId": "level-70",
+   "Items": [
+    {
+     "Item": 490022937,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv70达成礼盒"
+  },
+  {
+   "Level": 75,
+   "ClaimId": "level-75",
+   "Items": [
+    {
+     "Item": 490022938,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv75达成礼盒"
+  },
+  {
+   "Level": 80,
+   "ClaimId": "level-80",
+   "Items": [
+    {
+     "Item": 490022939,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv80达成礼盒"
+  },
+  {
+   "Level": 85,
+   "ClaimId": "level-85",
+   "Items": [
+    {
+     "Item": 490022940,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv85达成礼盒"
+  },
+  {
+   "Level": 90,
+   "ClaimId": "level-90",
+   "Items": [
+    {
+     "Item": 490022941,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv90达成礼盒"
+  },
+  {
+   "Level": 95,
+   "ClaimId": "level-95",
+   "Items": [
+    {
+     "Item": 490022942,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv95达成礼盒"
+  },
+  {
+   "Level": 100,
+   "ClaimId": "level-100",
+   "Items": [
+    {
+     "Item": 490022943,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "items_stk_summary Lv100达成礼盒"
+  }
+ ],
+ "TrainRewards": [
+  {
+   "TrainLevel": 7,
+   "ClaimId": "train-7",
+   "Items": [
+    {
+     "Item": 490022753,
+     "Count": 1
+    }
+   ],
+   "Verified": true,
+   "Source": "官方修炼Lv7神话盒;490022753 Lv100神话装备礼盒 stk原文(随机35件神话,说明写明可在波西亚变换)"
+  },
+  {
+   "TrainLevel": 10,
+   "ClaimId": "train-10",
+   "Items": [
+    {
+     "Item": 490022758,
+     "Count": 1
+    },
+    {
+     "Item": 490022754,
+     "Count": 6
+    }
+   ],
+   "Verified": false,
+   "Source": "官方/17173修炼Lv10史诗自选+变换石6;490022758 Lv100史诗装备自选礼盒 stk原文(皮甲限定);变换石数量6为攻略说法,PVF未查到修炼奖励表,待核对"
+  },
+  {
+   "TrainLevel": 1,
+   "ClaimId": "train-1",
+   "Items": [],
+   "Verified": false,
+   "Source": "修炼1-6/8/9逐级奖励没查到(官方页图片表),不猜"
+  },
+  {
+   "TrainLevel": 2,
+   "ClaimId": "train-2",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  },
+  {
+   "TrainLevel": 3,
+   "ClaimId": "train-3",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  },
+  {
+   "TrainLevel": 4,
+   "ClaimId": "train-4",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  },
+  {
+   "TrainLevel": 5,
+   "ClaimId": "train-5",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  },
+  {
+   "TrainLevel": 6,
+   "ClaimId": "train-6",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  },
+  {
+   "TrainLevel": 8,
+   "ClaimId": "train-8",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  },
+  {
+   "TrainLevel": 9,
+   "ClaimId": "train-9",
+   "Items": [],
+   "Verified": false,
+   "Source": "同上"
+  }
+ ],
+ "Gaps": [
+  "buff换装装备礼盒:官方商店有,已提取stk没查到带徽记need material的对应ID",
+  "希洛克材料:官方商店有,490022944希洛克装备神秘袖珍罐 stk无徽记need material,未上架",
+  "胜·深渊之鳞武器升级图纸:官方商店有,已提取stk没查到对应ID(490022713是太刀设计图,已上架)",
+  "神话变换石490022709与490022754同名同价同限购,商店实际售卖ID二选一未核对,默认售754",
+  "修炼Lv10变换石x6数量为攻略说法,PVF修炼奖励表没查到"
+ ]
+}
